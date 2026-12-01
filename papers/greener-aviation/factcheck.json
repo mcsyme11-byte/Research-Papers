@@ -1,0 +1,244 @@
+{
+  "_about": "Fact check of MSP-001 Greener Aviation, revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Sources not listed here are not confirmed yet; see docs/handoffs/2026-12-01 - Fact Check - Greener Aviation revision 1.md.",
+  "revision": 1,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "easa2025eaer": {
+      "checked": "2026-12-01",
+      "where": "EASA European Aviation Environmental Report 2025, 'Climate change' web page: aviation approximately 2.5% of global CO2 emissions in 2023; 47% of aviation CO2 from 1940 to 2019 emitted after 2000",
+      "supports": "aviation's 2.5% share in 2023; 47% emitted after 2000",
+      "result": "confirmed"
+    },
+    "iea2023aviation": {
+      "checked": "2026-12-01",
+      "where": "IEA 'Aviation' tracking report (iea.org/reports/aviation; text read on the prod.iea.org copy of the same page): increase of 2.3% per year from 1990 to 2019; more than 1 000 Mt CO2 in 2019",
+      "supports": "2.3% a year growth 1990-2019; over 1,000 Mt in 2019",
+      "result": "confirmed"
+    },
+    "graver2020": {
+      "checked": "2026-12-01",
+      "where": "ICCT, Graver, Rutherford and Zheng, October 2020: Executive Summary p. ii (90 g CO2/RPK in 2019; newer types such as A320neo and 787-9 30% to 50% less than the most inefficient legacy aircraft); Table 7(c) p. 15 (narrowbody 86, widebody 89, regional 162, all 90 g/RPK)",
+      "supports": "2019 CO2 per RPK by class (text and figure); 30-50% for newer types",
+      "result": "confirmed"
+    },
+    "airbusa320ceo": {
+      "checked": "2026-12-01",
+      "where": "Airbus A320ceo page, specifications: typical seating 2-class 140-170 seats; max seating 180 seats",
+      "supports": "A320 seating 140-170 typical, 180 maximum",
+      "result": "confirmed"
+    },
+    "syme2026winglets": {
+      "checked": "2026-12-01",
+      "where": "This series: papers/winglets-induced-drag/paper.json, number MSP-002, title 'Winglets and Induced Drag' (title and number only)",
+      "supports": "the earlier paper on induced drag and winglets",
+      "result": "confirmed"
+    },
+    "joslin1998": {
+      "checked": "2026-12-01",
+      "where": "Joslin, Aircraft Laminar Flow Control, Annu. Rev. Fluid Mech. 30:1-29 (1998), read in NASA's reprint NTRS 20040110294: pp. 1-2 LFC keeps the flow laminar (delays transition); p. 2 laminar skin friction up to 90% lower than turbulent; p. 5 on swept wings crossflow disturbances dominate transition near the leading edge",
+      "supports": "laminar flow aims; sweep brings crossflow that triggers transition",
+      "result": "confirmed"
+    },
+    "krishnan2017": {
+      "checked": "2026-12-01",
+      "where": "Krishnan, Bertram and Seibel, Review of hybrid laminar flow control systems, Prog. Aerosp. Sci. 93 (2017), read in the authors' version (core.ac.uk 84276498), Section 4: NLF by shaping, works while leading-edge sweep stays below 23 deg, high surface quality needed; LFC by suction through slots or perforated skin, adds mass, power and complexity; HLFC moderate suction at the leading edge (to the front spar) plus a suitable pressure gradient, simpler and lighter suction system than full LFC",
+      "supports": "the three laminar flow approaches (NLF, LFC, HLFC)",
+      "result": "confirmed"
+    },
+    "faa2018folding": {
+      "checked": "2026-12-01",
+      "where": "83 FR 23209-23212 (18 May 2018), Special Conditions No. 25-726-SC: CFRP wings with folding wingtips; span from 235 to 212 ft when folded, to keep Code E gate compatibility; existing regulations lack adequate standards for this feature; wingtips must be properly positioned and secured for flight; operable on the ground only",
+      "supports": "777-8/-9 folding wingtips: spans, Code E, special conditions, ground-only",
+      "result": "confirmed"
+    },
+    "boeing777x": {
+      "checked": "2026-12-01",
+      "where": "Boeing 777X page: 777-9 '20% lower fuel use and emissions and a 40% smaller noise footprint than the airplanes it will replace'",
+      "supports": "777-9 fuel, emissions and noise claims",
+      "result": "confirmed"
+    },
+    "schafer2019": {
+      "checked": "2026-12-01",
+      "where": "Schaefer et al., Nature Energy 4, 160-166 (2019), read in MIT's open-access copy (dspace.mit.edu, handle 1721.1/126682): 800 Wh/kg required for A320/737-sized aircraft for up to 600 nmi (1,111 km); could substitute up to 15% of global RPK and almost 15% of commercial aircraft fuel use",
+      "supports": "800 Wh/kg for 1,111 km; 15% of RPK and fuel use",
+      "result": "confirmed"
+    },
+    "viswanathan2022": {
+      "checked": "2026-12-01",
+      "where": "Viswanathan et al., Nature 601, 519-525 (2022), abstract on nature.com: packs suitable for flight approaching 600 Wh/kg may be achievable in the next decade given sufficient investment targeted at aeronautical applications",
+      "supports": "600 Wh/kg packs within a decade",
+      "result": "confirmed"
+    },
+    "mukhopadhaya2022": {
+      "checked": "2026-12-01",
+      "where": "ICCT, Mukhopadhaya and Graver, July 2022: p. 6 Jet A about 12,000 Wh/kg, nearly 50 times current packs; p. 7 packs up to 250 Wh/kg; p. 8 43 MJ/kg; p. 13 no fuel weight shed; p. 14 ranges with reserves 140/48/9 km at 250 Wh/kg and 495/310/281 km at 500 Wh/kg; p. 18 0.21% of the passenger market (RPK); p. 25 motors more efficient, 49% to 88% lower CO2e, high end with renewable electricity",
+      "supports": "energy density gap; ranges (text and figure); 0.21%; life-cycle cut",
+      "result": "confirmed"
+    },
+    "easa2020velis": {
+      "checked": "2026-12-01",
+      "where": "EASA news, Cologne, 10 June 2020: Pipistrel Velis Electro, first type certification world-wide of a fully electric aircraft; a two-seater intended primarily for pilot training",
+      "supports": "Velis Electro certification",
+      "result": "confirmed"
+    },
+    "eviation2022": {
+      "checked": "2026-12-01",
+      "where": "Eviation press release (newswire.ca), 27 September 2022: first flight from Moses Lake, WA, about 8 minutes, 3,500 ft; nine-passenger commuter; typical flights of 150 to 250 miles",
+      "supports": "Alice first flight and intended trips",
+      "result": "confirmed"
+    },
+    "heart2026x1": {
+      "checked": "2026-12-01",
+      "where": "Heart Aerospace release via PR Newswire (ANP persportaal): X1 flew on Wednesday 12 August 2026 at Plattsburgh International Airport, New York; 27-minute flight; more than one megawatt; 'the largest battery-electric aircraft ever flown'",
+      "supports": "X1 first flight",
+      "result": "confirmed"
+    },
+    "tcnef": {
+      "checked": "2026-12-01",
+      "where": "Transport Canada, 'Noise Exposure Forecast and Related Programs': above 25 some annoyance; above 30 new residential development should not proceed; above 35 complaints likely to be high",
+      "supports": "NEF 25, 30 and 35 thresholds",
+      "result": "confirmed"
+    },
+    "faadeskref": {
+      "checked": "2026-12-01",
+      "where": "FAA Environmental Desk Reference, Chapter 17, Section 1.b, p. 1: DNL is the 24-hour average sound level in dB, with a 10 dB penalty for each operation from 10 p.m. to 7 a.m.",
+      "supports": "DNL definition and night penalty",
+      "result": "confirmed"
+    },
+    "cfr150": {
+      "checked": "2026-12-01",
+      "where": "14 CFR Part 150, Appendix A (eCFR): Sec. A150.205(b) equation (3), Ldn = 10 log10[(1/86400)(integrals of 10^(LA/10) by day, 10^((LA+10)/10) for 0000-0700 and 2200-2400)], time in seconds; note to (a) gives the level from the LAE of individual events, so the paper's sum over events is the same formula; Sec. A150.101(d) and Table 1, residential compatible below 65 dB",
+      "supports": "the DNL formula and 86,400 s; 65 dB residential compatibility",
+      "result": "confirmed"
+    },
+    "calgaryavpa": {
+      "checked": "2026-12-01",
+      "where": "City of Calgary, 'Airport Vicinity Protection Area' page: Alberta enacted the AVPA Regulation in 1979; amended October 2019 and August 2021 (NEF contour areas adjusted); prohibited uses by NEF area 25-30, 30-35, 35-40, 40+; existing homes not prohibited but no new residential lots; Part 11 of the National Building Code (Alberta Edition) for sound insulation",
+      "supports": "the AVPA regulation and its table",
+      "result": "confirmed"
+    },
+    "navcanada2023": {
+      "checked": "2026-12-01",
+      "where": "NAV CANADA, Calgary Alternate Jet Heading post-implementation review (Sept 2022 to Sept 2023): Executive Summary (headings target commercial land so aircraft gain altitude before residential areas; reduced track mileage and GHG; made permanent for 17L/17R; not used 0000-0600 after residents' overnight feedback); p. 3 headings 135 deg (17R) and 185 deg (17L); p. 7 decrease in measured noise",
+      "supports": "Calgary alternate departure headings",
+      "result": "confirmed"
+    },
+    "icao2013ch14": {
+      "checked": "2026-12-01",
+      "where": "ICAO Annual Report of the Council 2013, Amendments to Annex 16: Chapter 14 is 7 EPNdB more stringent (cumulative) than Chapter 4; for new types submitted from 31 December 2017, or 31 December 2020 under 55 tonnes (described there as CAEP proposals awaiting Council approval)",
+      "supports": "the Chapter 14 noise standard",
+      "result": "confirmed"
+    },
+    "icaobalanced": {
+      "checked": "2026-12-01",
+      "where": "ICAO 'Aircraft Noise: Balanced Approach' page: aircraft noise is the most significant cause of adverse community reaction related to the operation and expansion of airports; four principal elements: reduction of noise at source, land-use planning and management, noise abatement operational procedures, operating restrictions",
+      "supports": "noise as the main cause of community reaction; the four elements",
+      "result": "confirmed"
+    },
+    "icao2019env": {
+      "checked": "2026-12-01",
+      "where": "ICAO Environmental Report 2019, Chapter 2, p. 24: the Independent Experts drew attention to the interdependency between noise and fuel burn; p. 36: optimizing fully for noise causes large fuel-burn penalties",
+      "supports": "the noise and fuel-burn interdependency",
+      "result": "confirmed"
+    },
+    "easastandards": {
+      "checked": "2026-12-01",
+      "where": "EASA EAER 2025, 'Aircraft environmental standards' page: the first time CAEP standard setting has reviewed two standards (noise and CO2) at the same time, taking design trade-offs into account",
+      "supports": "noise and CO2 standards reviewed together",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    {
+      "value": "926 km",
+      "how": "500 nm x 1.852 km/nm = 926 km (co2_calculator.py)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "11,570 kg",
+      "how": "3.16 x 3,660.61 kg = 11,567.5 kg, rounded (co2_calculator.py)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "0.083 kg",
+      "how": "11,567.5 kg / (150 x 926 km) = 0.0833 kg per seat-km",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "83 g",
+      "how": "0.08328 kg = 83.3 g per seat-km at 150 seats",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "3.16",
+      "how": "table: ATR 72 3.16 x 998.60 kg = 3,155.6 kg = 3.16 t (also the factor from @icao2023freighter)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "11.57",
+      "how": "table: A320 11,567.5 kg = 11.57 t",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "44–47",
+      "how": "ATR 72: 3,155.6 kg / (78 or 72 seats x 926 km) = 43.69 to 47.33 g, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "69–83",
+      "how": "A320: 11,567.5 kg / (180 or 150 seats x 926 km) = 69.40 to 83.28 g, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "580 kg",
+      "how": "5% x 11,567.5 kg = 578 kg, about 580 kg (co2_calculator.py)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "71.6 m",
+      "how": "235 ft x 0.3048 = 71.63 m",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "64.6 m",
+      "how": "212 ft x 0.3048 = 64.62 m",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "1,111 km",
+      "how": "600 nm x 1.852 = 1,111.2 km (also stated in @schafer2019)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "1,070 m",
+      "how": "3,500 ft x 0.3048 = 1,066.8 m, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "240 to 400 km",
+      "how": "150 to 250 mi x 1.609344 = 241 to 402 km, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "180 to 230 kg",
+      "how": "400 to 500 lb x 0.45359 = 181 to 227 kg, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "one-fiftieth",
+      "how": "250 / 12,000 Wh/kg = 1/48, about one-fiftieth (@mukhopadhaya2022 says nearly 50 times)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "0.2%",
+      "how": "0.21% from @mukhopadhaya2022, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "11,900 Wh/kg",
+      "how": "figure data: 43 MJ/kg / 3.6 kJ/Wh = 11,944 Wh/kg, shown as 11,900 (draw_figures.py); other figure data (86, 89, 162, 90 g; 250, 600, 800 Wh/kg; 140/48/9 and 495/310/281 km) match their sources",
+      "checked": "2026-12-01"
+    }
+  ],
+  "decisions": []
+}

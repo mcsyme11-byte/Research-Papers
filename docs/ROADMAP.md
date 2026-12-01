@@ -14,11 +14,13 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-- [ ] Fact Check chat: check every source and the paper's own numbers, and fill in `factcheck.json` (status
-      `review`). The paper's own calculations to work out again: the CO2 table and the 580 kg and 11,570 kg figures
-      in Section 2 (`figures/src/co2_calculator.py`), the unit conversions, and the data in the three figures
-      (`figures/src/draw_figures.py`).
-- [ ] Greener Aviation chat: fix anything the fact check sends back.
+- [ ] Fact check, first pass done Dec 1, 2026: 24 of 37 sources and every calculation and figure confirmed.
+      Greener Aviation chat: make the 8 small wording fixes in
+      `docs/handoffs/2026-12-01 - Fact Check - Greener Aviation revision 1.md`.
+- [ ] Malcolm: decide on the two textbooks (`anderson2017`, `raymer2018`): photos of the pages, or replacement
+      sources; and send Lee et al. 2021's abstract (behind a robot check) or let the Fact Check chat retry.
+- [ ] Fact Check chat: confirm `icao2023freighter` (ICAO site down for maintenance) and `icao2022ltag` (PDF wouldn't
+      load) from the documents themselves; re-check the fixes; run `--factcheck greener-aviation` until complete.
 - [ ] Publish when `--factcheck greener-aviation` says "fact check complete". Malcolm cleared it on Dec 1, 2026 on
       the condition that the fact check passes with only small corrections; anything larger goes back to him first.
 

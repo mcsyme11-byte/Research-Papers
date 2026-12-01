@@ -2,6 +2,9 @@
 
 ## 2026-12-01
 
+- Greener Aviation (MSP-001): first fact check of revision 1. 24 of 37 sources and every calculation and figure
+  confirmed; eight small wording fixes, two textbooks and one article to settle, and two ICAO documents to re-open
+  are listed in a hand-off. Not complete yet.
 - **Winglets and Induced Drag (MSP-002), revision 2, published:** fact check complete, cleared by Malcolm on
   Dec 1, 2026. It is the first paper in the published list. The first Publish run stopped on the format check: the
   subscript character in "CO₂" isn't in Gelasio, so the text now writes it as a Markdown subscript (same words).
