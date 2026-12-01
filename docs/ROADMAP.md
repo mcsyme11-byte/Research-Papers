@@ -39,9 +39,8 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check of all four at the end (with the new
 fact-check system he is setting up), then publish all four together once he clears each one.
 
-- [ ] Draft still to write: Rocket Landing Simulation. Each takes the next free MSP number
-      when its folder is made (`docs/planned-papers.json` lists them until then).
-- [ ] Once all four drafts are done: status `review` and the fact check of all four.
+- [ ] All four drafts are written (Dec 1, 2026). Next: Malcolm reads them; then status `review` and the fact check of
+      all four with the new fact-check system Malcolm is setting up.
 - [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
 
 ### Model Rocket Design (`papers/model-rocket-design/`, MSP-003)
@@ -78,6 +77,15 @@ Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (st
 - [ ] Malcolm reads the first draft and gives his changes.
 - [ ] No published touchdown speed was found for Electron's first stage, and no official Falcon 9 stage-separation
       speed or altitude; the paper leaves both out. Add them if an original source turns up.
+- [ ] Malcolm says "cleared to publish" for revision 1.
+
+### Rocket Landing Simulation (`papers/rocket-landing-simulation/`, MSP-006)
+
+Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (status `draft`, not public).
+
+- [ ] Malcolm reads the first draft and gives his changes.
+- [ ] The landing motor is an idealized model input (constant thrust, specific impulse of the I218), as the paper
+      says; the model's own numbers go in `"calculations"` at the fact check (run `figures/src/landing_sim.py`).
 - [ ] Malcolm says "cleared to publish" for revision 1.
 
 ## Ideas for later papers

@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- Rocket Landing Simulation (Rocketry Lab) started as MSP-006: outline approved by Malcolm, first draft written
+  (status `draft`, not public). A one-dimensional model (`figures/src/landing_sim.py`) lands the Alpha I design
+  under parachutes and on an idealized landing motor, with a timing-error study; two figures. All four Rocketry Lab
+  drafts are now written.
 - Winglets and Induced Drag (MSP-002): first fact check of revision 2. Six sources and every worked number
   confirmed; the A350 winglet height recorded as Malcolm's decision; eleven items handed to the Winglets chat
   (`factcheck.json` and a hand-off). Not complete yet.

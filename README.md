@@ -29,7 +29,7 @@ published automatically.
 | MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | Drafting |
 | MSP‑004 | **Rocket Propellant Comparison** | Solid, hybrid and liquid propellants compared from certified and published performance data | Drafting |
 | MSP‑005 | **Reusable Rockets** | How Falcon 9-style propulsive booster recovery works, and how it compares with parachute recovery | Drafting |
-| — | **Rocket Landing Simulation** (Rocketry Lab) | Simulating a booster's powered landing in Python | Planned |
+| MSP‑006 | **Rocket Landing Simulation** | A parachute descent and a propulsive landing compared in one small simulation of the same rocket | Drafting |
 <!-- papers:end -->
 
 <sub>This table is written automatically from the papers themselves (`dev/update_readme.py`).</sub>
