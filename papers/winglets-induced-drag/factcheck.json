@@ -1,18 +1,18 @@
 {
-  "_about": "Fact check of MSP-002, revision 2 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Sources not listed here are not confirmed yet; what is still open is in docs/handoffs/2026-12-01 - Fact Check - winglets revision 2.md.",
+  "_about": "Fact check of MSP-002, revision 2 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass and re-check on Dec 1, 2026; hand-offs: '2026-12-01 - Fact Check - winglets revision 2' and '2026-12-01 - Fact Check - winglets re-check complete'.",
   "revision": 2,
   "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
   "sources": {
     "nasa_induced": {
       "checked": "2026-12-01",
       "where": "NASA Glenn, Beginner's Guide, 'Induced Drag Coefficient' web page (last updated July 27, 2023): the equation Cdi = Cl^2/(pi AR e); e = 1.0 for an elliptic distribution and .7 for a rectangular wing; air near the tips moves from high to low pressure, forming a pair of counter-rotating vortices; the induced flow lowers the effective angle of attack; 'drag due to lift'",
-      "supports": "how tip vortices form; the induced drag equation; e = 1.0 (elliptical) and about 0.7 (rectangular)",
+      "supports": "how tip vortices form; induced flow lowering the effective angle of attack and the downstream force component; 'drag due to lift'; the induced drag equation; e = 1.0 (elliptical) and about 0.7 (rectangular)",
       "result": "confirmed"
     },
     "whitcomb1976": {
       "checked": "2026-12-01",
-      "where": "NASA TN D-8260, July 1976 (NTRS 19760019075): Summary p. 1 and Conclusions p. 13, induced drag reduced by about 20 percent and wing lift-drag ratio raised by about 9 percent (wind tunnel, Mach 0.78); the 6 to 9 percent range is from @spinoff2010",
-      "supports": "Whitcomb's 1976 winglet design and its predicted ~20% induced drag cut (timeline, 1976 row)",
+      "where": "NASA TN D-8260, July 1976 (NTRS 19760019075): p. 2, the winglet's side forces reduce the lift-induced inflow above the tip and the outflow below it; p. 11, the induced drag reductions are associated with a nearly elliptical span load; Summary p. 1 and Conclusions p. 13, induced drag about 20 percent lower (the 6 to 9 percent L/D range is from @spinoff2010)",
+      "supports": "how a winglet's side forces act at the tip; the drag cut linked to a nearly elliptical span load; the 1976 design and its ~20% induced drag prediction",
       "result": "confirmed"
     },
     "jenkinson1999": {
@@ -38,26 +38,163 @@
       "where": "Airbus press release, October 2013, 'Airbus launches Sharklet retrofit for in-service A320 Family aircraft': fuel burn cut by up to 4%; range up to 100 nm; over 900 tonnes of CO2 per year per aircraft; retrofit includes reinforcing the wing structure; lengthens service life",
       "supports": "Sharklet saving up to 4% and 100 nmi range; 900 t CO2 a year; wing reinforcement; longer service life",
       "result": "confirmed"
+    },
+    "nasa_winglets": {
+      "checked": "2026-12-01",
+      "where": "NASA Glenn, Beginner's Guide, 'Winglets' web page (last updated July 7, 2025): winglets reduce the strength of the tip vortex, which lowers induced drag, and make the flow across the wing more two-dimensional",
+      "supports": "a winglet weakens the tip vortex and reduces induced drag; flow made more two-dimensional",
+      "result": "confirmed"
+    },
+    "spinoff2010": {
+      "checked": "2026-12-01",
+      "where": "NASA Spinoff 2010, 'Winglets Save Billions of Dollars in Fuel Costs' (spinoff.nasa.gov/node/10666): Lanchester 1897 end-plates; ACEE after the 1973 oil crisis; Whitcomb published in 1976, ~20% induced drag and 6 to 9% L/D; 1977 NASA, U.S. Air Force and Boeing program at Dryden; KC-135 1979-1980, 9-foot winglets, 20% less induced drag, 7% better L/D; Learjet and Gulfstream in the 1970s; 747-400 in 1989; MD-11 in 1990; APB formed 1999; blended winglet merges with the wing in a smooth curve; 4 to 6% fuel; Southwest 737-700 saves about 100,000 gallons a year; 2 billion gallons, $4 billion, almost 21.5 million tons of CO2; 8% less NOx; noise footprint 6.5% smaller",
+      "supports": "the history timeline, the KC-135 results, the blended winglet description, 4 to 6% savings and the environmental figures",
+      "result": "confirmed"
+    },
+    "heyson1977": {
+      "checked": "2026-12-01",
+      "where": "NASA TP 1020, September 1977 (NTRS 19770026168): Summary and Introduction, root bending moment tied to wing bending material and weight; p. 14, a properly designed winglet gives two to five times the efficiency increment of a tip extension (untwisted) and 1.5 to 2 times with 5 deg washout; p. 16, root bending moment rises faster than efficiency with length; pp. 17 and 20, cant angle; p. 18, results support the recommendation that winglet sweep be as great as wing sweep",
+      "supports": "winglet vs span extension for the same root bending moment; the design variables (length, cant, sweep); bending moment and weight",
+      "result": "confirmed"
+    },
+    "airbus2017": {
+      "checked": "2026-12-01",
+      "where": "Airbus web page 'the-a330neo-benefits-from-the-very-latest' (airbus.com, undated): first wing tip devices on the A300-600 and A310-300, wing tip fences 'arrow-shaped' extending above and below the wingtip; fences later on the A320 Family; Sharklets 2.4 m tall; standard on all A320neo Family aircraft; Airbus gives no A350 winglet height",
+      "supports": "wingtip fence description and first aircraft; the Sharklet's 2.4 m height; Sharklets standard on the A320neo",
+      "result": "confirmed"
+    },
+    "boeing2000": {
+      "checked": "2026-12-01",
+      "where": "Boeing press release, 18 February 2000: optional '8-foot long' Blended Winglets for the Next-Generation 737-800, first delivery expected spring 2001",
+      "supports": "737-800 blended winglets offered from 2000; 8 ft (2.4 m) long",
+      "result": "confirmed"
+    },
+    "boeing2002": {
+      "checked": "2026-12-01",
+      "where": "Boeing press release, 1 October 2002: 'highly tapered wing-tip extensions' of 6.5 ft (1.98 m) on the 777-300ER and 777-200LR; 2% better fuel efficiency on the 777-300ER; up to $140,000 in fuel per airplane per year; shorter takeoff field length, better climb; choice between raked tips and winglets depends on the situation and the airplane model",
+      "supports": "raked wingtip description, models and size; 2%, US$140,000; takeoff and climb; the choice depends on situation and model",
+      "result": "confirmed"
+    },
+    "southwest2014": {
+      "checked": "2026-12-01",
+      "where": "Southwest Airlines press release, 9 April 2014: first 737-800 with Split Scimitar Winglets, 'aerodynamic scimitar tips and a large ventral strake'; about 3.5% per aircraft from Blended Winglets; about 5 to 5.5% per aircraft annually from Split Scimitars",
+      "supports": "Split Scimitar description and 2014 first flight; 3.5% and 5 to 5.5% fuel savings",
+      "result": "confirmed"
+    },
+    "naca824": {
+      "checked": "2026-12-01",
+      "where": "NACA Report 824, Summary of Airfoil Data, 1945 (NTRS 19930090976), p. 4: in the four-digit numbering the last two integers give the thickness in percent of the chord (first integer the maximum camber)",
+      "supports": "the meaning of the NACA four-digit numbers (NACA 2412 tip, NACA 2413 root)",
+      "result": "confirmed"
+    },
+    "nzcaa139": {
+      "checked": "2026-12-01",
+      "where": "CAA of New Zealand, Part 139 Appendix B, Table B-1 (aviation.govt.nz): code letter C '24 m up to but not including 36 m', D '36 m up to but not including 52 m'; the code letter is set by the greatest wingspan (or outer main gear wheel span, whichever is higher)",
+      "supports": "the aerodrome reference code: code letter C 24 m to under 36 m, D from 36 m",
+      "result": "confirmed"
     }
   },
   "calculations": [
-    { "value": "1:35", "how": "Model scale: render.js draws the 1:35 STL print files (CAD built at 1:25, scaled by 25/35); every tip size in the model table equals its full-size figure / 35 (below)", "checked": "2026-12-01" },
-    { "value": "0.88", "how": "Assumed span efficiency with winglets; the text says the two e values are illustrative assumptions, not published A320 figures", "checked": "2026-12-01" },
-    { "value": "9.39","how": "AR = b^2/S = 33.91^2 / 122.4 = 9.3945, rounded; matches the aspect ratio printed in @jenkinson1999", "checked": "2026-12-01" },
-    { "value": "0.0106", "how": "CDi = 0.5^2 / (pi x 9.3945 x 0.80) = 0.010588, rounded to 0.0106", "checked": "2026-12-01" },
-    { "value": "0.0096", "how": "CDi = 0.5^2 / (pi x 9.3945 x 0.88) = 0.009626, rounded to 0.0096", "checked": "2026-12-01" },
-    { "value": "9%", "how": "1 - 0.80/0.88 = 0.0909, about 9%; independent of CL and AR because both cancel in the ratio", "checked": "2026-12-01" },
-    { "value": "0.091", "how": "1 - 0.80/0.88 = 0.09091, rounded", "checked": "2026-12-01" },
-    { "value": "10%", "how": "(0.88 - 0.80)/0.80 = 0.10, the rise in e", "checked": "2026-12-01" },
-    { "value": "380,000 L", "how": "100,000 US gal x 3.785411784 L/gal = 378,541 L, rounded to 380,000 L", "checked": "2026-12-01" },
-    { "value": "7.6 billion L", "how": "2 billion US gal x 3.785411784 L/gal = 7.571 billion L, rounded", "checked": "2026-12-01" },
-    { "value": "19.5 million tonnes", "how": "21.5 million short tons x 0.90718474 t = 19.50 million t (assumes the source's 'tons' are US short tons; see hand-off)", "checked": "2026-12-01" },
-    { "value": "2.7 m", "how": "9 ft x 0.3048 = 2.743 m, rounded", "checked": "2026-12-01" },
-    { "value": "185 km", "how": "100 nmi x 1.852 km = 185.2 km", "checked": "2026-12-01" },
-    { "value": "69 mm", "how": "Sharklet 2.4 m / 35 = 68.6 mm, rounded", "checked": "2026-12-01" },
-    { "value": "70 mm", "how": "Blended winglet 8 ft = 2.438 m / 35 = 69.7 mm, rounded", "checked": "2026-12-01" },
-    { "value": "57 mm", "how": "777 raked tip 1.98 m / 35 = 56.6 mm, rounded", "checked": "2026-12-01" },
-    { "value": "126 mm", "how": "A350 winglet estimate 4.4 m / 35 = 125.7 mm, rounded (the 4.4 m itself is a decision, below)", "checked": "2026-12-01" }
+    {
+      "value": "1:35",
+      "how": "winglet_model.py builds the model at 1:25 (SCALE = 25); render.js scales the parts by 25/35 for the 1:35 print files; every tip size in the model table equals its full-size figure / 35 (below)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "0.88",
+      "how": "Assumed span efficiency with winglets; the text says the two e values are illustrative assumptions, not published A320 figures",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "9.39",
+      "how": "AR = b^2/S = 33.91^2 / 122.4 = 9.3945, rounded; matches the aspect ratio printed in @jenkinson1999",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "0.0106",
+      "how": "CDi = 0.5^2 / (pi x 9.3945 x 0.80) = 0.010588, rounded to 0.0106",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "0.0096",
+      "how": "CDi = 0.5^2 / (pi x 9.3945 x 0.88) = 0.009626, rounded to 0.0096",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "9%",
+      "how": "1 - 0.80/0.88 = 0.0909, about 9%; independent of CL and AR because both cancel in the ratio",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "0.091",
+      "how": "1 - 0.80/0.88 = 0.09091, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "10%",
+      "how": "(0.88 - 0.80)/0.80 = 0.10, the rise in e",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "380,000 L",
+      "how": "100,000 US gal x 3.785411784 L/gal = 378,541 L, rounded to 380,000 L",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "7.6 billion L",
+      "how": "2 billion US gal x 3.785411784 L/gal = 7.571 billion L, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "2.7 m",
+      "how": "9 ft x 0.3048 = 2.743 m, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "185 km",
+      "how": "100 nmi x 1.852 km = 185.2 km",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "69 mm",
+      "how": "Sharklet 2.4 m / 35 = 68.6 mm, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "70 mm",
+      "how": "Blended winglet 2.44 m (8 ft) / 35 = 69.7 mm, rounded (winglet_model.py builds it at 2.44 m)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "57 mm",
+      "how": "777 raked tip 1.98 m / 35 = 56.6 mm, rounded",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "126 mm",
+      "how": "A350 winglet estimate 4.4 m / 35 = 125.7 mm, rounded (the 4.4 m itself is a decision, below)",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "3.75 m",
+      "how": "winglet_model.py: SPAN = 150 mm at 1:25 (SCALE = 25) x 25 = 3.75 m full size",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "2.5 m",
+      "how": "winglet_model.py: ROOT_CHORD = 100 mm x 25 = 2.5 m full size",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "1.6 m",
+      "how": "winglet_model.py: TIP_CHORD = 64 mm x 25 = 1.6 m full size",
+      "checked": "2026-12-01"
+    },
+    {
+      "value": "25°",
+      "how": "winglet_model.py: LE_SWEEP_DEG = 25 (leading-edge sweep; angles do not change with scale)",
+      "checked": "2026-12-01"
+    }
   ],
   "decisions": [
     {

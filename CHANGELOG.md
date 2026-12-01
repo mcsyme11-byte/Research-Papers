@@ -2,6 +2,9 @@
 
 ## 2026-12-01
 
+- Winglets and Induced Drag (MSP-002): fact check of revision 2 complete. All 15 cited sources confirmed (three
+  replaced with sources that can be opened), every worked number redone, including the model's dimensions from
+  `winglet_model.py`; the A350 height kept as Malcolm's marked estimate. Ready for Malcolm's review.
 - Winglets and Induced Drag (MSP-002): the 11 fact-check items fixed. The textbook, NACA book and ICAO references
   are replaced with open sources (NASA Glenn, NACA Report 824 and NZ CAA Part 139). Claims are reworded to match
   their sources, a dead Airbus link is updated, and the CAD script is added for the model's dimensions. Back to

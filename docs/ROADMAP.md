@@ -24,9 +24,7 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of the 23 November version.
 
-- [ ] Fact Check chat: re-check the fixed items (hand-off `docs/handoffs/2026-12-01 - Winglets - fixes for the fact
-      check.md`; the model's dimensions are now in `figures/src/winglet_model.py`), then run
-      `--factcheck winglets-induced-drag` until complete.
+- [ ] Malcolm reads revision 2 (fact check complete Dec 1, 2026; download it from the latest Publish run).
 - [ ] Decide whether to link the model's CAD files (`related` in `paper.json`); they would need a public home first.
 - [ ] Malcolm says "cleared to publish" for revision 2; then `published`, `show: true` and that day's date in
       `cleared`.
