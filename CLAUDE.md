@@ -55,8 +55,11 @@ hand-off first.
 - **Paper numbers:** each paper has a series number, `MSP-001`, `MSP-002`…, taken when its folder is made: the next
   number not used in `papers/`. It never changes and is never reused. `MSP-000` is the template.
 - **After every finished change:** commit and push to `main` with a short plain-English message, and update
-  `docs/ROADMAP.md` (remove what's done), `CHANGELOG.md` and, for milestones, `docs/HISTORY.md`. A new paper also
-  goes in the README's Papers table.
+  `docs/ROADMAP.md` (remove what's done), `CHANGELOG.md` and, for milestones, `docs/HISTORY.md`.
+- **The README's Papers table writes itself:** after changing any `paper.json` (a new paper, a new status, a
+  title) or `docs/planned-papers.json`, run `python3 dev/update_readme.py` and commit README.md with the change.
+  Never edit the table by hand; `--check` fails when it's out of date. A paper that's agreed but has no folder
+  yet goes in `docs/planned-papers.json`; when its folder is made, its entry there is removed.
 - **Public-ready:** no personal details anywhere (home town, school, grade, age, addresses, phone, PC or user names,
   paths, callsigns). **Always keep the credit:** `© 2026 Malcolm Syme · mcsyme11@gmail.com`.
 - **Licence (Dec 1, 2026):** papers and documents CC BY-NC 4.0; material from other sources keeps its owner's terms;
@@ -77,7 +80,7 @@ Each chat changes only what it owns and writes work for another chat into a hand
 | Chat | Owns |
 |---|---|
 | **General/Files** | The repository: structure, `CLAUDE.md`, `README.md`, docs, the builder and its style (`dev/`), the workflow, the licence, `brand/`, `papers/_template/`, and hand-offs with the portfolio |
-| **One chat per paper** (e.g. Greener Aviation) | That paper's folder in `papers/`, its section of the roadmap, and its line in the README's Papers table |
+| **One chat per paper** (e.g. Greener Aviation) | That paper's folder in `papers/`, its section of the roadmap, and its own entries in `docs/planned-papers.json` |
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

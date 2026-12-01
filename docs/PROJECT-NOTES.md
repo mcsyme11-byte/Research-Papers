@@ -129,6 +129,8 @@ Never switch a check off to get a paper through. If a check is wrong, the Genera
 ## Tools
 
 - **Check before pushing:** `python3 dev/papers/build_papers.py --check` and `python3 dev/check_wording.py`.
+- **README Papers table:** `python3 dev/update_readme.py` rewrites it from every `paper.json` and from
+  `docs/planned-papers.json` (papers agreed but without a folder yet). Run it after any change to either.
 - **See a draft:** `python3 dev/papers/build_papers.py --preview <paper-name> <folder>` builds its PDF and page
   pictures and prints the format check's result (needs `pip install -r dev/papers/requirements.txt` and
   `poppler-utils`).

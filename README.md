@@ -21,9 +21,17 @@ published automatically.
 
 ## Papers
 
+<!-- papers:start -->
 | No. | Paper | Topic | Status |
 |---|---|---|---|
-| MSP-001 | **Greener Aviation** | How aviation can cut its emissions and noise: wing efficiency, electric and hybrid aircraft, emissions per flight, airport noise | Outline |
+| MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | Outline |
+| — | **Model Rocket Design** (Rocketry Lab) | Designing a high-power model rocket from the mathematics up, with Alpha I as the worked example | Planned |
+| — | **Rocket Propellant Comparison** (Rocketry Lab) | How rocket propellants compare in performance, handling and use | Planned |
+| — | **Reusable Rockets** (Rocketry Lab) | How rockets are recovered and flown again, and what reuse changes | Planned |
+| — | **Rocket Landing Simulation** (Rocketry Lab) | Simulating a booster's powered landing in Python | Planned |
+<!-- papers:end -->
+
+<sub>This table is written automatically from the papers themselves (`dev/update_readme.py`).</sub>
 
 ## How a paper is published
 

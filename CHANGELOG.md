@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- README's Papers table now written automatically from the papers (`dev/update_readme.py`), with the four
+  planned Rocketry Lab papers; `--check` fails when it's out of date.
 - New paper look (approved by Malcolm): navy cover band, series number (MSP-001…), small patch and series name in
   every header, licence in every footer, Key findings box, back page with "How to cite this paper".
 - Automatic format check (`dev/papers/format_rules.py`) on the text and on every built PDF; it blocks publishing.

@@ -489,6 +489,11 @@ def main():
 
     papers = load_all()
     ok = report(papers)
+    if a.check or a.out:
+        r = subprocess.run([sys.executable, str(ROOT / "dev" / "update_readme.py"), "--check"],
+                           capture_output=True, text=True)
+        print(r.stdout.strip())
+        ok = ok and r.returncode == 0
     if a.check:
         if ok:
             print(f"All {len(papers)} paper folder(s) pass.")

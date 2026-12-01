@@ -19,6 +19,11 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 - [ ] Check every claim against its source (status `review`).
 - [ ] Write the abstract and summary last; publish (`published`, `show: true`).
 
+## Rocketry Lab (one chat, four papers, one at a time)
+
+- [ ] Model Rocket Design (first), then Rocket Propellant Comparison, Reusable Rockets, Rocket Landing Simulation.
+      Each takes the next free MSP number when its folder is made (`docs/planned-papers.json` lists them until then).
+
 ## Ideas for later papers
 
 - Living in Space (likely next).
