@@ -180,12 +180,12 @@ longer flights, because the aircraft spends more of its time in cruise, where th
 Because burning less fuel means emitting less carbon dioxide, fuel savings translate directly into lower
 emissions:
 
-- **Per aircraft.** Airbus estimated that each Sharklet-equipped aircraft saves over 900 tonnes of CO₂ a year
+- **Per aircraft.** Airbus estimated that each Sharklet-equipped aircraft saves over 900 tonnes of CO~2~ a year
   [@airbus2013].
 - **Per aircraft (Southwest).** A single Southwest 737-700 with Blended Winglets saves about 380,000 L (100,000 US gal) of fuel a
   year [@spinoff2010].
 - **Worldwide.** By 2010, Blended Winglets had saved an estimated 7.6 billion L (2 billion US gal) of jet fuel,
-  about US$4 billion, and almost 21.5 million tons of CO₂, as reported [@spinoff2010].
+  about US$4 billion, and almost 21.5 million tons of CO~2~, as reported [@spinoff2010].
 
 NASA also reports that Aviation Partners Boeing winglets reduce nitrogen oxide emissions by 8% and shrink the noise
 footprint around airports by 6.5% [@spinoff2010].
