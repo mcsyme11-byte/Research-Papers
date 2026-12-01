@@ -27,7 +27,7 @@ published automatically.
 | MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | In review |
 | MSP‑002 | **Winglets and Induced Drag** | How wingtip devices make airliners more efficient | In review |
 | MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | Drafting |
-| — | **Rocket Propellant Comparison** (Rocketry Lab) | How rocket propellants compare in performance, handling and use | Planned |
+| MSP‑004 | **Rocket Propellant Comparison** | Solid, hybrid and liquid propellants compared from certified and published performance data | Drafting |
 | — | **Reusable Rockets** (Rocketry Lab) | How rockets are recovered and flown again, and what reuse changes | Planned |
 | — | **Rocket Landing Simulation** (Rocketry Lab) | Simulating a booster's powered landing in Python | Planned |
 <!-- papers:end -->

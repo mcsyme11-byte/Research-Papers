@@ -34,9 +34,13 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 
 ## Rocketry Lab (one chat, four papers, one at a time)
 
-- [ ] Then, one at a time: Rocket Propellant Comparison, Reusable Rockets, Rocket Landing Simulation. Each takes the
-      next free MSP number when its folder is made (`docs/planned-papers.json` lists them until then). Later
-      options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
+Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check of all four at the end (with the new
+fact-check system he is setting up), then publish all four together once he clears each one.
+
+- [ ] Drafts still to write: Reusable Rockets, then Rocket Landing Simulation. Each takes the next free MSP number
+      when its folder is made (`docs/planned-papers.json` lists them until then).
+- [ ] Once all four drafts are done: status `review` and the fact check of all four.
+- [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
 
 ### Model Rocket Design (`papers/model-rocket-design/`, MSP-003)
 
@@ -53,6 +57,17 @@ Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (st
 - [ ] Malcolm says "cleared to publish" for revision 1; then `published`, `show: true` and that day's date in
       `cleared`.
 - [ ] Later revision: add Alpha I's flight data (apogee and drag from the altimeter, the parachute drop test).
+
+### Rocket Propellant Comparison (`papers/rocket-propellants/`, MSP-004)
+
+Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (status `draft`, not public).
+
+- [ ] Malcolm reads the first draft and gives his changes.
+- [ ] The Hypertek J250's specific impulse rests on ThrustCurve.org values that the site marks partly as calculated;
+      look for the TRA certification document itself.
+- [ ] The F-1's 265 s has no stated condition (sea level or vacuum) in its source; look for a NASA source that
+      states it.
+- [ ] Malcolm says "cleared to publish" for revision 1.
 
 ## Ideas for later papers
 

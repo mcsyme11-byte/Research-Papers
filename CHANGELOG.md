@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- Rocket Propellant Comparison (Rocketry Lab) started as MSP-004: outline approved by Malcolm, first draft written
+  (status `draft`, not public). Black powder, two composite reloads for the same case (I218 and I165), a certified
+  hybrid, and the Shuttle booster, F-1 and RS-25 compared by specific impulse; eleven sources; one figure drawn by
+  `figures/src/propellants.py`.
 - Greener Aviation goes to review: abstract and summary written, every sourced number cited in its own
   sentence, and the Alice program-pause sentence (trade press only) removed.
 - Fact Check chat added (owns only `factcheck.json`); `"decisions"` in the fact-check record for claims Malcolm

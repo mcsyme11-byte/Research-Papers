@@ -1,0 +1,94 @@
+{
+ "alpha": {
+  "I165": {
+   "a": 52.33981078581257,
+   "m0": 2.6164,
+   "rail_quick": {
+    "1.83": 13.840654156363925,
+    "2.44": 15.98181080587445
+   },
+   "tw": 6.337175364249011
+  },
+  "I218": {
+   "a": 74.07745697817398,
+   "m0": 2.6024000000000003,
+   "rail_quick": {
+    "1.83": 16.465828024734037,
+    "2.44": 19.01310048502056
+   },
+   "tw": 8.5537983896819
+  }
+ },
+ "engines": {
+  "F1": {
+   "cond": "not stated",
+   "isp": 265.0,
+   "kind": "Liquid: LOX / kerosene",
+   "label": "F-1"
+  },
+  "RS25": {
+   "cond": "vacuum",
+   "isp": 452.3,
+   "kind": "Liquid: LOX / LH2",
+   "label": "RS-25"
+  },
+  "SRB": {
+   "cond": "vacuum",
+   "isp": 268.6,
+   "kind": "Solid: composite (APCP)",
+   "label": "Shuttle SRB"
+  }
+ },
+ "motors": {
+  "C6": {
+   "burn": 1.9,
+   "cert": "NAR",
+   "f_avg": 4.7,
+   "impulse": 8.8,
+   "isp": 81.57729703823428,
+   "kind": "Solid: black powder",
+   "label": "Estes C6",
+   "mprop": 0.011,
+   "ve": 800.0000000000001
+  },
+  "I165": {
+   "burn": 3.2,
+   "cert": "CAR, Nov 5, 2011",
+   "f_avg": 162.6,
+   "f_max": 190.5,
+   "impulse": 512.2,
+   "isp": 227.08636708143254,
+   "kind": "Solid: composite (APCP)",
+   "label": "CTI I165",
+   "mprop": 0.23,
+   "mtot": 0.594,
+   "ve": 2226.9565217391305
+  },
+  "I218": {
+   "burn": 2.3,
+   "cert": "TRA, Apr 25, 2009",
+   "f_avg": 218.3,
+   "f_max": 294.2,
+   "impulse": 491.2,
+   "isp": 217.77591470206883,
+   "kind": "Solid: composite (APCP)",
+   "label": "CTI I218",
+   "mprop": 0.23,
+   "mtot": 0.58,
+   "ve": 2135.6521739130435
+  },
+  "J250": {
+   "burn": 3.0,
+   "cert": "TRA",
+   "f_avg": 250.0,
+   "f_max": 357.1,
+   "impulse": 744.5,
+   "isp": 187.45153594125125,
+   "kind": "Hybrid",
+   "label": "Hypertek J250",
+   "mprop": 0.405,
+   "mtot": 1.292,
+   "ve": 1838.2716049382716
+  }
+ }
+}
