@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- Greener Aviation goes to review: abstract and summary written, every sourced number cited in its own
+  sentence, and the Alice program-pause sentence (trade press only) removed.
 - Fact Check chat added (owns only `factcheck.json`); `"decisions"` in the fact-check record for claims Malcolm
   keeps as marked estimates.
 - Winglets and Induced Drag (MSP-002): Malcolm read the draft; status now `review`. Every sourced number is now

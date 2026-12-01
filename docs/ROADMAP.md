@@ -10,13 +10,15 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
       Studies page's own copy (`assets/studies/winglets/`, the 28 October version) with the published list's entry.
 - [ ] Later, if wanted: a Project Record PDF of the whole repository, like MS 3D Printing's.
 
-## Greener Aviation (`papers/greener-aviation/`)
+## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-- [ ] Malcolm reads the first draft (download from the latest Publish run) and sends changes.
-- [ ] Source to settle: the Alice program pause (Section 4.3) is cited to trade press (AIN), because Eviation
-      issued no public release. Malcolm decides: keep it, or drop the sentence.
-- [ ] Check every claim against its source (status `review`).
-- [ ] Write the abstract and summary last; publish only when Malcolm says "cleared to publish".
+- [ ] Fact Check chat: check every source and the paper's own numbers, and fill in `factcheck.json` (status
+      `review`). The paper's own calculations to work out again: the CO2 table and the 580 kg and 11,570 kg figures
+      in Section 2 (`figures/src/co2_calculator.py`), the unit conversions, and the data in the three figures
+      (`figures/src/draw_figures.py`).
+- [ ] Greener Aviation chat: fix anything the fact check sends back.
+- [ ] Publish when `--factcheck greener-aviation` says "fact check complete". Malcolm cleared it on Dec 1, 2026 on
+      the condition that the fact check passes with only small corrections; anything larger goes back to him first.
 
 ## Winglets and Induced Drag (`papers/winglets-induced-drag/`, MSP-002)
 

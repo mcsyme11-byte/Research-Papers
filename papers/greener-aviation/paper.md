@@ -11,9 +11,9 @@ Aircraft also affect the people who live near airports. The International Civil 
 This paper asks one question: **how can aviation cut its emissions and its noise?** It examines four approaches. Section 2 shows how the CO~2~ from a flight is calculated, so that every saving in later sections can be expressed in kilograms of CO~2~. Section 3 looks at wing design. Section 4 examines electric and hybrid-electric aircraft and the limits set by batteries. Section 5 explains how airport noise is measured and reduced, using Calgary International Airport (CYYC) as the example. Section 6 compares the approaches, and Section 7 answers the question.
 
 ::: key-findings
-- Every kilogram of jet fuel burned releases 3.16 kg of CO~2~, so cutting fuel burn is the most direct way to cut aviation's CO~2~.
-- On a 926 km (500 nm) flight, ICAO fuel data give about 44–47 g of CO~2~ per seat-kilometre for an ATR 72 turboprop and 69–83 g for an Airbus A320, depending on the number of seats.
-- Wing technologies each save a few percent of fuel. Laminar-flow wings aim for up to 5%, and new aircraft generations that combine better wings and engines claim about 20% less fuel per seat.
+- Every kilogram of jet fuel burned releases 3.16 kg of CO~2~, so cutting fuel burn is the most direct way to cut aviation's CO~2~ [@icao2023freighter].
+- On a 926 km (500 nm) flight, ICAO fuel data give about 44–47 g of CO~2~ per seat-kilometre for an ATR 72 turboprop and 69–83 g for an Airbus A320, depending on the number of seats [@icao2010icec; @airbusa320ceo; @atr72].
+- Wing technologies each save a few percent of fuel. Laminar-flow wings aim for up to 5%, and new aircraft generations that combine better wings and engines claim about 20% less fuel per seat [@airbus2017blade; @airbusa320neo; @boeing777x].
 - Today's batteries store about one-fiftieth of the energy of jet fuel per kilogram, so all-electric aircraft are limited to small aircraft on short routes. Hybrids extend range but still burn fuel.
 - Airport noise is managed with quieter certified aircraft, quieter flight procedures and land-use planning. Some measures cut both noise and fuel, but others trade one against the other.
 :::
@@ -62,11 +62,11 @@ The same calculation for the ATR 72 turboprop is shown in the table below. The A
 
 Table: CO~2~ for a 926 km (500 nm) flight, calculated with the method above. The lower CO~2~ per seat-km is for the larger seat count. Source: calculated for this paper from fuel data in [@icao2010icec], the factor in [@icao2023freighter] and seat counts in [@airbusa320ceo; @atr72].
 
-Two cautions apply. First, ICAO's fuel table dates from 2010 and describes older versions of these aircraft, so newer models burn less. Second, the table gives fuel for a set distance, so it does not show how the aircraft compare on other route lengths.
+Two cautions apply. First, ICAO's fuel table dates from 2010 and describes older versions of these aircraft, so newer models burn less [@icao2010icec]. Second, the table gives fuel for a set distance, so it does not show how the aircraft compare on other route lengths.
 
 ## Real-world figures
 
-A global inventory by the International Council on Clean Transportation (ICCT) gives the CO~2~ per RPK actually achieved in 2019 [@graver2020]. On average, passenger aircraft emitted 90 g of CO~2~ per RPK. Narrowbody jets emitted 86 g, widebody jets 89 g and regional aircraft 162 g. The same study found that newer types such as the A320neo and Boeing 787-9 emit 30% to 50% less CO~2~ per RPK than the least efficient legacy aircraft [@graver2020].
+A global inventory by the International Council on Clean Transportation (ICCT) gives the CO~2~ per RPK actually achieved in 2019 [@graver2020]. On average, passenger aircraft emitted 90 g of CO~2~ per RPK. Narrowbody jets emitted 86 g, widebody jets 89 g and regional aircraft 162 g [@graver2020]. The same study found that newer types such as the A320neo and Boeing 787-9 emit 30% to 50% less CO~2~ per RPK than the least efficient legacy aircraft [@graver2020].
 
 ![Average CO~2~ intensity of passenger aircraft by class in 2019, in grams per revenue passenger-kilometre. Source: drawn for this paper from data in [@graver2020].](figures/co2-intensity-by-class.png)
 
@@ -114,7 +114,7 @@ The size of the gap sets the size of the challenge. For an aircraft the size of 
 
 ## Where electric flight is realistic
 
-The ICCT modelled three electric aircraft carrying 9, 19 and 90 passengers and calculated how far each could fly after keeping the required reserves [@mukhopadhaya2022]. With today's 250 Wh/kg packs, the 9-seat aircraft could fly 140 km, the 19-seat aircraft 48 km and the 90-seat aircraft only 9 km. Doubling specific energy to 500 Wh/kg raised these ranges to 495 km, 310 km and 281 km.
+The ICCT modelled three electric aircraft carrying 9, 19 and 90 passengers and calculated how far each could fly after keeping the required reserves [@mukhopadhaya2022]. With today's 250 Wh/kg packs, the 9-seat aircraft could fly 140 km, the 19-seat aircraft 48 km and the 90-seat aircraft only 9 km. Doubling specific energy to 500 Wh/kg raised these ranges to 495 km, 310 km and 281 km [@mukhopadhaya2022].
 
 ![Cruise range after reserves of three modelled all-electric aircraft at today's battery specific energy and at double that value. Source: drawn for this paper from data in [@mukhopadhaya2022].](figures/electric-range.png)
 
@@ -126,11 +126,11 @@ The rule that follows is: **all-electric flight is realistic first for training 
 
 **Pipistrel Velis Electro.** On 10 June 2020 the European Union Aviation Safety Agency (EASA) certified the Velis Electro, the first type certification of a fully electric aircraft anywhere in the world [@easa2020velis]. It is a two-seat aircraft intended mainly for pilot training.
 
-**Eviation Alice.** The Alice, a nine-passenger electric commuter aircraft, made an eight-minute first flight at Moses Lake, Washington, on 27 September 2022, reaching 1,070 m (3,500 ft) [@eviation2022]. Eviation aimed it at flights of roughly 240 to 400 km (150 to 250 mi) [@eviation2022]. In February 2025 the company paused the Alice program while it looked for long-term partners [@ain2025eviation].
+**Eviation Alice.** The Alice, a nine-passenger electric commuter aircraft, made an eight-minute first flight at Moses Lake, Washington, on 27 September 2022, reaching 1,070 m (3,500 ft) [@eviation2022]. Eviation aimed it at flights of roughly 240 to 400 km (150 to 250 mi) [@eviation2022].
 
 **Heart Aerospace.** Heart's X1 demonstrator first flew on 12 August 2026 at Plattsburgh, New York, on a 27-minute flight using more than one megawatt of electric power; Heart describes it as the largest battery-electric aircraft yet flown [@heart2026x1]. In September 2026 Heart replaced its planned 30-seat ES-30 with the 36-seat ES-36, a *hybrid-electric* design. Heart states a range of 200 km on batteries alone and 1,200 km in hybrid mode, both plus reserves, with entry into service planned for 2031 [@heart2026es36]. In hybrid mode, gas-turbine generators supply part of the electricity, so the aircraft still burns fuel on longer trips [@heart2026es36].
 
-These three examples show the pattern described above. The certified aircraft is a two-seat trainer, the nine-seat commuter's program is paused, and the regional airliner has turned to a hybrid design to reach useful ranges.
+These three examples show the pattern described above. The certified aircraft is a two-seat trainer, the nine-seat commuter has flown only as a prototype, and the regional airliner has turned to a hybrid design to reach useful ranges.
 
 ## Beyond batteries
 
@@ -188,7 +188,7 @@ The four approaches differ in how much they cut, how soon, and for which flights
 - **Hybrid-electric aircraft** such as the ES-36 extend electric operation to regional routes, while still burning fuel when they fly beyond their battery range [@heart2026es36].
 - **Fuels** were found by ICAO to have the largest effect on the CO~2~ remaining in 2050 [@icao2022ltag].
 
-The worked example in Section 2 shows why fuel matters for every one of these approaches. Because CO~2~ is a fixed multiple of fuel burned, a 5% fuel saving is a 5% CO~2~ saving, whether it comes from the wing, the engine or the flight path.
+The worked example in Section 2 shows why fuel matters for every one of these approaches. Because CO~2~ is a fixed multiple of fuel burned, any percentage saving in fuel is the same percentage saving in CO~2~, whether it comes from the wing, the engine or the flight path.
 
 ## Trade-offs between goals
 
@@ -200,4 +200,4 @@ Finally, CO~2~ is not aviation's only climate effect. Non-CO~2~ effects such as 
 
 # Conclusion
 
-Aviation can cut its emissions and noise, but no single measure is enough. For CO~2~, the rule is simple: every kilogram of jet fuel burned produces 3.16 kg of CO~2~, so every fuel saving is an equal CO~2~ saving. Better wings, through higher aspect ratio, laminar flow and folding wingtips, each save a few percent, and new aircraft generations that combine wing and engine improvements claim about 20% less fuel per seat. All-electric aircraft remove CO~2~ in flight but are limited by battery specific energy, about one-fiftieth of jet fuel's, to small aircraft on short routes; hybrid-electric designs stretch this to regional routes. For noise, airports such as Calgary combine quieter certified aircraft, quieter procedures, carefully chosen routes and land-use rules based on noise contours. The greatest gains come where a measure reduces both fuel and noise, as continuous descent approaches do; where the two conflict, the choice has to be made deliberately, airport by airport.
+Aviation can cut its emissions and noise, but no single measure is enough. For CO~2~, the rule is simple: every kilogram of jet fuel burned produces 3.16 kg of CO~2~, so every fuel saving is an equal CO~2~ saving [@icao2023freighter]. Better wings, through higher aspect ratio, laminar flow and folding wingtips, each save a few percent, and new aircraft generations that combine wing and engine improvements claim about 20% less fuel per seat [@airbusa320neo; @boeing777x]. All-electric aircraft remove CO~2~ in flight but are limited by battery specific energy, about one-fiftieth of jet fuel's, to small aircraft on short routes; hybrid-electric designs stretch this to regional routes. For noise, airports such as Calgary combine quieter certified aircraft, quieter procedures, carefully chosen routes and land-use rules based on noise contours. The greatest gains come where a measure reduces both fuel and noise, as continuous descent approaches do; where the two conflict, the choice has to be made deliberately, airport by airport.
