@@ -1,8 +1,6 @@
 {
   "_about": "Papers agreed with Malcolm whose folders don't exist yet. dev/update_readme.py lists them in the README's Papers table as Planned. When a paper's folder is made (it takes the next free MSP number), remove its entry here. Kept by the General/Files chat; a paper chat may add or remove its own entries. © 2026 Malcolm Syme · mcsyme11@gmail.com",
   "planned": [
-    { "folder": "model-rocket-design", "title": "Model Rocket Design", "series": "Rocketry Lab",
-      "topic": "Designing a high-power model rocket from the mathematics up, with Alpha I as the worked example" },
     { "folder": "rocket-propellants", "title": "Rocket Propellant Comparison", "series": "Rocketry Lab",
       "topic": "How rocket propellants compare in performance, handling and use" },
     { "folder": "reusable-rockets", "title": "Reusable Rockets", "series": "Rocketry Lab",

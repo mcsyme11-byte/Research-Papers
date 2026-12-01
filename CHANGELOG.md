@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- Model Rocket Design (Rocketry Lab) started as MSP-003: outline approved by Malcolm, first draft written (status
+  `draft`, not public). Alpha I worked by hand from first principles and compared with OpenRocket 23.09 (all eight
+  results within 1.7 %); eleven checked sources; four figures drawn from the data by
+  `figures/src/alpha_i_model.py`, which also reproduces every number in the paper.
 - Winglets and Induced Drag moved into the repository as MSP-002, revision 2 (first draft, not public): the
   23 November text rewritten as plain Markdown in the third person, with IEEE references to original sources only
   (news and blog sources replaced or removed), a Key findings box, and the 1:35 model section shortened. Its two

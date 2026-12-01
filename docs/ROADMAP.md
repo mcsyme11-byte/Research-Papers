@@ -33,8 +33,26 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 
 ## Rocketry Lab (one chat, four papers, one at a time)
 
-- [ ] Model Rocket Design (first), then Rocket Propellant Comparison, Reusable Rockets, Rocket Landing Simulation.
-      Each takes the next free MSP number when its folder is made (`docs/planned-papers.json` lists them until then).
+- [ ] Then, one at a time: Rocket Propellant Comparison, Reusable Rockets, Rocket Landing Simulation. Each takes the
+      next free MSP number when its folder is made (`docs/planned-papers.json` lists them until then). Later
+      options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
+
+### Model Rocket Design (`papers/model-rocket-design/`, MSP-003)
+
+Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (status `draft`, not public).
+
+- [ ] Malcolm reads the first draft and gives his changes.
+- [ ] Fin flutter: no published shear modulus for G10 laminate was found, so the paper gives the smallest modulus
+      that keeps the fins below the NACA TN 4197 boundary (0.41 GPa; 1.66 GPa for a factor of two on speed).
+      Add a sourced or measured value if one turns up.
+- [ ] For Project Alpha (Malcolm to pass on to its Math/Science/Theory chat; this chat never changes that repo):
+      its fin flutter check uses a hobby form of NACA TN 4197 with an extra factor of 2, which makes the flutter
+      speed √2 too high (618 m/s; with TN 4197 eq. 18 and its 3.0 GPa it is 437 m/s, still 2.7 times the top speed),
+      and its 3.0 GPa for G10 has no source. Its "within 4 %" agreement is in fact within 1.7 %.
+- [ ] Check every claim against its source again (status `review`); look at every page with `--preview`.
+- [ ] Malcolm says "cleared to publish" for revision 1; then `published`, `show: true` and that day's date in
+      `cleared`.
+- [ ] Later revision: add Alpha I's flight data (apogee and drag from the altimeter, the parachute drop test).
 
 ## Ideas for later papers
 

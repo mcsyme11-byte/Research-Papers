@@ -26,7 +26,7 @@ published automatically.
 |---|---|---|---|
 | MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | Outline |
 | MSP‑002 | **Winglets and Induced Drag** | How wingtip devices make airliners more efficient | Drafting |
-| — | **Model Rocket Design** (Rocketry Lab) | Designing a high-power model rocket from the mathematics up, with Alpha I as the worked example | Planned |
+| MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | Drafting |
 | — | **Rocket Propellant Comparison** (Rocketry Lab) | How rocket propellants compare in performance, handling and use | Planned |
 | — | **Reusable Rockets** (Rocketry Lab) | How rockets are recovered and flown again, and what reuse changes | Planned |
 | — | **Rocket Landing Simulation** (Rocketry Lab) | Simulating a booster's powered landing in Python | Planned |
