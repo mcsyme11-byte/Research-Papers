@@ -21,16 +21,16 @@ published automatically.
 
 ## Papers
 
-| Paper | Topic | Status |
-|---|---|---|
-| **Greener Aviation** | How aviation can cut its emissions and noise: wing efficiency, electric and hybrid aircraft, emissions per flight, airport noise | Outline |
+| No. | Paper | Topic | Status |
+|---|---|---|---|
+| MSP-001 | **Greener Aviation** | How aviation can cut its emissions and noise: wing efficiency, electric and hybrid aircraft, emissions per flight, airport noise | Outline |
 
 ## How a paper is published
 
 1. Each paper lives in its own folder in `papers/`: the text (`paper.md`), its details (`paper.json`), its sources
    (`references.bib`) and its figures (`figures/`).
-2. After every push, GitHub checks every paper (citations, figure sources, wording), builds each published paper's
-   PDF and a picture of every page, and publishes them at
+2. After every push, GitHub checks every paper (citations, figure sources, wording, and an automatic format check
+   of the text and of every page of the PDF), builds each published paper's PDF and a picture of every page, and publishes them at
    [mcsyme11-byte.github.io/Research-Papers](https://mcsyme11-byte.github.io/Research-Papers/)
    (`.github/workflows/publish.yml`).
 3. The portfolio's Studies page reads the list of published papers from there, so a new paper appears on it a minute

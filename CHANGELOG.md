@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- New paper look (approved by Malcolm): navy cover band, series number (MSP-001…), small patch and series name in
+  every header, licence in every footer, Key findings box, back page with "How to cite this paper".
+- Automatic format check (`dev/papers/format_rules.py`) on the text and on every built PDF; it blocks publishing.
+- Formatting rule and format check made the most important rules in `CLAUDE.md`.
 - Publishing rule: a paper goes public only after Malcolm reviews it and says "cleared to publish"; the date
   goes in `"cleared"`, and the builder refuses `"show": true` without it.
 - Repository set up: README, CLAUDE.md, licence (CC BY-NC 4.0; name, patch and tools excluded), project notes,

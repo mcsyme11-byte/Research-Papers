@@ -23,7 +23,7 @@ After every push, this repository publishes its finished papers with GitHub Page
 ```json
 { "format": 1, "site": "https://mcsyme11-byte.github.io/Research-Papers/", "updated": "2026-12-01T22:00:00Z",
   "credit": "© 2026 Malcolm Syme · mcsyme11@gmail.com",
-  "papers": [ { "slug": "greener-aviation", "title": "Greener Aviation",
+  "papers": [ { "slug": "greener-aviation", "number": "MSP-001", "title": "Greener Aviation",
       "subtitle": "How aviation can cut its emissions and noise", "date": "2027-02-14", "revision": 1,
       "summary": "One line for the card.", "abstract": "120–300 words, paragraphs split by a blank line.",
       "keywords": ["…"], "related": [{ "label": "…", "url": "https://…" }],
@@ -34,7 +34,8 @@ After every push, this repository publishes its finished papers with GitHub Page
       "pages": ["papers/greener-aviation/page-01.webp", "…"] } ] }
 ```
 
-(The values above are an example of the shape, not real data.) Newest first. Page pictures are 935 × 1210 px WebP,
+(The values above are an example of the shape, not real data. `number` is the paper's series number, shown on
+its cover and in every header; it's worth showing on the card, e.g. "MSP-001 · Research paper".) Newest first. Page pictures are 935 × 1210 px WebP,
 the same size as the winglets paper's `page-NN.webp`; `cover.webp` is the first page, 480 px wide.
 
 **Suggested change (for Malcolm to approve as a mock-up, per the site's rules):**

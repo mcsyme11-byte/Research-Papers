@@ -35,6 +35,7 @@ ROOT = HERE.parent.parent
 PAPERS = ROOT / "papers"
 sys.path.insert(0, str(HERE))
 import mathsvg  # noqa: E402
+import format_rules  # noqa: E402
 
 CREDIT = "© {year} Malcolm Syme · mcsyme11@gmail.com"
 AUTHOR = "Malcolm Syme"
@@ -42,6 +43,7 @@ SITE = "https://mcsyme11-byte.github.io/Research-Papers/"
 STATUSES = ("outline", "draft", "review", "published")
 SLUG = re.compile(r"^_?[a-z0-9]+(-[a-z0-9]+)*$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+NUMBER = re.compile(r"^MSP-\d{3}$")
 PAGE_DPI = 110          # Letter at 110 dpi = 935 x 1210 px, the size of the winglets paper's page pictures
 FORMAT_VERSION = 1      # of index.json; a change to its fields goes to the portfolio chat as a hand-off
 LIMITS = {"title": 120, "subtitle": 160, "summary": 200, "keywords": 8, "abstract_min": 80, "abstract_max": 300,
@@ -136,14 +138,16 @@ class Paper:
         p, m = self.problems, self.meta
         if not m:
             return self
-        known = {"title", "short", "subtitle", "date", "revision", "status", "show", "cleared", "summary", "abstract",
-                 "keywords", "related"}
+        known = {"number", "title", "short", "subtitle", "date", "revision", "status", "show", "cleared", "summary",
+                 "abstract", "keywords", "related"}
         for k in m:
             if k not in known:
                 p.append(f'paper.json: unknown field "{k}" (allowed: {", ".join(sorted(known))})')
-        for k in ("title", "date", "revision", "status", "show"):
+        for k in ("number", "title", "date", "revision", "status", "show"):
             if k not in m:
                 p.append(f'paper.json: "{k}" is missing')
+        if "number" in m and not NUMBER.match(str(m["number"])):
+            p.append('paper.json: "number" is the series number, MSP- and three digits (e.g. MSP-001)')
         if not isinstance(m.get("title", ""), str) or not m.get("title", "").strip():
             p.append('paper.json: "title" must be text')
         elif len(m["title"]) > LIMITS["title"]:
@@ -202,6 +206,8 @@ class Paper:
         for name, why in (("abstract", "the abstract goes in paper.json"),):
             if re.search(rf"^#\s+{name}\s*$", self.md, re.M | re.I):
                 p.append(f"paper.md: no '# Abstract' section; {why}")
+
+        p.extend(format_rules.markdown(self.md, self.status == "published" and not self.template))
 
         keys = bib_keys(self.bib)
         dupes = {k for k in keys if keys.count(k) > 1}
@@ -286,11 +292,14 @@ def body_html(paper, errors):
     return toc.replace("<!--TOC-->", "").strip(), body.strip()
 
 
+def when(d):
+    d = dt.date.fromisoformat(d)
+    return f"{d:%B} {d.day}, {d.year}"
+
+
 def cover_html(paper, toc):
     m, e = paper.meta, html.escape
-    date = dt.date.fromisoformat(m["date"])
-    when = f"{date:%B} {date.day}, {date.year}"
-    year = date.year
+    year = dt.date.fromisoformat(m["date"]).year
     kw = ", ".join(m.get("keywords", []))
     patch = (ROOT / "brand" / "export" / "ms-papers-patch-512.png").as_uri()
     draft = paper.status != "published" or paper.template
@@ -299,17 +308,43 @@ def cover_html(paper, toc):
     sections = toc.count("<li")
     return f"""
 <section class="cover">
-  <img class="patch" src="{patch}" alt="MS Papers / Research patch">
-  <p class="kicker">MS Papers · Research</p>
-  <h1 class="title">{e(m['title'])}</h1>
-  {f'<p class="subtitle">{e(m["subtitle"])}</p>' if m.get('subtitle') else ''}
-  <p class="byline">{AUTHOR}</p>
-  <p class="dateline">{when} · Revision {m['revision']}{f' · <span class="st">{status}</span>' if draft and status else ''}</p>
-  {f'<div class="abstract"><h2>Abstract</h2>{abstract}{f"<p class=kw><b>Keywords:</b> {e(kw)}</p>" if kw else ""}</div>' if abstract else ''}
-  <p class="cover-credit">{e(CREDIT.format(year=year))}<br>Text and figures drawn for this paper: CC BY-NC 4.0.
-  Figures from other sources keep their owners' terms, given in each caption.</p>
+  <div class="band">
+    <img class="patch" src="{patch}" alt="MS Papers / Research patch">
+    <p class="kicker">MS Papers · Research<span class="no">{e(m.get('number', ''))}</span></p>
+    <h1 class="title">{e(m['title'])}</h1>
+    {f'<p class="subtitle">{e(m["subtitle"])}</p>' if m.get('subtitle') else ''}
+  </div>
+  <div class="cover-body">
+    <p class="byline">{AUTHOR}</p>
+    <p class="dateline">{when(m['date'])} · Revision {m['revision']}{f' · <span class="st">{status}</span>' if draft and status else ''}</p>
+    {f'<div class="abstract"><h2>Abstract</h2>{abstract}{f"<p class=kw><b>Keywords:</b> {e(kw)}</p>" if kw else ""}</div>' if abstract else ''}
+  </div>
+  <p class="cover-credit">{e(CREDIT.format(year=year))} · CC BY-NC 4.0<br>Figures from other sources keep their
+  owners' terms, given in each caption.</p>
 </section>
 {f'<nav class="contents"><h2>Contents</h2>{toc}</nav>' if sections >= 4 else ''}"""
+
+
+def back_html(paper):
+    m, e = paper.meta, html.escape
+    year = dt.date.fromisoformat(m["date"]).year
+    patch = (ROOT / "brand" / "export" / "ms-papers-patch-256.png").as_uri()
+    url = f"{SITE}papers/{paper.slug}/{paper.slug}.pdf"
+    cite = (f'M. Syme, &ldquo;{e(m["title"])},&rdquo; <i>MS Papers / Research</i>, {e(m.get("number", ""))}, '
+            f'rev. {m["revision"]}, {when(m["date"])}. [Online]. Available: {e(url)}')
+    return f"""
+<section class="back">
+  <div class="back-inner">
+    <img class="patch" src="{patch}" alt="">
+    <p class="series">MS Papers · Research</p>
+    <p class="about">A series of formal research papers on aerospace and aviation, each built only on published,
+    checkable sources, with every claim cited and every figure's source given.</p>
+    <div class="how-cite"><h2>How to cite this paper</h2><p>{cite}</p></div>
+    <p class="back-credit">{e(CREDIT.format(year=year))}<br>Text and figures drawn for this paper are licensed under
+    CC BY-NC 4.0 (creativecommons.org/licenses/by-nc/4.0). &ldquo;MS Papers / Research&rdquo; and its patch are marks
+    of Malcolm Syme.<br>{e(SITE.replace("https://", "").rstrip("/"))}</p>
+  </div>
+</section>"""
 
 
 def page_html(paper, errors):
@@ -318,16 +353,19 @@ def page_html(paper, errors):
     year = dt.date.fromisoformat(m["date"]).year
     draft = paper.template or paper.status != "published"
     short = m.get("short") or m["title"]
+    mark = (ROOT / "brand" / "export" / "ms-papers-mark-small-32.png").as_uri()
     return f"""<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8">
 <title>{html.escape(m['title'])}</title><meta name="author" content="{AUTHOR}">
 <meta name="description" content="{html.escape(m.get('summary') or '')}">
 <meta name="keywords" content="{html.escape(', '.join(m.get('keywords', [])))}">
 <style>{css()}</style></head>
 <body class="{'is-draft' if draft else ''}">
-<div class="run-title">{html.escape(short)}</div>
-<div class="run-credit">{html.escape(CREDIT.format(year=year))}</div>
+<div class="run-title"><span class="no">{html.escape(m.get('number', ''))}</span>{html.escape(short)}</div>
+<div class="run-series"><img src="{mark}" alt="">MS Papers · Research</div>
+<div class="run-credit">{html.escape(CREDIT.format(year=year))} · CC BY-NC 4.0</div>
 {cover_html(paper, toc)}
 <main>{body}</main>
+{back_html(paper)}
 </body></html>"""
 
 
@@ -340,6 +378,7 @@ def build_pdf(paper, out_dir, errors):
     HTML(string=doc, base_url=str(paper.dir) + "/").write_pdf(
         pdf, pdf_identifier=paper.slug.encode(), metadata={"title": m["title"], "authors": [AUTHOR],
                                                            "keywords": m.get("keywords", [])})
+    errors.extend("format: " + x for x in format_rules.pdf(pdf, paper))
     return pdf
 
 
@@ -368,6 +407,7 @@ def entry(paper, pdf, pages, size):
     base = f"papers/{paper.slug}/"
     return {
         "slug": paper.slug,
+        "number": m.get("number", ""),
         "title": m["title"],
         "subtitle": m.get("subtitle", ""),
         "date": m["date"],
@@ -417,7 +457,15 @@ Also on the <a href="https://mcsyme11-byte.github.io/studies/">Studies page</a>.
 def load_all():
     if not PAPERS.is_dir():
         return []
-    return [Paper(d).load().check() for d in sorted(PAPERS.iterdir()) if d.is_dir()]
+    papers = [Paper(d).load().check() for d in sorted(PAPERS.iterdir()) if d.is_dir()]
+    seen = {}
+    for p in papers:
+        n = p.meta.get("number")
+        if n and not p.template:
+            if n in seen:
+                p.problems.append(f'paper.json: "number" {n} is already used by {seen[n]}; take the next free one')
+            seen.setdefault(n, p.slug)
+    return papers
 
 
 def report(papers):

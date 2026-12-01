@@ -1,4 +1,5 @@
 {
+  "number": "MSP-001",
   "title": "Greener Aviation",
   "subtitle": "How aviation can cut its emissions and noise",
   "date": "2026-12-01",
@@ -8,5 +9,11 @@
   "cleared": "",
   "summary": "",
   "abstract": "",
-  "keywords": ["aviation emissions", "aircraft noise", "wing efficiency", "electric aircraft", "hybrid aircraft"]
+  "keywords": [
+    "aviation emissions",
+    "aircraft noise",
+    "wing efficiency",
+    "electric aircraft",
+    "hybrid aircraft"
+  ]
 }

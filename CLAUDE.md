@@ -18,6 +18,23 @@ or commit a PDF yourself (`*.pdf` is ignored); a paper is public only when its `
 (GitHub › Actions). The list's format belongs to this repository; a change to it goes to the portfolio chat as a
 hand-off first.
 
+## The three most important rules (every chat, every time)
+
+1. **Formatting belongs to the builder, never to a paper (Malcolm's rule, Dec 1, 2026).** Every paper gets the
+   same professional look automatically from `dev/papers/paper.css` and `build_papers.py`: the navy cover band
+   with the patch, the paper number, the small patch and series name in every header, the credit and licence in
+   every footer, numbered sections, figures and tables, the Key findings box and the back page. A paper's chat
+   writes **plain Markdown only**, using just the elements in `papers/_template/paper.md` and the rules in
+   `docs/PROJECT-NOTES.md` ("Formatting"): no HTML, no styles, sizes, colours or fonts, no hand-made numbering,
+   no fake headings, no page breaks. Only the General/Files chat changes the look, and only after Malcolm
+   approves a mock-up.
+2. **The automatic format check must pass (Malcolm's rule, Dec 1, 2026).** `dev/papers/format_rules.py` checks the
+   text on every `--check` and every built PDF on every push (page size, fonts, header and footer on every page,
+   cover, number, back page, nothing past the margins, no DRAFT, figure sharpness, table captions, the Key
+   findings box). Any problem on a published paper stops publishing. Never switch a check off or work around it
+   to get a paper through; fix the paper, or bring the problem to the General/Files chat.
+3. **Never publish without Malcolm's clearance (his rule, Dec 1, 2026).** See the first standing rule below.
+
 ## Standing rules
 
 - **Never publish without Malcolm's clearance (his rule, Dec 1, 2026).** Nothing goes to the portfolio site, and no
@@ -32,8 +49,11 @@ hand-off first.
   "Source: …"; never invent data, quotes, page numbers or references. Follow the source rules in
   `docs/PROJECT-NOTES.md`. If a source can't be found, the claim doesn't go in.
 - Papers may cite earlier papers (e.g. the winglets paper) but never repeat them.
-- **Before every push:** `python3 dev/papers/build_papers.py --check` and `python3 dev/check_wording.py` pass. Look at
-  a paper's pages (`--preview`) before its status changes to `review` or `published`.
+- **Before every push:** `python3 dev/papers/build_papers.py --check` and `python3 dev/check_wording.py` pass. Before
+  a paper's status changes to `review` or `published`, build it with `--preview`, read the format check's result
+  (it must list nothing) and look at every page.
+- **Paper numbers:** each paper has a series number, `MSP-001`, `MSP-002`…, taken when its folder is made: the next
+  number not used in `papers/`. It never changes and is never reused. `MSP-000` is the template.
 - **After every finished change:** commit and push to `main` with a short plain-English message, and update
   `docs/ROADMAP.md` (remove what's done), `CHANGELOG.md` and, for milestones, `docs/HISTORY.md`. A new paper also
   goes in the README's Papers table.

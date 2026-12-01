@@ -15,6 +15,7 @@ from matplotlib.mathtext import MathTextParser, math_to_image  # noqa: E402
 
 rcParams["mathtext.fontset"] = "stix"     # a serif maths font that sits well beside Gelasio
 rcParams["svg.fonttype"] = "path"          # glyphs as outlines: the same on every device
+rcParams["savefig.transparent"] = True     # no white box behind equations on the cream page
 INK = "#141B26"
 _parser = MathTextParser("path")
 

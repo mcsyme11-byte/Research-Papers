@@ -10,6 +10,12 @@ question the paper answers, why it matters, and what each section covers.
 Every claim that isn't common knowledge is cited by its key in `references.bib`, like this: aerofoils of the NACA
 four-digit family are defined by closed-form equations [@abbott1959]. Two sources at once: [@abbott1959; @anderson2017].
 
+::: key-findings
+- Three to five short points: what the paper found, in plain words.
+- Each point is backed up later in the paper.
+- The box comes at the end of the introduction.
+:::
+
 ## A subsection
 
 Equations are written in TeX. Inline: the induced drag coefficient is $C_{D,i} = C_L^2 / (\pi e A\!R)$

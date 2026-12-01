@@ -1,4 +1,5 @@
 {
+  "number": "MSP-000",
   "title": "Paper Title in Title Case",
   "short": "Short title for the page header",
   "subtitle": "An optional subtitle that says what the paper sets out to show",
@@ -9,6 +10,14 @@
   "cleared": "",
   "summary": "One sentence for the portfolio card: what the paper shows, in plain words.",
   "abstract": "The abstract is written last. In 150 to 250 words it states the question the paper answers, how it was answered, what was found and why it matters, without citations. It doubles as the summary on the portfolio's Studies page.\n\nA second paragraph is allowed when it helps.",
-  "keywords": ["aerodynamics", "example"],
-  "related": [{ "label": "Studies page", "url": "https://mcsyme11-byte.github.io/studies/" }]
+  "keywords": [
+    "aerodynamics",
+    "example"
+  ],
+  "related": [
+    {
+      "label": "Studies page",
+      "url": "https://mcsyme11-byte.github.io/studies/"
+    }
+  ]
 }

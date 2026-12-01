@@ -8,18 +8,22 @@
 @page {
   size: letter; margin: 22mm 22mm 22mm 22mm; background: var(--cream);
   @top-left    { content: element(runtitle); vertical-align: bottom; padding-bottom: 4mm; }
-  @top-right   { content: "MS Papers · Research"; font: 600 7.5pt "Gelasio", serif; letter-spacing: .16em;
-                 text-transform: uppercase; color: var(--brass-ink); vertical-align: bottom; padding-bottom: 4mm; }
+  @top-right   { content: element(runseries); vertical-align: bottom; padding-bottom: 4mm; }
   @bottom-left { content: element(runcredit); vertical-align: top; padding-top: 4mm; }
   @bottom-right { content: counter(page) " of " counter(pages); font: 8pt "Gelasio", serif; color: var(--soft);
                   vertical-align: top; padding-top: 4mm; }
 }
-@page cover { @top-left { content: none } @top-right { content: none } @bottom-left { content: none }
+@page cover { margin: 0; @top-left { content: none } @top-right { content: none } @bottom-left { content: none }
               @bottom-right { content: none } }
-body.is-draft { }
-@page :first { margin-top: 18mm; }
+@page back  { @top-left { content: none } @top-right { content: none } @bottom-left { content: none }
+              @bottom-right { content: none } }
 
 .run-title  { position: running(runtitle); font: italic 8.5pt "Gelasio", serif; color: var(--soft); }
+.run-title .no { font: 600 7.5pt "Gelasio", serif; font-style: normal; letter-spacing: .12em; color: var(--brass-ink);
+                 padding-right: 2.2mm; margin-right: 2.2mm; border-right: .5pt solid var(--rule); }
+.run-series { position: running(runseries); font: 600 7.5pt "Gelasio", serif; letter-spacing: .16em;
+              text-transform: uppercase; color: var(--brass-ink); }
+.run-series img { width: 4.6mm; height: 4.6mm; vertical-align: -1.4mm; margin-right: 1.8mm; }
 .run-credit { position: running(runcredit); font: 8pt "Gelasio", serif; color: var(--soft); }
 body.is-draft .run-title::after { content: "  ·  DRAFT"; font-style: normal; font-weight: 700;
                                   letter-spacing: .14em; color: #9A3B2E; }
@@ -32,26 +36,31 @@ em, i { font-style: italic; }
 strong, b { font-weight: 700; color: var(--navy); }
 sub, sup { font-size: 70%; line-height: 0; }
 
-/* ---------- cover ---------- */
-.cover { page: cover; text-align: center; padding-top: 8mm; break-after: page; }
-.cover .patch { width: 46mm; height: 46mm; }
-.kicker { font: 600 8.5pt "Gelasio", serif; letter-spacing: .24em; text-transform: uppercase; color: var(--brass-ink);
-          margin: 6mm 0 3mm; text-align: center; }
-.cover h1.title { font: 400 25pt/1.18 "Gelasio", serif; color: var(--navy); margin: 0 12mm 3mm; padding: 0; border: none;
+/* ---------- cover: a navy band with the patch and title, then cream ---------- */
+.cover { page: cover; position: relative; height: 279.4mm; break-after: page; text-align: center; }
+.band { background: var(--navy); color: #EDE6D3; padding: 20mm 24mm 13mm; border-bottom: 2.2pt solid var(--brass); }
+.band .patch { width: 44mm; height: 44mm; }
+.kicker { font: 600 8.5pt "Gelasio", serif; letter-spacing: .26em; text-transform: uppercase; color: var(--brass);
+          margin: 6mm 0 4mm; text-align: center; }
+.kicker .no { margin-left: 3mm; padding-left: 3mm; border-left: .6pt solid #7E6A45; letter-spacing: .16em; }
+.cover h1.title { font: 400 26pt/1.16 "Gelasio", serif; color: #F6F1E4; margin: 0 6mm 3mm; padding: 0; border: none;
                   text-align: center; hyphens: none; }
-.subtitle { font: italic 13pt/1.35 "Gelasio", serif; color: var(--soft); margin: 0 14mm 5mm; text-align: center;
+.cover h1.title::before { content: none; }
+.subtitle { font: italic 12.5pt/1.35 "Gelasio", serif; color: #C9C2B1; margin: 0 10mm; text-align: center;
             hyphens: none; }
-.byline { font: 600 11.5pt "Gelasio", serif; color: var(--navy); text-align: center; margin: 6mm 0 1mm;
-          letter-spacing: .04em; }
+.cover-body { padding: 9mm 30mm 0; }
+.byline { font: 600 11.5pt "Gelasio", serif; color: var(--navy); text-align: center; margin: 0 0 1mm;
+          letter-spacing: .05em; }
 .dateline { font-size: 9.5pt; color: var(--soft); text-align: center; }
 .dateline .st { color: #9A3B2E; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-.abstract { text-align: left; margin: 9mm 6mm 0; padding: 5mm 7mm 3mm; border-top: 1.2pt solid var(--brass);
+.abstract { text-align: left; margin: 7mm 0 0; padding: 4.5mm 7mm 2.5mm; border-top: 1.2pt solid var(--brass);
             border-bottom: .6pt solid var(--rule); background: #F4EEDF; }
 .abstract h2 { font: 600 8.5pt "Gelasio", serif; letter-spacing: .2em; text-transform: uppercase;
                color: var(--brass-ink); margin: 0 0 2.5mm; }
-.abstract p { font-size: 10pt; line-height: 1.5; }
-.abstract .kw { font-size: 9pt; color: var(--soft); text-align: left; margin-top: 2mm; }
-.cover-credit { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8pt; color: var(--soft);
+.abstract h2::before { content: none; }
+.abstract p { font-size: 9.6pt; line-height: 1.48; }
+.abstract .kw { font-size: 8.8pt; color: var(--soft); text-align: left; margin-top: 2mm; }
+.cover-credit { position: absolute; bottom: 12mm; left: 0; right: 0; font-size: 7.8pt; color: var(--soft);
                 text-align: center; line-height: 1.5; }
 
 /* ---------- contents ---------- */
@@ -122,3 +131,27 @@ img.m { display: inline; }
 .csl-right-inline { flex: 1; overflow-wrap: anywhere; }
 .footnotes { font-size: 9pt; border-top: .6pt solid var(--rule); margin-top: 6mm; padding-top: 2mm; }
 hr { border: none; border-top: .6pt solid var(--rule); margin: 5mm 0; }
+
+/* ---------- key findings: one brass-edged box after the introduction ---------- */
+.key-findings { margin: 5mm 0 6mm; padding: 4mm 6mm 2.5mm 7mm; background: #F4EEDF; border-left: 2.4pt solid var(--brass);
+                break-inside: avoid; }
+.key-findings::before { content: "Key findings"; display: block; font: 600 8.5pt "Gelasio", serif;
+                        letter-spacing: .2em; text-transform: uppercase; color: var(--brass-ink); margin-bottom: 2mm; }
+.key-findings ul { margin: 0 0 1.5mm; padding-left: 5mm; }
+.key-findings li { margin: 1mm 0; font-size: 10.2pt; }
+.key-findings li::marker { color: var(--brass-ink); }
+
+/* ---------- back page ---------- */
+.back { page: back; break-before: page; height: 235mm; position: relative; }
+.back-inner { position: absolute; bottom: 0; left: 8mm; right: 8mm; text-align: center; }
+.back .patch { width: 26mm; height: 26mm; }
+.back .series { font: 600 8.5pt "Gelasio", serif; letter-spacing: .26em; text-transform: uppercase;
+                color: var(--brass-ink); text-align: center; margin: 3mm 0 2mm; }
+.back .about { font-size: 9.5pt; color: var(--soft); text-align: center; margin: 0 10mm 7mm; }
+.how-cite { text-align: left; border-top: 1.2pt solid var(--brass); border-bottom: .6pt solid var(--rule);
+            padding: 3.5mm 0 1.5mm; margin-bottom: 7mm; }
+.how-cite h2 { font: 600 8.5pt "Gelasio", serif; letter-spacing: .2em; text-transform: uppercase;
+               color: var(--brass-ink); margin: 0 0 2mm; }
+.how-cite h2::before { content: none; }
+.how-cite p { font-size: 9.2pt; text-align: left; overflow-wrap: anywhere; hyphens: none; }
+.back-credit { font-size: 8pt; color: var(--soft); text-align: center; line-height: 1.55; }
