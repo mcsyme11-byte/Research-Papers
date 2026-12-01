@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- Reusable Rockets (Rocketry Lab) started as MSP-005: outline approved by Malcolm, first draft written (status
+  `draft`, not public). Parachute recovery (hobby dual-deploy, the Shuttle's boosters), Falcon 9 propulsive recovery
+  and Electron's helicopter catch compared; ten sources from NASA, SpaceX, Rocket Lab and the National Academies;
+  two figures drawn by `figures/src/recovery.py`.
 - Rule: hand-offs to and from the Fact Check chat also come as a brief paste-ready block for Malcolm.
 - Rocket Propellant Comparison (Rocketry Lab) started as MSP-004: outline approved by Malcolm, first draft written
   (status `draft`, not public). Black powder, two composite reloads for the same case (I218 and I165), a certified

@@ -1,0 +1,48 @@
+{
+ "srb": [
+  {
+   "event": "Separation",
+   "t": 124,
+   "ft": 156000,
+   "km": 47.5488
+  },
+  {
+   "event": "Apogee",
+   "t": 196,
+   "ft": 238000,
+   "km": 72.54240000000001
+  },
+  {
+   "event": "Pilot chute",
+   "t": 349,
+   "ft": 16000,
+   "km": 4.8768
+  },
+  {
+   "event": "Drogue chute",
+   "t": 350,
+   "ft": 15530,
+   "km": 4.733544
+  },
+  {
+   "event": "Main chutes",
+   "t": 371,
+   "ft": 6450,
+   "km": 1.96596
+  },
+  {
+   "event": "Splashdown",
+   "t": 414,
+   "ft": 0,
+   "km": 0.0
+  }
+ ],
+ "srb_impact_ms": {
+  "51 mph": 22.799039999999998,
+  "50 mph": 22.352
+ },
+ "electron_capture_km": 1.9812,
+ "merlin_throttle_fraction": 0.57,
+ "main_chute_to_impact_s": 43,
+ "mean_speed_on_mains_ms": 45.72
+}

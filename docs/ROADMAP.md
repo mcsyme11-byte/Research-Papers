@@ -37,7 +37,7 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check of all four at the end (with the new
 fact-check system he is setting up), then publish all four together once he clears each one.
 
-- [ ] Drafts still to write: Reusable Rockets, then Rocket Landing Simulation. Each takes the next free MSP number
+- [ ] Draft still to write: Rocket Landing Simulation. Each takes the next free MSP number
       when its folder is made (`docs/planned-papers.json` lists them until then).
 - [ ] Once all four drafts are done: status `review` and the fact check of all four.
 - [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
@@ -67,6 +67,15 @@ Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (st
       look for the TRA certification document itself.
 - [ ] The F-1's 265 s has no stated condition (sea level or vacuum) in its source; look for a NASA source that
       states it.
+- [ ] Malcolm says "cleared to publish" for revision 1.
+
+### Reusable Rockets (`papers/reusable-rockets/`, MSP-005)
+
+Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (status `draft`, not public).
+
+- [ ] Malcolm reads the first draft and gives his changes.
+- [ ] No published touchdown speed was found for Electron's first stage, and no official Falcon 9 stage-separation
+      speed or altitude; the paper leaves both out. Add them if an original source turns up.
 - [ ] Malcolm says "cleared to publish" for revision 1.
 
 ## Ideas for later papers
