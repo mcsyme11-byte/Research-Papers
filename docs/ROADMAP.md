@@ -4,8 +4,6 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Repository (General/Files chat)
 
-- [ ] Confirm the first Publish run passed and the published list is live at
-      https://mcsyme11-byte.github.io/Research-Papers/papers/index.json (empty until the first paper is published).
 - [ ] Portfolio: its chat makes the Studies page read the published list (hand-off of Dec 1, 2026), and copies the
       patch from `brand/` from now on.
 - [ ] Decide whether the winglets paper moves into this repository (as `papers/winglets-induced-drag/`), so it is

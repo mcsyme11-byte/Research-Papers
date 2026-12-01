@@ -10,6 +10,7 @@
 - Publish workflow: wording check, paper check and build on every push to main; published papers go to GitHub Pages;
   drafts kept as a download.
 - Paper template (`papers/_template/`) and the Greener Aviation folder (outline).
+- First Publish run passed; the published list is live (empty until the first paper is published).
 - Hand-off to the portfolio chat: read the published list on the Studies page; copy the patch from here.
 
 ---
