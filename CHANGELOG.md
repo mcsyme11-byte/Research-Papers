@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- Winglets and Induced Drag (MSP-002): Malcolm read the draft; status now `review`. Every sourced number is now
+  cited in its own sentence, ready for the fact check.
 - Fact-check rule and gate: every source checked against the source itself by a fresh check, recorded in each
   paper's `factcheck.json`; every number cited or recorded as a worked calculation; `dev/papers/fact_rules.py`
   blocks publishing until complete; `--factcheck <folder>` lists what's left.

@@ -19,9 +19,9 @@ detailed public data exist.
 
 ::: key-findings
 - Induced drag comes from the vortices at a wing's tips; it falls as the wing's aspect ratio and span efficiency rise.
-- For the same added bending load at the wing root, a winglet gives two to five times the benefit of a longer wing on an untwisted wing, and about 1.5 to 2 times on a twisted one.
-- NASA flight tests in 1979 and 1980 measured 20% less induced drag and a 7% better lift-to-drag ratio with winglets.
-- In airline service, winglets cut fuel burn by about 3.5 to 5.5%, with a matching cut in carbon dioxide.
+- For the same added bending load at the wing root, a winglet gives two to five times the benefit of a longer wing on an untwisted wing, and about 1.5 to 2 times on a twisted one [@heyson1977].
+- NASA flight tests in 1979 and 1980 measured 20% less induced drag and a 7% better lift-to-drag ratio with winglets [@spinoff2010].
+- In airline service, winglets cut fuel burn by about 3.5 to 5.5%, with a matching cut in carbon dioxide [@southwest2014].
 - Airport wingspan limits help explain why narrow-body airliners turn their wingtips upward while long-haul aircraft can add span instead.
 :::
 
@@ -97,7 +97,7 @@ the span moves lift further from the fuselage, which increases the **bending mom
 load that the wing structure must carry where it joins the fuselage. A larger bending moment needs a stronger,
 heavier wing [@heyson1977].
 
-In 1977, NASA researchers compared the two approaches directly. For the same increase in wing root bending moment,
+In 1977, NASA researchers compared the two approaches directly [@heyson1977]. For the same increase in wing root bending moment,
 a properly designed winglet gave **two to five times** the efficiency gain of a wingtip extension on an untwisted
 wing. On a wing with 5° of washout, a twist that lowers the angle of the tip, the advantage was smaller, about 1.5
 to 2 times [@heyson1977]. A winglet therefore gets more drag reduction out of the same extra load on the wing.
@@ -113,7 +113,7 @@ The same study identified the main design variables [@heyson1977]:
 # From theory to standard equipment
 
 The idea of blocking the flow around a wingtip is over a century old, but winglets became practical only after
-NASA research in the 1970s, prompted by the 1973 oil crisis.
+NASA research in the 1970s, prompted by the 1973 oil crisis [@spinoff2010].
 
 | Year | Milestone |
 |------|-----------|
@@ -151,7 +151,8 @@ Table: The five main wingtip devices on airliners. Source: the references given 
 
 Raked wingtips take a different approach. Instead of turning the tip upward, they add span with a sharply swept,
 tapered section. For the 777-300ER, Boeing expected a 2% improvement in fuel efficiency, worth as much as
-US$140,000 in fuel per aircraft per year, along with a shorter takeoff distance and better climb performance. Boeing
+US$140,000 in fuel per aircraft per year, along with a shorter takeoff distance and better climb performance
+[@boeing2002]. Boeing
 notes that the choice between raked wingtips and winglets depends on the situation and the aircraft model
 [@boeing2002].
 
@@ -261,11 +262,11 @@ aerodynamic testing.
 Winglets reduce induced drag by weakening the vortices that form at a wing's tips whenever the wing makes lift,
 which raises the wing's span efficiency. They are often chosen instead of a longer wing because, for the same added
 bending load at the wing root, they give more benefit: two to five times as much on an untwisted wing and about 1.5
-to 2 times on a twisted one, according to NASA's 1977 study. NASA's KC-135 flight tests in 1979 and 1980 confirmed
-the idea in real flight, with 20% less induced drag and a 7% better lift-to-drag ratio.
+to 2 times on a twisted one, according to NASA's 1977 study [@heyson1977]. NASA's KC-135 flight tests in 1979 and
+1980 confirmed the idea in real flight, with 20% less induced drag and a 7% better lift-to-drag ratio [@spinoff2010].
 
 In airline service today, winglets save roughly 3.5 to 5.5% of fuel on aircraft such as the A320 and 737, with a
-matching cut in carbon dioxide. Those savings come at a cost: a stronger and heavier wing structure, and the need to
+matching cut in carbon dioxide [@southwest2014; @airbus2009]. Those savings come at a cost: a stronger and heavier wing structure, and the need to
 stay within airport wingspan limits. The range of designs in service, from wingtip fences to Sharklets, Split
 Scimitars and raked wingtips, shows that there is no single right answer; each is a compromise between
 aerodynamics, structure and the way the aircraft is flown.

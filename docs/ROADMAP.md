@@ -22,11 +22,11 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of the 23 November version.
 
-- [ ] Malcolm reads the first draft (status `draft`) and gives his changes.
-- [ ] A350 winglet height (about 4.4 m) has no published source: Airbus does not give it. Malcolm chose to keep it
-      as a marked estimate; look again for an Airbus or other original source before `review`.
+- [ ] Fact check (status `review`): a fresh check that didn't write the paper fills in `factcheck.json`. The
+      paper's own numbers (the 1:35 scale, the model's full-size dimensions, the worked example) go in
+      `"calculations"`. Malcolm's decision (Dec 1, 2026): the A350 winglet height (about 4.4 m) stays as a marked,
+      unofficial estimate, because Airbus does not publish it.
 - [ ] Decide whether to link the model's CAD files (`related` in `paper.json`); they would need a public home first.
-- [ ] Check every claim against its source again (status `review`); look at every page with `--preview`.
 - [ ] Malcolm says "cleared to publish" for revision 2; then `published`, `show: true` and that day's date in
       `cleared`.
 
@@ -48,7 +48,6 @@ Outline approved by Malcolm on Dec 1, 2026; first draft written the same day (st
       its fin flutter check uses a hobby form of NACA TN 4197 with an extra factor of 2, which makes the flutter
       speed √2 too high (618 m/s; with TN 4197 eq. 18 and its 3.0 GPa it is 437 m/s, still 2.7 times the top speed),
       and its 3.0 GPa for G10 has no source. Its "within 4 %" agreement is in fact within 1.7 %.
-- [ ] Check every claim against its source again (status `review`); look at every page with `--preview`.
 - [ ] Malcolm says "cleared to publish" for revision 1; then `published`, `show: true` and that day's date in
       `cleared`.
 - [ ] Later revision: add Alpha I's flight data (apogee and drag from the altimeter, the parachute drop test).
