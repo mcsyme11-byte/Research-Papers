@@ -5,9 +5,9 @@
   "subtitle": "How wingtip devices make airliners more efficient",
   "date": "2026-12-01",
   "revision": 2,
-  "status": "review",
-  "show": false,
-  "cleared": "",
+  "status": "published",
+  "show": true,
+  "cleared": "2026-12-01",
   "summary": "How winglets cut the drag that comes from making lift, why they often beat a longer wing, and what they save in airline service.",
   "abstract": "Every wing that makes lift also makes induced drag, through the vortices that form at its tips. This paper explains where induced drag comes from, how winglets reduce it, and why airliners so often carry winglets instead of a longer wing. It draws on NASA research, manufacturer and airline publications, and published aircraft data, with a worked example based on the Airbus A320 wing.\n\nA winglet weakens the tip vortex and raises the wing's span efficiency. NASA's 1977 study found that, for the same added bending load at the wing root, a winglet gives two to five times the benefit of a span extension on an untwisted wing, and about 1.5 to 2 times on a twisted one; NASA flight tests on a KC-135 in 1979 and 1980 then measured 20% less induced drag and a 7% better lift-to-drag ratio. In airline service, winglets save about 3.5 to 5.5% of fuel, with a matching cut in carbon dioxide. The paper compares the five main wingtip devices in service, sets their savings against their costs in structure and airport compatibility, and shows a 1:35 scale model that places seven wingtip designs side by side on one wing. It concludes that each design is a compromise between aerodynamics, structure and the way the aircraft is flown.",
   "keywords": [

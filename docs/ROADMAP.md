@@ -6,8 +6,10 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 - [ ] Portfolio: its chat makes the Studies page read the published list (hand-off of Dec 1, 2026), and copies the
       patch from `brand/` from now on.
-- [ ] Once Malcolm clears the winglets paper (MSP-002) to publish: hand-off to the portfolio chat to replace the
-      Studies page's own copy (`assets/studies/winglets/`, the 28 October version) with the published list's entry.
+- [ ] Winglets paper (MSP-002) is published (Dec 1, 2026): pass the hand-off
+      `docs/handoffs/2026-12-01 - Winglets - published, for the portfolio.md` to the portfolio chat, so the Studies
+      page replaces its own copy (`assets/studies/winglets/`, the 28 October version) with the published list's
+      entry.
 - [ ] Later, if wanted: a Project Record PDF of the whole repository, like MS 3D Printing's.
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
@@ -24,10 +26,9 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of the 23 November version.
 
-- [ ] Malcolm reads revision 2 (fact check complete Dec 1, 2026; download it from the latest Publish run).
 - [ ] Decide whether to link the model's CAD files (`related` in `paper.json`); they would need a public home first.
-- [ ] Malcolm says "cleared to publish" for revision 2; then `published`, `show: true` and that day's date in
-      `cleared`.
+- Revision 2 published Dec 1, 2026 (fact check complete; cleared by Malcolm). Any change now is revision 3 and
+  needs a new fact check and clearance.
 
 ## Rocketry Lab (one chat, four papers, one at a time)
 

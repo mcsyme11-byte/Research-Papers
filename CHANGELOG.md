@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- **Winglets and Induced Drag (MSP-002), revision 2, published:** fact check complete, cleared by Malcolm on
+  Dec 1, 2026. It is the first paper in the published list.
 - Winglets and Induced Drag (MSP-002): fact check of revision 2 complete. All 15 cited sources confirmed (three
   replaced with sources that can be opened), every worked number redone, including the model's dimensions from
   `winglet_model.py`; the A350 height kept as Malcolm's marked estimate. Ready for Malcolm's review.
