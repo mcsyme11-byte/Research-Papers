@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- Winglets and Induced Drag (MSP-002): the 11 fact-check items fixed. The textbook, NACA book and ICAO references
+  are replaced with open sources (NASA Glenn, NACA Report 824 and NZ CAA Part 139). Claims are reworded to match
+  their sources, a dead Airbus link is updated, and the CAD script is added for the model's dimensions. Back to
+  the Fact Check chat for a re-check.
 - Rocket Landing Simulation (Rocketry Lab) started as MSP-006: outline approved by Malcolm, first draft written
   (status `draft`, not public). A one-dimensional model (`figures/src/landing_sim.py`) lands the Alpha I design
   under parachutes and on an idealized landing motor, with a timing-error study; two figures. All four Rocketry Lab

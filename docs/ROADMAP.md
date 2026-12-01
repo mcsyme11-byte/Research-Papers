@@ -24,12 +24,9 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of the 23 November version.
 
-- [ ] Fact check, first pass done Dec 1, 2026: 6 sources and every worked number confirmed; the A350 height is
-      recorded as Malcolm's decision. Winglets chat: fix the 11 items in the hand-off
-      `docs/handoffs/2026-12-01 - Fact Check - winglets revision 2.md` (a dead Airbus link, three sources that
-      can't be opened, wording that goes beyond its source). Malcolm: send the model's CAD dimensions so the
-      model wing's full-size figures can be checked.
-- [ ] Fact Check chat: re-check the fixed items, then run `--factcheck winglets-induced-drag` until complete.
+- [ ] Fact Check chat: re-check the fixed items (hand-off `docs/handoffs/2026-12-01 - Winglets - fixes for the fact
+      check.md`; the model's dimensions are now in `figures/src/winglet_model.py`), then run
+      `--factcheck winglets-induced-drag` until complete.
 - [ ] Decide whether to link the model's CAD files (`related` in `paper.json`); they would need a public home first.
 - [ ] Malcolm says "cleared to publish" for revision 2; then `published`, `show: true` and that day's date in
       `cleared`.
