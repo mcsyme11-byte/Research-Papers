@@ -1,0 +1,61 @@
+<p align="center">
+  <img src="brand/export/ms-papers-patch-256.png" width="160" height="160" alt="MS Papers / Research mission patch">
+</p>
+
+<h1 align="center">MS Papers / Research</h1>
+
+<p align="center"><b>Formal research papers on aerospace and aviation, from proven sources with full citations.</b><br>
+By Malcolm Syme · mcsyme11@gmail.com</p>
+
+<p align="center">
+  <a href="https://mcsyme11-byte.github.io/Research-Papers/">Read the papers</a> ·
+  <a href="https://mcsyme11-byte.github.io/studies/">Studies page</a> ·
+  <a href="https://mcsyme11-byte.github.io/">Portfolio</a>
+</p>
+
+---
+
+Each paper stands on its own: one question, answered from published, checkable sources, with every claim cited and
+every figure's source given. The papers are written to a professional standard, set in one shared style, and
+published automatically.
+
+## Papers
+
+| Paper | Topic | Status |
+|---|---|---|
+| **Greener Aviation** | How aviation can cut its emissions and noise: wing efficiency, electric and hybrid aircraft, emissions per flight, airport noise | Outline |
+
+## How a paper is published
+
+1. Each paper lives in its own folder in `papers/`: the text (`paper.md`), its details (`paper.json`), its sources
+   (`references.bib`) and its figures (`figures/`).
+2. After every push, GitHub checks every paper (citations, figure sources, wording), builds each published paper's
+   PDF and a picture of every page, and publishes them at
+   [mcsyme11-byte.github.io/Research-Papers](https://mcsyme11-byte.github.io/Research-Papers/)
+   (`.github/workflows/publish.yml`).
+3. The portfolio's Studies page reads the list of published papers from there, so a new paper appears on it a minute
+   or two after it is pushed.
+
+A paper is published only when its `paper.json` says `"status": "published"` and `"show": true`. Drafts are built
+too, marked DRAFT on every page, and kept as a download on the GitHub run. They are never published.
+
+## Repository
+
+| Folder | What's in it |
+|---|---|
+| `papers/` | One folder per paper; `_template/` is the starting point for a new one |
+| `dev/papers/` | The builder: checks, the PDF style, the page pictures and the published list |
+| `dev/check_wording.py` | Keeps personal details out of this public repository |
+| `docs/` | Project notes (format and style), roadmap, history, Claude project setup and hand-offs |
+| `brand/` | The mission patch (master copy) |
+
+## Licence
+
+The papers' text and the figures drawn for them are licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Figures from other sources keep their owners'
+terms, given in each caption. The name, the patch and the tools are not covered; see [`LICENSE.md`](LICENSE.md).
+
+---
+
+<p align="center">© 2026 Malcolm Syme · mcsyme11@gmail.com<br>
+"MS Papers / Research" and its patch are marks of Malcolm Syme.</p>

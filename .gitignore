@@ -1,0 +1,7 @@
+# Built by GitHub on every push; never committed
+_site/
+_drafts/
+*.pdf
+__pycache__/
+.DS_Store
+Thumbs.db

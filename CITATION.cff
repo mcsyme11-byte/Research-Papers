@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "MS Papers / Research"
+message: "If you use these papers, please cite them as below."
+type: software
+authors:
+  - family-names: Syme
+    given-names: Malcolm
+    email: mcsyme11@gmail.com
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/mcsyme11-byte/Research-Papers"
+url: "https://mcsyme11-byte.github.io/Research-Papers/"

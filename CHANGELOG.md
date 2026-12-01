@@ -1,0 +1,16 @@
+# Change log
+
+## 2026-12-01
+
+- Repository set up: README, CLAUDE.md, licence (CC BY-NC 4.0; name, patch and tools excluded), project notes,
+  roadmap, history and Claude project setup.
+- Mission patch adopted from the portfolio site (commit 6937d48); `brand/` is now its master copy.
+- Paper builder (`dev/papers/`): checks every paper, builds the PDF (Gelasio, IEEE citations, numbered sections,
+  figures and tables, equations), draws every page and writes the published list.
+- Publish workflow: wording check, paper check and build on every push to main; published papers go to GitHub Pages;
+  drafts kept as a download.
+- Paper template (`papers/_template/`) and the Greener Aviation folder (outline).
+- Hand-off to the portfolio chat: read the published list on the Studies page; copy the patch from here.
+
+---
+© 2026 Malcolm Syme · mcsyme11@gmail.com

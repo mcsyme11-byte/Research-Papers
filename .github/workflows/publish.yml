@@ -1,0 +1,86 @@
+# MS Papers / Research · Publish · © 2026 Malcolm Syme · mcsyme11@gmail.com
+#
+# After every push to main: runs the wording check, checks every paper (dev/papers/build_papers.py), builds the PDF
+# and page pictures of each published paper, and publishes them with GitHub Pages together with the list the
+# developer's portfolio reads:
+#   https://mcsyme11-byte.github.io/Research-Papers/papers/index.json
+# so a paper set to "status": "published" and "show": true is on the portfolio's Studies page a minute or two after
+# it is pushed. Drafts are built too and kept as a download on the run (Actions > the run > Artifacts >
+# draft-papers), never published. If any check fails, nothing is published: the site stays as it was, the run
+# lists every problem and GitHub emails the developer. It never changes anything in the repository.
+# Needs, once: Settings > Pages > Source: GitHub Actions.  Run it by hand: Actions > Publish > Run workflow.
+
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Tools (pdftoppm, the libraries WeasyPrint draws with, and the Python packages)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends poppler-utils libpango-1.0-0 libpangoft2-1.0-0 \
+            libharfbuzz-subset0 fonts-dejavu-core
+          pip install --quiet -r dev/papers/requirements.txt
+
+      - name: Wording check (nothing personal in a public repository)
+        run: python3 dev/check_wording.py
+
+      - name: Check and build every paper
+        run: python3 dev/papers/build_papers.py --out _site --drafts _drafts
+
+      - name: Keep the drafts as a download
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: draft-papers
+          path: _drafts
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Summary
+        run: |
+          python3 - >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json
+          d = json.load(open("_site/papers/index.json"))
+          print(f"### MS Papers / Research: {len(d['papers'])} published paper(s)")
+          for p in d["papers"]:
+              print(f"- **{p['title']}** · revision {p['revision']} · {p['pageCount']} pages")
+          print("\nList read by the portfolio: " + d["site"] + "papers/index.json")
+          PY
+
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

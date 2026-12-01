@@ -1,0 +1,7 @@
+# What the paper builder needs (GitHub installs these on every run; pandoc comes inside pypandoc_binary).
+weasyprint==70.0
+pypandoc_binary==1.17
+matplotlib==3.11.2
+numpy==2.5.3
+pillow==13.0.0.post1
+fonttools==4.67.0
