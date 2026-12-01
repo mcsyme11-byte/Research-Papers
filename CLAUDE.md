@@ -34,12 +34,12 @@ hand-off first.
    findings box). Any problem on a published paper stops publishing. Never switch a check off or work around it
    to get a paper through; fix the paper, or bring the problem to the General/Files chat.
 3. **Every fact is checked against its source before publishing (Malcolm's rule, Dec 1, 2026).** When a draft is
-   finished its status becomes `review`, and a **fresh check that didn't write the paper** (a new chat or a
-   separate agent) opens and reads every source itself, never from memory, and records the result in the
+   finished its status becomes `review`, and the **Fact Check chat** (a fresh check that didn't write the paper)
+   opens and reads every source itself, never from memory, and records the result in the
    paper's `factcheck.json`: for each source, where in it the claims were found, what they support, and
    "confirmed" or "corrected". Every number in the text is cited in its sentence (or the cited sentence just
    before) or recorded as the paper's own calculation and worked out again. A claim that can't be confirmed comes
-   out. A new revision needs a new fact check. `dev/papers/fact_rules.py` blocks publishing until the record is
+   out, unless Malcolm decides to keep it as a marked estimate (recorded under `"decisions"`). A new revision needs a new fact check. `dev/papers/fact_rules.py` blocks publishing until the record is
    complete and matches the paper; `python3 dev/papers/build_papers.py --factcheck <folder>` lists what's left.
    The full rule is in `docs/PROJECT-NOTES.md` ("Fact check").
 4. **Never publish without Malcolm's clearance (his rule, Dec 1, 2026).** See the first standing rule below.
@@ -90,7 +90,8 @@ Each chat changes only what it owns and writes work for another chat into a hand
 | Chat | Owns |
 |---|---|
 | **General/Files** | The repository: structure, `CLAUDE.md`, `README.md`, docs, the builder and its style (`dev/`), the workflow, the licence, `brand/`, `papers/_template/`, and hand-offs with the portfolio |
-| **One chat per paper** (e.g. Greener Aviation) | That paper's folder in `papers/`, its section of the roadmap, and its own entries in `docs/planned-papers.json` |
+| **One chat per paper** (e.g. Greener Aviation) | That paper's folder in `papers/` (except `factcheck.json`), its section of the roadmap, and its own entries in `docs/planned-papers.json` |
+| **Fact Check** | Each paper's `factcheck.json`, and nothing else. Checks only papers in `review`; reads every cited source itself; runs `build_papers.py --factcheck <folder>` until it says "fact check complete". Never edits a paper's text and never sets `"show"`, `"cleared"` or `"published"`; anything to correct goes to that paper's chat as a hand-off |
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

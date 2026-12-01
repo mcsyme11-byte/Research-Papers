@@ -118,8 +118,10 @@ Nothing is published until every fact in it has been checked against its source.
 
 **Rules: who checks, and how**
 
-1. **A fresh check, not the writer.** The fact check is done by a new chat or a separate agent that didn't write
-   the paper, so the work isn't grading itself. It says so in `"checked_by"`.
+1. **A fresh check, not the writer.** The fact check is done by the **Fact Check chat**, which didn't write the
+   paper, so the work isn't grading itself. It says so in `"checked_by"`. It changes only `factcheck.json`;
+   anything in the paper that needs correcting goes to the paper's chat as a hand-off, and the check is redone
+   once the paper's chat has fixed it.
 2. **From the source, never from memory.** Open every source (the web page, the PDF, the book's page) and find
    each claim in it. A source that can't be opened is replaced with one that can, or its claims come out.
 3. **Every source gets an entry** in `factcheck.json` → `"sources"`: `"where"` (page, section, table or page
@@ -127,7 +129,10 @@ Nothing is published until every fact in it has been checked against its source.
    `"result"`:
    - the text matches the source → `"confirmed"`;
    - the text was wrong and has been fixed to match → `"corrected"`;
-   - the claim can't be found or confirmed → **take it out of the paper** (there is no "unconfirmed").
+   - the claim can't be found or confirmed → it comes out of the paper (hand-off to the paper's chat), **unless
+     Malcolm decides to keep it** as an estimate. Then the text must call it an estimate, and it's recorded under
+     `"decisions"`: `"value"` (as written), `"claim"`, `"how"` (how it was estimated), `"marked"` (how the text
+     says it's an estimate) and `"decided"` (the date of Malcolm's decision).
 4. **Every number has a source.** A number in the text is cited in its own sentence, or in the cited sentence
    just before it in the same paragraph. A number the paper works out itself goes in `"calculations"` with
    `"value"` (exactly as written, e.g. `"161.3 m/s"`), `"how"` (the equation, script or table it comes from) and

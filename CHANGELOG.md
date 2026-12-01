@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- Fact Check chat added (owns only `factcheck.json`); `"decisions"` in the fact-check record for claims Malcolm
+  keeps as marked estimates.
 - Winglets and Induced Drag (MSP-002): Malcolm read the draft; status now `review`. Every sourced number is now
   cited in its own sentence, ready for the fact check.
 - Fact-check rule and gate: every source checked against the source itself by a fresh check, recorded in each

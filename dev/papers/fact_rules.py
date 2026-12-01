@@ -19,6 +19,10 @@ Each paper keeps the record in papers/<folder>/factcheck.json:
     },
     "calculations": [
       { "value": "9%", "how": "Equation 2 with e = 0.80 and 0.88", "checked": "YYYY-MM-DD" }
+    ],
+    "decisions": [                       claims Malcolm chose to keep although no source confirms them
+      { "value": "4.4 m", "claim": "A350 winglet height", "how": "estimated from …",
+        "marked": "called an unofficial estimate in the text", "decided": "YYYY-MM-DD" }
     ]
   }
 
@@ -129,6 +133,14 @@ def check(paper_dir, md, meta, cited):
             p.append('fact check: each calculation needs "value", "how" and "checked" (YYYY-MM-DD)')
             continue
         known.add(str(c["value"]).strip())
+    for d in fc.get("decisions", []) or []:
+        if not (isinstance(d, dict) and all(str(d.get(k, "")).strip() for k in ("value", "claim", "how", "marked"))
+                and _date(d.get("decided"))):
+            p.append('fact check: each decision needs "value", "claim", "how", "marked" and "decided" (YYYY-MM-DD)')
+            continue
+        if str(d["value"]).strip() not in md:
+            p.append(f'fact check: decision "{d["claim"]}": its value {d["value"]} isn\'t in the paper any more')
+        known.add(str(d["value"]).strip())
     for sent, nums in sentences_with_numbers(md):   # already skips sentences cited, or right after a cited one
         flat = sent.replace("\u2009", " ").replace("\u00a0", " ")
         if any(v in flat or v.replace(" ", "") in flat.replace(" ", "") for v in known):

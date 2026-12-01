@@ -16,7 +16,8 @@ MS Papers / Ressearch
 Malcolm Syme's formal research papers on aerospace and aviation, from proven sources with full citations. Published automatically to the Studies page of his portfolio.
 ```
 
-**Chats** (decided Dec 1, 2026): **General/Files**, and one chat per paper (the first is **Greener Aviation**).
+**Chats** (decided Dec 1, 2026): **General/Files**, one chat per paper (the first is **Greener Aviation**), and
+**Fact Check**, which does the independent fact check of every paper in review and changes only `factcheck.json`.
 
 **Instructions** (pasted Dec 1, 2026; paste all of this)
 
@@ -43,7 +44,7 @@ Standing rules:
 - Proven sources only. Every claim is cited and every figure has a source.
   Never invent data.
 - Papers may cite earlier papers (e.g. the winglets paper) but never repeat them.
-- Fact check before publishing: a fresh check that didn't write the paper
+- Fact check before publishing: the Fact Check chat (it didn't write the paper)
   reads every source and records it in factcheck.json; every number is
   cited or a checked calculation. The automatic gate must pass.
 - Never publish: nothing goes to the portfolio until Malcolm has reviewed

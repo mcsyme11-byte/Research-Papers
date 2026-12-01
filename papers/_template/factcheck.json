@@ -18,5 +18,6 @@
   },
   "calculations": [
     { "value": "12%", "how": "Example: read from the designation NACA 2412 (last two digits = thickness)", "checked": "2026-12-01" }
-  ]
+  ],
+  "decisions": []
 }
