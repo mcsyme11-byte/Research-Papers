@@ -24,7 +24,7 @@ published automatically.
 <!-- papers:start -->
 | No. | Paper | Topic | Status |
 |---|---|---|---|
-| MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | Outline |
+| MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | Drafting |
 | MSP‑002 | **Winglets and Induced Drag** | How wingtip devices make airliners more efficient | Drafting |
 | MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | Drafting |
 | — | **Rocket Propellant Comparison** (Rocketry Lab) | How rocket propellants compare in performance, handling and use | Planned |

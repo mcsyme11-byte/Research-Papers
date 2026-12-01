@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- Greener Aviation (MSP-001): outline agreed; first draft written (status `draft`) with 38 checked
+  sources, two tables, three figures drawn from public data and the CO2 calculator script.
 - Model Rocket Design (Rocketry Lab) started as MSP-003: outline approved by Malcolm, first draft written (status
   `draft`, not public). Alpha I worked by hand from first principles and compared with OpenRocket 23.09 (all eight
   results within 1.7 %); eleven checked sources; four figures drawn from the data by

@@ -12,12 +12,11 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`)
 
-- [ ] Agree the outline with Malcolm (scope: wing efficiency, electric and hybrid aircraft, emissions per flight,
-      airport noise; may cite the winglets paper, not repeat it).
-- [ ] Gather sources into `references.bib`; check each one.
-- [ ] Write the sections (status `draft`); draw the figures from public data.
+- [ ] Malcolm reads the first draft (download from the latest Publish run) and sends changes.
+- [ ] Source to settle: the Alice program pause (Section 4.3) is cited to trade press (AIN), because Eviation
+      issued no public release. Malcolm decides: keep it, or drop the sentence.
 - [ ] Check every claim against its source (status `review`).
-- [ ] Write the abstract and summary last; publish (`published`, `show: true`).
+- [ ] Write the abstract and summary last; publish only when Malcolm says "cleared to publish".
 
 ## Winglets and Induced Drag (`papers/winglets-induced-drag/`, MSP-002)
 

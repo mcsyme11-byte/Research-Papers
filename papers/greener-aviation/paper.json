@@ -4,7 +4,7 @@
   "subtitle": "How aviation can cut its emissions and noise",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "outline",
+  "status": "draft",
   "show": false,
   "cleared": "",
   "summary": "",
@@ -15,5 +15,12 @@
     "wing efficiency",
     "electric aircraft",
     "hybrid aircraft"
+  ],
+  "short": "Greener Aviation",
+  "related": [
+    {
+      "label": "Studies page",
+      "url": "https://mcsyme11-byte.github.io/studies/"
+    }
   ]
 }
