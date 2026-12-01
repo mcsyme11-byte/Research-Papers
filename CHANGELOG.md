@@ -2,6 +2,9 @@
 
 ## 2026-12-01
 
+- Fact-check rule and gate: every source checked against the source itself by a fresh check, recorded in each
+  paper's `factcheck.json`; every number cited or recorded as a worked calculation; `dev/papers/fact_rules.py`
+  blocks publishing until complete; `--factcheck <folder>` lists what's left.
 - Greener Aviation (MSP-001): outline agreed; first draft written (status `draft`) with 38 checked
   sources, two tables, three figures drawn from public data and the CO2 calculator script.
 - Model Rocket Design (Rocketry Lab) started as MSP-003: outline approved by Malcolm, first draft written (status

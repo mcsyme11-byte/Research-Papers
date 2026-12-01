@@ -43,6 +43,9 @@ Standing rules:
 - Proven sources only. Every claim is cited and every figure has a source.
   Never invent data.
 - Papers may cite earlier papers (e.g. the winglets paper) but never repeat them.
+- Fact check before publishing: a fresh check that didn't write the paper
+  reads every source and records it in factcheck.json; every number is
+  cited or a checked calculation. The automatic gate must pass.
 - Never publish: nothing goes to the portfolio until Malcolm has reviewed
   the paper and says "cleared to publish". Only then set "cleared" (date)
   and "show": true. Any other yes is not clearance.

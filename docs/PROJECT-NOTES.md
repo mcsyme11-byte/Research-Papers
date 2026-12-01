@@ -13,6 +13,7 @@ The folder name becomes the paper's web address, so it never changes once the pa
 | `paper.md` | The text, in Markdown, from the first section to the conclusion. No title, abstract or reference list: those are added automatically |
 | `references.bib` | Every source, in BibTeX |
 | `figures/` | Every figure as a file; `figures/src/` keeps the script that drew any figure made for the paper |
+| `factcheck.json` | The fact-check record (see "Fact check"); required before publishing |
 
 ## Status: the life of a paper
 
@@ -20,7 +21,7 @@ The folder name becomes the paper's web address, so it never changes once the pa
 |---|---|---|---|
 | `outline` | The outline is being agreed with Malcolm | No | No |
 | `draft` | Being written | Yes, marked DRAFT, as a download on the GitHub run | No |
-| `review` | Written; being checked against its sources | Yes, marked "Draft for review" | No |
+| `review` | Written; being fact-checked against its sources (`factcheck.json`) | Yes, marked "Draft for review" | No |
 | `published` | Finished and checked | Yes | Only when cleared (below) |
 
 **Clearance (Malcolm's rule, Dec 1, 2026):** a paper goes public only after Malcolm has reviewed it and said
@@ -110,6 +111,50 @@ reference list (the builder adds them). The template (`papers/_template/paper.md
 - The page pictures are 935 × 1210 px, the same size as the winglets paper's on the Studies page.
 - The look lives in `dev/papers/paper.css`; a change to it starts as a mock-up Malcolm approves.
 
+## Fact check (Malcolm's rule, Dec 1, 2026)
+
+Nothing is published until every fact in it has been checked against its source. The order is always:
+**draft → review (fact check) → published (only after Malcolm's review and "cleared to publish").**
+
+**Rules: who checks, and how**
+
+1. **A fresh check, not the writer.** The fact check is done by a new chat or a separate agent that didn't write
+   the paper, so the work isn't grading itself. It says so in `"checked_by"`.
+2. **From the source, never from memory.** Open every source (the web page, the PDF, the book's page) and find
+   each claim in it. A source that can't be opened is replaced with one that can, or its claims come out.
+3. **Every source gets an entry** in `factcheck.json` → `"sources"`: `"where"` (page, section, table or page
+   address where the claims were found), `"supports"` (what the paper uses it for), `"checked"` (date) and
+   `"result"`:
+   - the text matches the source → `"confirmed"`;
+   - the text was wrong and has been fixed to match → `"corrected"`;
+   - the claim can't be found or confirmed → **take it out of the paper** (there is no "unconfirmed").
+4. **Every number has a source.** A number in the text is cited in its own sentence, or in the cited sentence
+   just before it in the same paragraph. A number the paper works out itself goes in `"calculations"` with
+   `"value"` (exactly as written, e.g. `"161.3 m/s"`), `"how"` (the equation, script or table it comes from) and
+   `"checked"`, after working it out again (run the script; redo the sum).
+5. **Check the details, not just the gist:** numbers and units, dates, names, model designations, which aircraft
+   or engine a figure belongs to, and that a quoted phrase is word for word.
+6. **Figures:** check that the data drawn matches the source's numbers, and that the source in the caption is the
+   one the data came from.
+7. **A new revision needs a new fact check:** `"revision"` in `factcheck.json` must match `paper.json`. Only the
+   changed parts need re-reading, but every entry's date is renewed once it's re-confirmed.
+
+**Example**
+
+```json
+{ "revision": 1, "checked_by": "Independent check: a fresh chat that did not write the paper",
+  "sources": { "icao2018": { "checked": "2027-01-10", "where": "Table 2, p. 14",
+      "supports": "fuel burn of the A320 on a 500 nm trip", "result": "confirmed" } },
+  "calculations": [ { "value": "3.16 kg", "how": "fuel-to-CO2 factor from the two sources in Section 2, rounded",
+      "checked": "2027-01-10" } ] }
+```
+
+**The automatic gate** (`dev/papers/fact_rules.py`): runs on every `--check` and every push. While a paper is in
+`review` it lists what's left; on a `published` paper anything missing stops publishing: a cited source with no
+entry, an entry without a date, place, use or result, an entry for a source no longer cited, a revision mismatch,
+or a number with no source. `python3 dev/papers/build_papers.py --factcheck <folder>` lists everything left at any
+status. Never switch the gate off to get a paper through; if it's wrong, the General/Files chat fixes it.
+
 ## The automatic format check (Malcolm's rule, Dec 1, 2026)
 
 `dev/papers/format_rules.py` runs on every `--check` (the text) and on every built PDF (on every push). On a
@@ -122,7 +167,7 @@ published paper any problem stops publishing; on a draft the problems are listed
   number; the last page is the back page; nothing runs past the margins; a published paper has no DRAFT mark and
   has its References; every raster figure is at least 1200 px wide.
 - Together with the paper check (`paper.json` fields, number unique, citations, figure sources, abstract length,
-  at least five sources, clearance) and the wording check (no personal details).
+  at least five sources, clearance), the fact-check gate (above) and the wording check (no personal details).
 
 Never switch a check off to get a paper through. If a check is wrong, the General/Files chat fixes the check.
 

@@ -36,6 +36,7 @@ PAPERS = ROOT / "papers"
 sys.path.insert(0, str(HERE))
 import mathsvg  # noqa: E402
 import format_rules  # noqa: E402
+import fact_rules  # noqa: E402
 
 CREDIT = "© {year} Malcolm Syme · mcsyme11@gmail.com"
 AUTHOR = "Malcolm Syme"
@@ -103,6 +104,7 @@ class Paper:
         self.template = self.slug.startswith("_")
         self.meta, self.md, self.bib = {}, "", ""
         self.problems = []
+        self.todos = []          # listed, not blocking (e.g. the fact check while a paper is in review)
 
     def load(self):
         p = self.problems
@@ -237,6 +239,11 @@ class Paper:
                 p.append(f"paper.md: figure {src} doesn't exist")
             if not re.search(r"\bSource:", cap):
                 p.append(f"paper.md: the caption of {src} needs 'Source: …' (where the figure or its data comes from)")
+
+        # Malcolm's rule (Dec 1, 2026): the fact check. Recorded in factcheck.json, checked by dev/papers/fact_rules.py.
+        if not self.template and self.status in ("review", "published"):
+            found = fact_rules.check(self.dir, self.md, m, used)
+            (self.problems if self.status == "published" else self.todos).extend(found)
 
         if self.status == "published":
             ab = m.get("abstract", "") or ""
@@ -475,6 +482,9 @@ def report(papers):
         print(f"{'✗' if p.problems else '✓'} {p.slug}: {state}")
         for x in p.problems:
             print(f"    - {x}")
+        if p.todos:
+            print(f"    {len(p.todos)} fact-check item(s) to finish before publishing"
+                  f" (python3 dev/papers/build_papers.py --factcheck {p.slug})")
     return not bad
 
 
@@ -484,10 +494,20 @@ def main():
     g.add_argument("--check", action="store_true")
     g.add_argument("--preview", nargs="+", metavar=("SLUG", "OUT"))
     g.add_argument("--out")
+    g.add_argument("--factcheck", metavar="SLUG", help="list everything the fact check still needs, at any status")
     ap.add_argument("--drafts")
     a = ap.parse_args()
 
     papers = load_all()
+    if a.factcheck:
+        p = next((x for x in papers if x.slug == a.factcheck), None)
+        if not p:
+            sys.exit(f"STOP: no folder papers/{a.factcheck}")
+        found = fact_rules.check(p.dir, p.md, p.meta, cites(p.md))
+        for x in found:
+            print("  - " + x)
+        print(f"{p.slug}: {'fact check complete' if not found else f'{len(found)} item(s) left'}.")
+        sys.exit(1 if found else 0)
     ok = report(papers)
     if a.check or a.out:
         r = subprocess.run([sys.executable, str(ROOT / "dev" / "update_readme.py"), "--check"],

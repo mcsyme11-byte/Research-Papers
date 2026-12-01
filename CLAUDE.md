@@ -18,7 +18,7 @@ or commit a PDF yourself (`*.pdf` is ignored); a paper is public only when its `
 (GitHub › Actions). The list's format belongs to this repository; a change to it goes to the portfolio chat as a
 hand-off first.
 
-## The three most important rules (every chat, every time)
+## The four most important rules (every chat, every time)
 
 1. **Formatting belongs to the builder, never to a paper (Malcolm's rule, Dec 1, 2026).** Every paper gets the
    same professional look automatically from `dev/papers/paper.css` and `build_papers.py`: the navy cover band
@@ -33,7 +33,16 @@ hand-off first.
    cover, number, back page, nothing past the margins, no DRAFT, figure sharpness, table captions, the Key
    findings box). Any problem on a published paper stops publishing. Never switch a check off or work around it
    to get a paper through; fix the paper, or bring the problem to the General/Files chat.
-3. **Never publish without Malcolm's clearance (his rule, Dec 1, 2026).** See the first standing rule below.
+3. **Every fact is checked against its source before publishing (Malcolm's rule, Dec 1, 2026).** When a draft is
+   finished its status becomes `review`, and a **fresh check that didn't write the paper** (a new chat or a
+   separate agent) opens and reads every source itself, never from memory, and records the result in the
+   paper's `factcheck.json`: for each source, where in it the claims were found, what they support, and
+   "confirmed" or "corrected". Every number in the text is cited in its sentence (or the cited sentence just
+   before) or recorded as the paper's own calculation and worked out again. A claim that can't be confirmed comes
+   out. A new revision needs a new fact check. `dev/papers/fact_rules.py` blocks publishing until the record is
+   complete and matches the paper; `python3 dev/papers/build_papers.py --factcheck <folder>` lists what's left.
+   The full rule is in `docs/PROJECT-NOTES.md` ("Fact check").
+4. **Never publish without Malcolm's clearance (his rule, Dec 1, 2026).** See the first standing rule below.
 
 ## Standing rules
 
@@ -51,7 +60,8 @@ hand-off first.
 - Papers may cite earlier papers (e.g. the winglets paper) but never repeat them.
 - **Before every push:** `python3 dev/papers/build_papers.py --check` and `python3 dev/check_wording.py` pass. Before
   a paper's status changes to `review` or `published`, build it with `--preview`, read the format check's result
-  (it must list nothing) and look at every page.
+  (it must list nothing) and look at every page. Before it changes to `published`, `--factcheck <folder>` must
+  say "fact check complete"; only then does it go to Malcolm for his review and clearance.
 - **Paper numbers:** each paper has a series number, `MSP-001`, `MSP-002`…, taken when its folder is made: the next
   number not used in `papers/`. It never changes and is never reused. `MSP-000` is the template.
 - **After every finished change:** commit and push to `main` with a short plain-English message, and update

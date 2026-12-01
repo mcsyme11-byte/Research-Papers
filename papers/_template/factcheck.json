@@ -1,0 +1,22 @@
+{
+  "_about": "The fact-check record (rules in docs/PROJECT-NOTES.md, 'Fact check'). Filled in by a fresh check that didn't write the paper, reading every source itself. One entry per cited source; one entry per number the paper works out itself. Required before publishing; build_papers.py --factcheck <folder> lists what's left.",
+  "revision": 1,
+  "checked_by": "Example: independent check in a fresh chat that did not write the paper",
+  "sources": {
+    "abbott1959": {
+      "checked": "2026-12-01",
+      "where": "Example: the chapter and page where the NACA four-digit equations are given",
+      "supports": "Example: the NACA four-digit equations; the aerofoil figure; the table",
+      "result": "confirmed"
+    },
+    "anderson2017": {
+      "checked": "2026-12-01",
+      "where": "Example: the chapter and page where the induced drag equation is given",
+      "supports": "Example: the induced drag equation",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    { "value": "12%", "how": "Example: read from the designation NACA 2412 (last two digits = thickness)", "checked": "2026-12-01" }
+  ]
+}
