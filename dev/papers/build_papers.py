@@ -10,7 +10,8 @@ chats run it with --check before pushing, and with --preview to look at a draft.
     python3 dev/papers/build_papers.py --out _site [--drafts _drafts]
                                                                the full build GitHub publishes
 
-A paper reaches the published list only when its paper.json says "status": "published" and "show": true. Drafts
+A paper reaches the published list only when its paper.json says "status": "published" and "show": true, and
+"cleared" holds the date Malcolm reviewed it and said "cleared to publish" (never set by anyone else). Drafts
 are built into --drafts (GitHub keeps them as a download on the run) and marked DRAFT on every page.
 Folders starting with "_" (the template) are checked and built as drafts, never published.
 
@@ -135,8 +136,8 @@ class Paper:
         p, m = self.problems, self.meta
         if not m:
             return self
-        known = {"title", "short", "subtitle", "date", "revision", "status", "show", "summary", "abstract", "keywords",
-                 "related"}
+        known = {"title", "short", "subtitle", "date", "revision", "status", "show", "cleared", "summary", "abstract",
+                 "keywords", "related"}
         for k in m:
             if k not in known:
                 p.append(f'paper.json: unknown field "{k}" (allowed: {", ".join(sorted(known))})')
@@ -166,6 +167,18 @@ class Paper:
             p.append('paper.json: "show" must be true or false')
         if m.get("show") is True and m.get("status") != "published":
             p.append('paper.json: "show" can only be true once "status" is "published"')
+        # Malcolm's rule (Dec 1, 2026): nothing is published until he has reviewed the paper and said "cleared to
+        # publish". The date he said it goes in "cleared"; without it, "show" can't be true.
+        if m.get("show") is True:
+            c = m.get("cleared")
+            try:
+                assert isinstance(c, str) and DATE.match(c)
+                dt.date.fromisoformat(c)
+                if "date" in m and DATE.match(str(m["date"])) and c < m["date"]:
+                    p.append('paper.json: "cleared" is older than "date": this revision hasn\'t been cleared yet')
+            except Exception:
+                p.append('paper.json: "show" can only be true once Malcolm has reviewed the paper and said '
+                         '"cleared to publish"; put that date in "cleared" (YYYY-MM-DD)')
         if self.template and m.get("show") is True:
             p.append('the template is never shown: set "show" to false')
         kw = m.get("keywords", [])

@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- Publishing rule: a paper goes public only after Malcolm reviews it and says "cleared to publish"; the date
+  goes in `"cleared"`, and the builder refuses `"show": true` without it.
 - Repository set up: README, CLAUDE.md, licence (CC BY-NC 4.0; name, patch and tools excluded), project notes,
   roadmap, history and Claude project setup.
 - Mission patch adopted from the portfolio site (commit 6937d48); `brand/` is now its master copy.

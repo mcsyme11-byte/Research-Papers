@@ -36,7 +36,8 @@ published automatically.
 3. The portfolio's Studies page reads the list of published papers from there, so a new paper appears on it a minute
    or two after it is pushed.
 
-A paper is published only when its `paper.json` says `"status": "published"` and `"show": true`. Drafts are built
+A paper is published only after the author has reviewed it and cleared it for publishing: its `paper.json` then
+says `"status": "published"`, `"show": true` and the date it was cleared. Drafts are built
 too, marked DRAFT on every page, and kept as a download on the GitHub run. They are never published.
 
 ## Repository

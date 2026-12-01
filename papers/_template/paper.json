@@ -6,6 +6,7 @@
   "revision": 1,
   "status": "draft",
   "show": false,
+  "cleared": "",
   "summary": "One sentence for the portfolio card: what the paper shows, in plain words.",
   "abstract": "The abstract is written last. In 150 to 250 words it states the question the paper answers, how it was answered, what was found and why it matters, without citations. It doubles as the summary on the portfolio's Studies page.\n\nA second paragraph is allowed when it helps.",
   "keywords": ["aerodynamics", "example"],

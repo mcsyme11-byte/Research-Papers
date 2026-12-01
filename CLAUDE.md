@@ -14,12 +14,17 @@ any (its confirmed answers override older notes).
 checks every paper, builds each published paper's PDF and page pictures, and publishes them with GitHub Pages with
 the list the portfolio reads: `https://mcsyme11-byte.github.io/Research-Papers/papers/index.json`. So: never build
 or commit a PDF yourself (`*.pdf` is ignored); a paper is public only when its `paper.json` has
-`"status": "published"` and `"show": true`; and after pushing, check that the Publish run passed
+`"status": "published"`, `"show": true` and the date Malcolm cleared it in `"cleared"` (see the first rule below); and after pushing, check that the Publish run passed
 (GitHub › Actions). The list's format belongs to this repository; a change to it goes to the portfolio chat as a
 hand-off first.
 
 ## Standing rules
 
+- **Never publish without Malcolm's clearance (his rule, Dec 1, 2026).** Nothing goes to the portfolio site, and no
+  paper's `"show"` is set to `true`, until Malcolm has **reviewed the paper himself and says "cleared to publish"**
+  for that paper and revision, in the chat. Only then put that day's date in `"cleared"` and set `"show": true`. A
+  yes to anything else ("looks good", "go", "push it") is not clearance. A new revision needs clearing again. The
+  builder refuses `"show": true` without `"cleared"`.
 - When Malcolm asks a question ("why…", "what do you think?"), answer it only. Build or change nothing until he
   explicitly says go.
 - **Agree on an outline with Malcolm before writing any paper.** Its status stays `outline` until he approves.

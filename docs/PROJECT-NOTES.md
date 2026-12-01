@@ -9,7 +9,7 @@ The folder name becomes the paper's web address, so it never changes once the pa
 
 | File | What goes in it |
 |---|---|
-| `paper.json` | Title, short title (page header), subtitle, date, revision, status, show, one-line summary, abstract, keywords, related links |
+| `paper.json` | Title, short title (page header), subtitle, date, revision, status, show, cleared (date Malcolm cleared it), one-line summary, abstract, keywords, related links |
 | `paper.md` | The text, in Markdown, from the first section to the conclusion. No title, abstract or reference list: those are added automatically |
 | `references.bib` | Every source, in BibTeX |
 | `figures/` | Every figure as a file; `figures/src/` keeps the script that drew any figure made for the paper |
@@ -21,9 +21,15 @@ The folder name becomes the paper's web address, so it never changes once the pa
 | `outline` | The outline is being agreed with Malcolm | No | No |
 | `draft` | Being written | Yes, marked DRAFT, as a download on the GitHub run | No |
 | `review` | Written; being checked against its sources | Yes, marked "Draft for review" | No |
-| `published` | Finished and checked | Yes | Only when `"show": true` |
+| `published` | Finished and checked | Yes | Only when cleared (below) |
 
-A revision after publishing raises `revision` by one and changes `date`; the portfolio shows the newest.
+**Clearance (Malcolm's rule, Dec 1, 2026):** a paper goes public only after Malcolm has reviewed it and said
+"cleared to publish" for that paper and revision. Then, and only then, `"cleared"` gets that date (YYYY-MM-DD) and
+`"show"` becomes `true`. Any other yes is not clearance. The builder refuses `"show": true` without `"cleared"`, or
+with a `"cleared"` date older than the paper's `"date"`.
+
+A revision after publishing raises `revision` by one and changes `date`, so it needs clearing again; until it is,
+set `"show": false` (the old version comes down) or keep the revision in a draft. The portfolio shows the newest.
 
 ## Rules: which approach to use when
 

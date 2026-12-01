@@ -43,8 +43,9 @@ Standing rules:
 - Proven sources only. Every claim is cited and every figure has a source.
   Never invent data.
 - Papers may cite earlier papers (e.g. the winglets paper) but never repeat them.
-- A paper goes public only when its paper.json says "show": true and
-  "status": "published".
+- Never publish: nothing goes to the portfolio until Malcolm has reviewed
+  the paper and says "cleared to publish". Only then set "cleared" (date)
+  and "show": true. Any other yes is not clearance.
 - No personal info anywhere. Always credit:
   © Malcolm Syme · mcsyme11@gmail.com
 - After every finished change: commit and push to main, then update
