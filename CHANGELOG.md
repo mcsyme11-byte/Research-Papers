@@ -2,6 +2,10 @@
 
 ## 2026-12-01
 
+- Winglets and Induced Drag moved into the repository as MSP-002, revision 2 (first draft, not public): the
+  23 November text rewritten as plain Markdown in the third person, with IEEE references to original sources only
+  (news and blog sources replaced or removed), a Key findings box, and the 1:35 model section shortened. Its two
+  model figures are drawn from the model's print files by `figures/src/render.js` and `compose.py`.
 - README's Papers table now written automatically from the papers (`dev/update_readme.py`), with the four
   planned Rocketry Lab papers; `--check` fails when it's out of date.
 - New paper look (approved by Malcolm): navy cover band, series number (MSP-001…), small patch and series name in

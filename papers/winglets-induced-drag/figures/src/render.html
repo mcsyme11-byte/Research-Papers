@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Renders the display model's STL files for the paper's figures. Loaded by render.js; the job (camera, meshes,
+     colours, picture size) arrives in the address after '#'. Z is up in the CAD files; three.js uses Y up. -->
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FBF8F0}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+</head><body><script type="module">
+import * as THREE from 'three';
+import { STLLoader } from 'three/addons/loaders/STLLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const job = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(job.w, job.h);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(job.bg || '#FBF8F0');
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a7a5a, 0.6));
+
+const root = new THREE.Group();
+root.rotation.x = -Math.PI / 2;            // CAD Z-up to three.js Y-up
+scene.add(root);
+const loader = new STLLoader();
+for (const m of job.meshes) {
+  const g = await new Promise((ok, bad) => loader.load('/meshes/' + m.f + '.stl', ok, undefined, bad));
+  g.computeVertexNormals();
+  const mat = new THREE.MeshStandardMaterial({ color: m.c, roughness: m.rough ?? 0.55, metalness: m.metal ?? 0.05 });
+  const mesh = new THREE.Mesh(g, mat);
+  mesh.position.set(...(m.off || [0, 0, 0]));
+  mesh.castShadow = !m.hidden; mesh.receiveShadow = true; mesh.visible = !m.hidden;
+  root.add(mesh);
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(g, job.edgeAngle || 35),
+    new THREE.LineBasicMaterial({ color: 0x141B26, transparent: true, opacity: 0.3 }));
+  edges.position.copy(mesh.position); edges.visible = !m.hidden;
+  root.add(edges);
+}
+
+// frame every mesh, hidden ones included, so pictures that share a job share a scale
+root.updateMatrixWorld(true);
+const box = new THREE.Box3();
+root.traverse(o => { if (o.isMesh) box.expandByObject(o, true); });
+const centre = box.getCenter(new THREE.Vector3());
+const radius = box.getBoundingSphere(new THREE.Sphere()).radius;
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(radius * 20, radius * 20), new THREE.ShadowMaterial({ opacity: 0.18 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = box.min.y - 0.01; ground.receiveShadow = true;
+scene.add(ground);
+
+const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+const [sx, sy, sz] = job.sun || [1.2, 3, 1.6];        // sun direction, in multiples of the model's size
+sun.position.copy(centre).add(new THREE.Vector3(radius * sx, radius * sy, radius * sz));
+sun.target.position.copy(centre);
+sun.castShadow = true;
+sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, { left: -radius * 2, right: radius * 2, top: radius * 2, bottom: -radius * 2, near: 0.1, far: radius * 10 });
+sun.shadow.radius = 6;
+scene.add(sun, sun.target);
+
+const fov = job.fov || 30;
+const camera = new THREE.PerspectiveCamera(fov, job.w / job.h, 0.1, radius * 50);
+const az = THREE.MathUtils.degToRad(job.az), el = THREE.MathUtils.degToRad(job.el);
+const dist = radius / Math.sin(THREE.MathUtils.degToRad(fov / 2)) / (job.fill || 0.9);
+camera.position.set(centre.x + dist * Math.cos(el) * Math.sin(az), centre.y + dist * Math.sin(el), centre.z + dist * Math.cos(el) * Math.cos(az));
+camera.lookAt(centre);
+renderer.render(scene, camera);
+window.DONE = true;
+</script></body></html>
