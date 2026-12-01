@@ -1,0 +1,71 @@
+{
+  "_about": "Fact check of MSP-002, revision 2 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Sources not listed here are not confirmed yet; what is still open is in docs/handoffs/2026-12-01 - Fact Check - winglets revision 2.md.",
+  "revision": 2,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "nasa_induced": {
+      "checked": "2026-12-01",
+      "where": "NASA Glenn, Beginner's Guide, 'Induced Drag Coefficient' web page (last updated July 27, 2023): the equation Cdi = Cl^2/(pi AR e); e = 1.0 for an elliptic distribution and .7 for a rectangular wing; air near the tips moves from high to low pressure, forming a pair of counter-rotating vortices; the induced flow lowers the effective angle of attack; 'drag due to lift'",
+      "supports": "how tip vortices form; the induced drag equation; e = 1.0 (elliptical) and about 0.7 (rectangular)",
+      "result": "confirmed"
+    },
+    "whitcomb1976": {
+      "checked": "2026-12-01",
+      "where": "NASA TN D-8260, July 1976 (NTRS 19760019075): Summary p. 1 and Conclusions p. 13, induced drag reduced by about 20 percent and wing lift-drag ratio raised by about 9 percent (wind tunnel, Mach 0.78); the 6 to 9 percent range is from @spinoff2010",
+      "supports": "Whitcomb's 1976 winglet design and its predicted ~20% induced drag cut (timeline, 1976 row)",
+      "result": "confirmed"
+    },
+    "jenkinson1999": {
+      "checked": "2026-12-01",
+      "where": "Civil Jet Aircraft Design, data appendix A, Table 1 (booksite.elsevier.com), Airbus A320-200 wing: span 33.91 m, reference area 122.40 m^2, aspect ratio 9.39",
+      "supports": "the A320-200 basic wing span and area used in the worked example",
+      "result": "confirmed"
+    },
+    "airbus_ac_a320": {
+      "checked": "2026-12-01",
+      "where": "A320 Aircraft Characteristics, Revision 44 (Jun 01/24), section 2-2-0 General Aircraft Dimensions: 34.10 m with wing tip fences, 35.80 m with sharklets",
+      "supports": "the A320's wingspan with fences and with Sharklets",
+      "result": "confirmed"
+    },
+    "airbus2009": {
+      "checked": "2026-12-01",
+      "where": "Airbus press release of 15 November 2009, republished by Airframer (release 6678): Sharklet launch with Air New Zealand; 'at least 3.5 percent reduced fuelburn over longer sectors'; A320 deliveries 'around the end of 2012'",
+      "supports": "2009 Sharklet launch and first deliveries planned for end of 2012; at least 3.5% saving on longer sectors",
+      "result": "confirmed"
+    },
+    "airbus2013": {
+      "checked": "2026-12-01",
+      "where": "Airbus press release, October 2013, 'Airbus launches Sharklet retrofit for in-service A320 Family aircraft': fuel burn cut by up to 4%; range up to 100 nm; over 900 tonnes of CO2 per year per aircraft; retrofit includes reinforcing the wing structure; lengthens service life",
+      "supports": "Sharklet saving up to 4% and 100 nmi range; 900 t CO2 a year; wing reinforcement; longer service life",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    { "value": "1:35", "how": "Model scale: render.js draws the 1:35 STL print files (CAD built at 1:25, scaled by 25/35); every tip size in the model table equals its full-size figure / 35 (below)", "checked": "2026-12-01" },
+    { "value": "0.88", "how": "Assumed span efficiency with winglets; the text says the two e values are illustrative assumptions, not published A320 figures", "checked": "2026-12-01" },
+    { "value": "9.39","how": "AR = b^2/S = 33.91^2 / 122.4 = 9.3945, rounded; matches the aspect ratio printed in @jenkinson1999", "checked": "2026-12-01" },
+    { "value": "0.0106", "how": "CDi = 0.5^2 / (pi x 9.3945 x 0.80) = 0.010588, rounded to 0.0106", "checked": "2026-12-01" },
+    { "value": "0.0096", "how": "CDi = 0.5^2 / (pi x 9.3945 x 0.88) = 0.009626, rounded to 0.0096", "checked": "2026-12-01" },
+    { "value": "9%", "how": "1 - 0.80/0.88 = 0.0909, about 9%; independent of CL and AR because both cancel in the ratio", "checked": "2026-12-01" },
+    { "value": "0.091", "how": "1 - 0.80/0.88 = 0.09091, rounded", "checked": "2026-12-01" },
+    { "value": "10%", "how": "(0.88 - 0.80)/0.80 = 0.10, the rise in e", "checked": "2026-12-01" },
+    { "value": "380,000 L", "how": "100,000 US gal x 3.785411784 L/gal = 378,541 L, rounded to 380,000 L", "checked": "2026-12-01" },
+    { "value": "7.6 billion L", "how": "2 billion US gal x 3.785411784 L/gal = 7.571 billion L, rounded", "checked": "2026-12-01" },
+    { "value": "19.5 million tonnes", "how": "21.5 million short tons x 0.90718474 t = 19.50 million t (assumes the source's 'tons' are US short tons; see hand-off)", "checked": "2026-12-01" },
+    { "value": "2.7 m", "how": "9 ft x 0.3048 = 2.743 m, rounded", "checked": "2026-12-01" },
+    { "value": "185 km", "how": "100 nmi x 1.852 km = 185.2 km", "checked": "2026-12-01" },
+    { "value": "69 mm", "how": "Sharklet 2.4 m / 35 = 68.6 mm, rounded", "checked": "2026-12-01" },
+    { "value": "70 mm", "how": "Blended winglet 8 ft = 2.438 m / 35 = 69.7 mm, rounded", "checked": "2026-12-01" },
+    { "value": "57 mm", "how": "777 raked tip 1.98 m / 35 = 56.6 mm, rounded", "checked": "2026-12-01" },
+    { "value": "126 mm", "how": "A350 winglet estimate 4.4 m / 35 = 125.7 mm, rounded (the 4.4 m itself is a decision, below)", "checked": "2026-12-01" }
+  ],
+  "decisions": [
+    {
+      "value": "About 4.4 m tall, an unofficial estimate",
+      "claim": "Height of the Airbus A350 winglet (full-size figure for the model's seventh tip)",
+      "how": "Unofficial estimate; Airbus does not publish the A350 winglet height (its wingtip page describes only the shape)",
+      "marked": "The model table says 'About 4.4 m tall, an unofficial estimate', and the text says Airbus does not publish the height, so the tip is sized from an unofficial estimate",
+      "decided": "2026-12-01"
+    }
+  ]
+}

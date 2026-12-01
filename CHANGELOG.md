@@ -2,6 +2,9 @@
 
 ## 2026-12-01
 
+- Winglets and Induced Drag (MSP-002): first fact check of revision 2. Six sources and every worked number
+  confirmed; the A350 winglet height recorded as Malcolm's decision; eleven items handed to the Winglets chat
+  (`factcheck.json` and a hand-off). Not complete yet.
 - Reusable Rockets (Rocketry Lab) started as MSP-005: outline approved by Malcolm, first draft written (status
   `draft`, not public). Parachute recovery (hobby dual-deploy, the Shuttle's boosters), Falcon 9 propulsive recovery
   and Electron's helicopter catch compared; ten sources from NASA, SpaceX, Rocket Lab and the National Academies;
