@@ -80,6 +80,9 @@ hand-off first.
   portfolio copies from here. Use the PNGs in `brand/export/`, never redraw them.
 - Explain methods as a clear set of rules for which approach to use when, with examples and short, correct notes.
 - Offer to do PC steps yourself, and close folder windows afterwards.
+- **Paste-ready hand-offs (Malcolm's rule, Dec 1, 2026):** whenever a chat hands work to the Fact Check chat, or the
+  Fact Check chat hands work back, it also gives Malcolm a brief hand-off in the chat, in one code block, ready to
+  copy and paste into the other chat (what to pull and read, what to do, and where the full hand-off file is).
 - Keep every pending to-do in `docs/ROADMAP.md`. There's no rush; Malcolm works at his own pace.
 
 ## Chats
