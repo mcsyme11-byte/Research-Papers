@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Greener Aviation (MSP-001): fact check of revision 1 complete. All 40 sources confirmed, every calculation
+  and figure redone, Malcolm's kilograms decision recorded; only small wording corrections were needed.
 - Greener Aviation: two last fact-check wording fixes (LTAG "international aviation", CORSIA clause).
 - Greener Aviation (MSP-001): the LTAG report and the Canadian Aviation Regulations checked; Malcolm's
   kilograms decision recorded. Two one-phrase fixes left before the fact check is complete.
