@@ -25,8 +25,8 @@ Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check o
 fact-check system he is setting up), then publish all four together once he clears each one.
 
 - [ ] Fact check of all four, first pass done Dec 2, 2026 (Fact Check chat): 31 of 38 sources and every calculation
-      confirmed. Rocketry Lab chat: fix the items in `docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab four
-      papers.md` (Barrowman citations, three small wording fixes, MSP-006's 3.8 → 3.7 m/s). Malcolm: decide on the
+      confirmed. The nine fixes are done (Dec 2, 2026; `docs/handoffs/2026-12-02 - Rocketry Lab - fact check
+      fixes.md`) and back with the Fact Check chat for a re-check. Malcolm: decide on the
       two textbooks (photos or open replacements), MSP-003's OpenRocket results and its mass-table estimates. Then
       the Fact Check chat re-checks; Malcolm reads each paper and says "cleared to publish"; all four go up together.
 - [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
