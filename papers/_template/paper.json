@@ -16,8 +16,8 @@
   ],
   "related": [
     {
-      "label": "Studies page",
-      "url": "https://mcsyme11-byte.github.io/studies/"
+      "label": "This paper on the portfolio",
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=<folder-name>"
     }
   ]
 }

@@ -176,6 +176,12 @@ published paper any problem stops publishing; on a draft the problems are listed
 
 Never switch a check off to get a paper through. If a check is wrong, the General/Files chat fixes the check.
 
+## On the portfolio (live Dec 2, 2026)
+
+Published papers appear on the Studies index (`mcsyme11-byte.github.io/studies/`, with search, Read and Download
+PDF) and each on its own page: `https://mcsyme11-byte.github.io/studies/paper/?paper=<folder-name>`. Use that
+address when linking to a paper, including in `related`.
+
 ## Tools
 
 - **Check before pushing:** `python3 dev/papers/build_papers.py --check` and `python3 dev/check_wording.py`.

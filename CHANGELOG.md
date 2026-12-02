@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Portfolio confirmed (its commit c1fa662): Studies index with search and Download PDF, and a page for every
+  paper (`studies/paper/?paper=<folder-name>`). Template's related link now points there.
 - Rocketry Lab: the two textbooks replaced with NASA sources Malcolm chose (four NASA Glenn Beginner's Guide pages
   and a NASA MSFC report on hybrid motors); MSP-004's hybrid and liquid sections and comparison table rewritten
   from them. Malcolm's decisions recorded for the Fact Check chat: MSP-003 keeps its OpenRocket results as its own
