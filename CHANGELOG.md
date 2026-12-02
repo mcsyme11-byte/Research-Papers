@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Greener Aviation (MSP-001): fact-check re-check. The 8 fixes, the new Airbus source and the five NASA/NACA
+  replacement sources all confirmed: 38 of 40 sources. Two ICAO documents are still to be opened.
 - Greener Aviation: the two textbooks replaced by open NASA and NACA sources, and Lee et al. 2021 voided (its
   claim now follows EASA: non-CO2 effects are "more than half" of aviation's net warming), both by Malcolm's decision.
 - Rocketry Lab: Malcolm approved the four drafts (MSP-003 to MSP-006); all four set to `review` and handed to the

@@ -1,12 +1,12 @@
 {
-  "_about": "Fact check of MSP-001 Greener Aviation, revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Sources not listed here are not confirmed yet; see docs/handoffs/2026-12-01 - Fact Check - Greener Aviation revision 1.md.",
+  "_about": "Fact check of MSP-001 Greener Aviation, revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Sources not listed here are not confirmed yet; see the Fact Check hand-offs of 2026-12-01 and 2026-12-02 in docs/handoffs/.",
   "revision": 1,
   "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
   "sources": {
     "easa2025eaer": {
-      "checked": "2026-12-01",
-      "where": "EASA European Aviation Environmental Report 2025, 'Climate change' web page: aviation approximately 2.5% of global CO2 emissions in 2023; 47% of aviation CO2 from 1940 to 2019 emitted after 2000",
-      "supports": "aviation's 2.5% share in 2023; 47% emitted after 2000",
+      "checked": "2026-12-02",
+      "where": "EASA European Aviation Environmental Report 2025, 'Climate change' web page: aviation approximately 2.5% of global CO2 emissions in 2023; 47% of aviation CO2 from 1940 to 2019 emitted after 2000; for historic air traffic 1940 to 2018, non-CO2 effects (NOx, particulate matter, SOx, water vapour, contrail-cirrus, aerosol-cloud interactions) accounted for more than half of the aviation net warming effect, with uncertainties up to 8 times larger than for CO2",
+      "supports": "2.5% share in 2023; 47% after 2000; non-CO2 more than half of net warming 1940-2018; uncertainties up to 8 times larger",
       "result": "confirmed"
     },
     "iea2023aviation": {
@@ -145,6 +145,90 @@
       "checked": "2026-12-01",
       "where": "EASA EAER 2025, 'Aircraft environmental standards' page: the first time CAEP standard setting has reviewed two standards (noise and CO2) at the same time, taking design trade-offs into account",
       "supports": "noise and CO2 standards reviewed together",
+      "result": "confirmed"
+    },
+    "icao2010icec": {
+      "checked": "2026-12-02",
+      "where": "ICAO Carbon Emissions Calculator Methodology, Version 3, August 2010: Sections 2.1 and 3, factor 3.157 t CO2 per t fuel, load factors and passenger-to-cargo ratios, division by economy-equivalent passengers; Appendix B maps the A320 family to type code '320' ('AT7' maps to itself); Appendix C at 500 nm gives 3,660.61 for '320' and 998.60 for 'AT7', with no unit stated",
+      "supports": "the method; the 3.157 factor; the fuel table values and type codes; that the table states no unit",
+      "result": "confirmed"
+    },
+    "atr72": {
+      "checked": "2026-12-02",
+      "where": "ATR 72-600 page, specifications: '72 seats at 29” pitch' and '78 seats at 28” pitch'; 'seating up to 78 passengers'",
+      "supports": "ATR 72-600 seating",
+      "result": "confirmed"
+    },
+    "airbusa320neo": {
+      "checked": "2026-12-02",
+      "where": "Airbus A320neo page (aircraft.airbus.com/en/aircraft/a320-family/a320neo): '20% less fuel burn and CO2 emission per seat' versus previous generation; FAQ: at least 20% fuel and CO2 savings per seat thanks to Sharklets, new engines and cabin enablers",
+      "supports": "A320neo about 20% less fuel and CO2 per seat, from engines, Sharklets and cabin",
+      "result": "confirmed"
+    },
+    "airbus2025facts": {
+      "checked": "2026-12-02",
+      "where": "Airbus, A320 Family Facts and Figures, November 2025 (PDF): A320neo advantages versus previous generation aircraft include '50% noise footprint reduction'",
+      "supports": "the A320neo's 50% smaller noise footprint versus the previous generation",
+      "result": "confirmed"
+    },
+    "airbus2017blade": {
+      "checked": "2026-12-02",
+      "where": "Airbus press release of 26 September 2017, republished by Airframer (release 38973): A340-300 MSN001 Flight Lab with 'two representative transonic laminar outer-wings'; first flight; aims of a 50% reduction of wing friction and up to five percent lower CO2 emission",
+      "supports": "BLADE first flight in September 2017 and its aims",
+      "result": "confirmed"
+    },
+    "heart2026es36": {
+      "checked": "2026-12-02",
+      "where": "Heart Aerospace newsroom, 23 September 2026: the 36-seat hybrid-electric ES-36 evolves the 30-seat ES-30; all-electric range 200 km and hybrid range 1,200 km, reserves included; first flight targeted for 2H 2028 and entry into service in 2031; a megawatt-class turbogenerator with its own gas turbine in each of two powertrains supplements the batteries",
+      "supports": "the ES-36 design, ranges, 2031 target and turbogenerators",
+      "result": "confirmed"
+    },
+    "tc2014tp1247": {
+      "checked": "2026-12-02",
+      "where": "Transport Canada TP 1247, Aviation - Land Use in the Vicinity of Aerodromes, Part IV: Section 4.1.2 movements by runway and by day or night; Section 4.1.3 EPNL-versus-distance data for each aircraft type, contributions 'summed on an anti-logarithmic basis'; Section 4.3.1 forecasts normally five to ten years ahead",
+      "supports": "how NEF contours are built; the 5 to 10 year forecast",
+      "result": "confirmed"
+    },
+    "tiede2022": {
+      "checked": "2026-12-02",
+      "where": "NTRS 20220005588, Tiede, O'Meara and Jansen, Battery Key Performance Projections based on Historical Trends and Chemistries, ITEC+EATS, June 2022 (abstract): nominal cell-level specific energies of 489 Wh/kg by 2030, 638 Wh/kg by 2040 and 764 Wh/kg by 2050",
+      "supports": "cell specific energy projections for 2030 and 2050",
+      "result": "confirmed"
+    },
+    "clarke2004": {
+      "checked": "2026-12-02",
+      "where": "Clarke et al., Design and Flight Demonstration Test of a Continuous Descent Approach Procedure for Louisville International Airport, April 2004 (MIT DSpace, handle 1721.1/35762), abstract: noise reduced by 3.9 to 6.5 dBA at seven locations; fuel during approach reduced by 400 to 500 lb; a 3-decibel difference represents a 50% reduction in acoustic energy",
+      "supports": "the Louisville CDA results; 3 dB halves acoustic energy",
+      "result": "confirmed"
+    },
+    "nasadrag": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, Beginner's Guide, 'What is Drag?' (last updated July 21, 2022): skin friction between air molecules and the surface; induced drag, also called 'drag due to lift', occurs only on wings that generate lift; wave drag from shock waves as the aircraft approaches the speed of sound",
+      "supports": "skin friction, induced drag (drag due to lift), wave drag",
+      "result": "confirmed"
+    },
+    "nasainduced": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, 'Induced Drag Coefficient' (grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/induced.html): 'The aspect ratio is the square of the span s divided by the wing area A'; 'Long, slender, high aspect ratio wings have lower induced drag than short, thick, low aspect ratio wings'",
+      "supports": "aspect ratio definition; high aspect ratio lowers induced drag",
+      "result": "confirmed"
+    },
+    "nasahisub": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, 'Transonic Aircraft' (grc.nasa.gov/www/K-12/airplane/hisub.html): near the speed of sound the air going around the aircraft exceeds the speed of sound at some locations, giving compressibility effects and local shock waves",
+      "supports": "local supersonic flow and shock waves near the speed of sound",
+      "result": "confirmed"
+    },
+    "wells2024": {
+      "checked": "2026-12-02",
+      "where": "Wells, Gatlin, June and Marien, NASA Transonic Truss-Braced Wing Studies, ICAS 2024 (NTRS 20240007120, full text), Section 2.1 'Phase I': the concept 'enables increased wing aspect ratio at a lower weight than would be typical for a cantilever wing aircraft' of the same span",
+      "supports": "the truss brace allows higher aspect ratio at lower weight than a cantilever wing",
+      "result": "confirmed"
+    },
+    "jones1947": {
+      "checked": "2026-12-02",
+      "where": "Jones, Wing Plan Forms for High-Speed Flight, NACA Report 863, 1947 (NTRS 19930091936; the record spells the author 'Robert J. Jones', the report is by Robert T. Jones), abstract: sweepback greater than the Mach angle avoids shock-wave drag; 'This principle may also be applied to wings designed for subsonic speeds near the speed of sound', so thickness-induced velocities do not cause shock waves",
+      "supports": "sweep avoids shock waves on wings designed for near-sonic speeds (1947)",
       "result": "confirmed"
     }
   },
