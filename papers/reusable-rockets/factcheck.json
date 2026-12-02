@@ -50,6 +50,12 @@
       "where": "NAR High Power Rocket Safety Code (August 2012): Size item, liftoff weight no more than one-third of the certified average thrust (so T/W at least 3); Launcher item, rigid guidance until the rocket has attained a speed that ensures a stable flight; Recovery item, a recovery system such as a parachute so that all parts return safely and undamaged",
       "supports": "NAR minimum T/W of 3; launcher speed rule; recovery requirement",
       "result": "confirmed"
+    },
+    "glenn_rocketeq": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, 'Ideal Rocket Equation' (last updated November 21, 2023): delta u = Veq ln(MR); derivation neglects lift and drag and ignores the weight force",
+      "supports": "the rocket equation as an upper bound ignoring gravity and drag",
+      "result": "confirmed"
     }
   },
   "calculations": [

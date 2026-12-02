@@ -24,11 +24,10 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check of all four at the end (with the new
 fact-check system he is setting up), then publish all four together once he clears each one.
 
-- [ ] Fact check of all four: first pass and re-check done Dec 2, 2026 (Fact Check chat); all nine fixes confirmed,
-      35 of 38 sources confirmed. Malcolm decided (Dec 2): NASA pages replace the two textbooks (done; hand-off
-      `docs/handoffs/2026-12-02 - Rocketry Lab - textbooks replaced and Malcolm's decisions.md`), and MSP-003 keeps
-      its OpenRocket results and estimated mass table. Next: the Fact Check chat checks the new NASA sources and
-      records the decisions; Malcolm reads each paper and says "cleared to publish"; all four go up together.
+- [ ] Fact check: complete for MSP-003, MSP-005 and MSP-006 (Dec 2, 2026; Malcolm's MSP-003 decisions recorded).
+      MSP-004: three small wording fixes in `docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab new sources.md`,
+      then the Fact Check chat re-checks. Then Malcolm reads each paper and says "cleared to publish"; all four go
+      up together.
 - [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
 
 ### Model Rocket Design (`papers/model-rocket-design/`, MSP-003)

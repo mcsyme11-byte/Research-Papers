@@ -32,6 +32,18 @@
       "where": "NASA Student Launch, 'Rocketry by the Numbers' (2023): slide 15, SL requires a static margin of 2.0 or above on the pad, 1.5 to 2.0 generally desirable, 3.0 or greater over-stable; slide 5, teams typically want below 20 ft/s landing velocity",
       "supports": "stability guidance; landing speed below 20 ft/s (6 m/s)",
       "result": "confirmed"
+    },
+    "glenn_termvel": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, 'Terminal Velocity' (last updated July 17, 2024): D = Cd rho V^2 A/2; when drag equals weight there is no net force and the speed is constant; V = sqrt(2W/(Cd rho A))",
+      "supports": "the drag equation and terminal velocity",
+      "result": "confirmed"
+    },
+    "glenn_specimp": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, Beginner's Guide, 'Specific Impulse' (last updated June 24, 2024): total impulse = average thrust x firing time (I = integral F dt); Isp = Veq/g0 = F/(mdot g0); thrust F = mdot Ve + Ae(pe - p0); the engine with the higher specific impulse is more efficient; units of seconds",
+      "supports": "total impulse, specific impulse and its formulas, mdot = F/(Isp g0), the pressure term",
+      "result": "confirmed"
     }
   },
   "calculations": [

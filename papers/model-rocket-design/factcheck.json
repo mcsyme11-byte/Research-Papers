@@ -56,6 +56,24 @@
       "where": "Barrowman, The Practical Calculation of the Aerodynamic Characteristics of Slender Finned Vehicles, M.S. thesis, Catholic University of America, March 1967 (NTRS 20010047838): Sec. 3.40, the overall CP is the solution of the moment sum of the components' normal forces; Sec. 2.40 and synopsis, angle of attack very near zero, transonic not analyzed. The simplified formulas themselves are now cited to @niskanen2013",
       "supports": "the origin of the method (adding each part's normal-force slope and where it acts); small angles of attack",
       "result": "confirmed"
+    },
+    "glenn_specimp": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, Beginner's Guide, 'Specific Impulse' (last updated June 24, 2024): total impulse = average thrust x firing time (I = integral F dt); Isp = Veq/g0 = F/(mdot g0); thrust F = mdot Ve + Ae(pe - p0); the engine with the higher specific impulse is more efficient; units of seconds",
+      "supports": "total impulse, specific impulse and its formulas, mdot = F/(Isp g0), the pressure term",
+      "result": "confirmed"
+    },
+    "glenn_rocketeq": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, 'Ideal Rocket Equation' (last updated November 21, 2023): delta u = Veq ln(MR); derivation neglects lift and drag and ignores the weight force",
+      "supports": "the rocket equation as an upper bound ignoring gravity and drag",
+      "result": "confirmed"
+    },
+    "glenn_termvel": {
+      "checked": "2026-12-02",
+      "where": "NASA Glenn, 'Terminal Velocity' (last updated July 17, 2024): D = Cd rho V^2 A/2; when drag equals weight there is no net force and the speed is constant; V = sqrt(2W/(Cd rho A))",
+      "supports": "the drag equation and terminal velocity",
+      "result": "confirmed"
     }
   },
   "calculations": [
@@ -235,5 +253,20 @@
       "checked": "2026-12-02"
     }
   ],
-  "decisions": []
+  "decisions": [
+    {
+      "value": "simulation run for this paper",
+      "claim": "MSP-003's OpenRocket 23.09 results (Section 5, the comparison table, and OpenRocket's mean drag coefficient 0.466) are the developer's own run, not a published source",
+      "how": "Malcolm's decision (Dec 2, 2026): kept as the paper's own results; the run is not published and was not checked against a source",
+      "marked": "Table caption 'Source: simulation run for this paper [@openrocket2023]', and Section 5 says 'The same design was built in OpenRocket 23.09'",
+      "decided": "2026-12-02"
+    },
+    {
+      "value": "The masses below are estimates",
+      "claim": "MSP-003's mass table (2,022 g without motor, 2,602 g at lift-off, CGs 964.0 and 920.3 mm) is the design's own estimate",
+      "how": "Malcolm's decision (Dec 2, 2026): kept as the design's estimates until the parts are weighed; the script reproduces the totals and CGs from the listed rows",
+      "marked": "Section 4.1: 'The masses below are estimates, made from catalogue masses and the dimensions of each part; they will be replaced by weighed masses'; caption 'Source: the design's mass estimates'",
+      "decided": "2026-12-02"
+    }
+  ]
 }

@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Rocketry Lab: fact check complete for MSP-003, MSP-005 and MSP-006 (NASA Glenn sources confirmed; Malcolm's
+  OpenRocket and mass-table decisions recorded). MSP-004 has three small wording fixes left.
 - Portfolio confirmed (its commit c1fa662): Studies index with search and Download PDF, and a page for every
   paper (`studies/paper/?paper=<folder-name>`). Template's related link now points there.
 - Rocketry Lab: the two textbooks replaced with NASA sources Malcolm chose (four NASA Glenn Beginner's Guide pages
