@@ -1,0 +1,78 @@
+{
+  "_about": "Fact check of revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass 2026-12-02; sources not listed here are not confirmed yet; see docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab four papers.md.",
+  "revision": 1,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "syme2026design": {
+      "checked": "2026-12-02",
+      "where": "This series: papers/<folder>/paper.json, number MSP-003, title 'Model Rocket Design' (title and number only)",
+      "supports": "the earlier paper MSP-003",
+      "result": "confirmed"
+    },
+    "syme2026propellants": {
+      "checked": "2026-12-02",
+      "where": "This series: papers/<folder>/paper.json, number MSP-004, title 'Rocket Propellant Comparison' (title and number only)",
+      "supports": "the earlier paper MSP-004",
+      "result": "confirmed"
+    },
+    "nasa_srb2006": {
+      "checked": "2026-12-02",
+      "where": "NASA Facts FS-2004-07-012-KSC (Rev. 2006), Solid Rocket Boosters and Post-Launch Processing: timeline 124 s/156,000 ft, 196 s/238,000 ft, 349 s/16,000 ft, 350 s/15,530 ft, 371 s/6,450 ft, 414 s impact; text gives impact at 51 mph (table 50 mph); recovered by two SRB retrieval ships; recovered, cleaned, disassembled, refurbished and reused after each launch",
+      "supports": "the SRB recovery timeline, impact speed, retrieval ships, reuse",
+      "result": "confirmed"
+    },
+    "nasa_slsbooster2022": {
+      "checked": "2026-12-02",
+      "where": "NASA Facts, Space Launch System Solid Rocket Booster (2022): based on the shuttle booster; 'optimized for a single use, while the shuttle booster was designed to be reused'",
+      "supports": "SLS boosters derived from the Shuttle's and optimized for a single use",
+      "result": "confirmed"
+    },
+    "blackmore2017": {
+      "checked": "2026-12-02",
+      "where": "Blackmore, Autonomous Precision Landing of Space Rockets, in Frontiers of Engineering 2016 (NAE, 2017): p. 35 'throttling down to a hover is technically challenging and inefficient', 'every second spent hovering is wasted propellant', zero velocity at exactly zero altitude; pp. 35-36 too high, it starts going back up and cutting the engines and falling is the only option; p. 37 boostback burn and landing burn shrink dispersions, entry widens them; 10 m (drone ship) and 30 m (Cape Canaveral); p. 39 high-speed onboard convex optimization",
+      "supports": "the landing problem, the three phases, precision, onboard optimization",
+      "result": "confirmed"
+    },
+    "spacex2025": {
+      "checked": "2026-12-02",
+      "where": "SpaceX, Falcon User's Guide (Rev. 8, March 2025): sec. 1.3 p. 3, first re-flight of an orbital class rocket in 2017, more than 384 re-flights as of February 2025; sec. 1.5 p. 5, designed to survive atmospheric entry and be recovered; sec. 2.1 p. 6, thermal protection modified for rapid recovery and refurbishment; sec. 2.3 p. 8, nine M1D engines, 190,000 lbf each at sea level, four grid fins and four deployable legs; Table 2-1 p. 9, throttle 190,000 to 108,300 lbf at sea level, restart capability",
+      "supports": "the Falcon 9 first stage's recovery hardware, engines and re-flight record",
+      "result": "confirmed"
+    },
+    "rocketlab2022": {
+      "checked": "2026-12-02",
+      "where": "Rocket Lab release on Business Wire, 2 May 2022 ('There And Back Again'): helicopter caught the parachute line with a hook on a long line at about 6,500 ft; pilot detected different load characteristics than in testing and released the stage for splashdown; three previous ocean splashdown recoveries; aim of a reusable Electron for more frequent, lower-cost launches",
+      "supports": "the Electron helicopter catch",
+      "result": "confirmed"
+    },
+    "nar_hpr2012": {
+      "checked": "2026-12-02",
+      "where": "NAR High Power Rocket Safety Code (August 2012): Size item, liftoff weight no more than one-third of the certified average thrust (so T/W at least 3); Launcher item, rigid guidance until the rocket has attained a speed that ensures a stable flight; Recovery item, a recovery system such as a parachute so that all parts return safely and undamaged",
+      "supports": "NAR minimum T/W of 3; launcher speed rule; recovery requirement",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    {
+      "value": "23 m/s",
+      "how": "51 mph x 0.44704 = 22.8 m/s (recovery.py)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "10 m",
+      "how": "from @blackmore2017 p. 37 (key-findings summary of Section 4)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "10 to 30 m",
+      "how": "from @blackmore2017 p. 37 (summary in the Conclusion)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "20 m/s",
+      "how": "the Shuttle booster's 22.8 m/s impact (@nasa_srb2006) is over 20 m/s",
+      "checked": "2026-12-02"
+    }
+  ],
+  "decisions": []
+}

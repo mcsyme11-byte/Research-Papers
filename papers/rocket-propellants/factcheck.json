@@ -1,0 +1,115 @@
+{
+  "_about": "Fact check of revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass 2026-12-02; sources not listed here are not confirmed yet; see docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab four papers.md.",
+  "revision": 1,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "syme2026design": {
+      "checked": "2026-12-02",
+      "where": "This series: papers/<folder>/paper.json, number MSP-003, title 'Model Rocket Design' (title and number only)",
+      "supports": "the earlier paper MSP-003",
+      "result": "confirmed"
+    },
+    "tc_c6": {
+      "checked": "2026-12-02",
+      "where": "ThrustCurve.org, Estes C6: NAR; 8.8 Ns; 4.7 N; 1.9 s; 11 g propellant; black powder; single-use",
+      "supports": "the C6's certified data",
+      "result": "confirmed"
+    },
+    "tc_i218": {
+      "checked": "2026-12-02",
+      "where": "ThrustCurve.org, Cesaroni 491I218-14A: TRA, April 25, 2009; 491.2 Ns; 218.3 N average; 294.2 N maximum; 2.3 s; 580 g loaded; 230 g propellant; 54 x 153 mm; Pro54-1G case; White Thunder; cert RASP file (simfile 5f4294d20002e90000000676) of 19 samples, matching the script's curve (plus its starting point at zero)",
+      "supports": "the I218's certified data and thrust curve",
+      "result": "confirmed"
+    },
+    "tc_i165": {
+      "checked": "2026-12-02",
+      "where": "ThrustCurve.org, Cesaroni 518I165-17A: CAR, November 5, 2011; 512.2 Ns; 162.6 N average; 190.5 N (the larger of the two thrust values listed after the average); 3.2 s; 594 g; 230 g; Pro54-1G; C-Star",
+      "supports": "the I165's certified data",
+      "result": "confirmed"
+    },
+    "tc_i165file": {
+      "checked": "2026-12-02",
+      "where": "ThrustCurve.org simfile 5f4294d20002e9000000078a, 'Accuracy of this data file': file total impulse 518.2 Ns against certified 512.2 Ns (+1 %)",
+      "supports": "the simulator file's 518 N s vs the certified 512.2 N s",
+      "result": "confirmed"
+    },
+    "tc_j250": {
+      "checked": "2026-12-02",
+      "where": "ThrustCurve.org, Hypertek 440CC125J-J250: hybrid; TRA; 54 mm x 614 mm; 1,292 g; 405 g; 250.0 N; 357.1 N; 744.5 Ns; 3.0 s; note '* These values are calculated; not reported in the certification document'",
+      "supports": "the J250's listed data and the calculated-values note",
+      "result": "confirmed"
+    },
+    "ksc1991": {
+      "checked": "2026-12-02",
+      "where": "NASA KSC, Countdown! NASA Launch Vehicles and Facilities, PMS 018-B, October 1991, Section 2 Propellants (UNT web archive, Aug 25, 2009 capture): solids stable and easily storable, no turbopumps or complex propellant-feed systems, a solid-propellant motor cannot be shut down; Shuttle SRB 242 s sea level and 268.6 s vacuum; RP-1 specific impulse considerably less than cryogenic fuels; cryogenics difficult to store for long periods",
+      "supports": "solid propellant properties; SRB specific impulse; kerosene vs cryogenics",
+      "result": "confirmed"
+    },
+    "biggs2009": {
+      "checked": "2026-12-02",
+      "where": "Biggs, Rocketdyne F-1 Saturn V First Stage Engine, in Remembering the Giants (NTRS 20100027316), p. 19: specific impulse 'was 265 seconds'; burned liquid oxygen and RP-1 (footnote: highly refined kerosene); no condition stated",
+      "supports": "the F-1's 265 s, LOX and RP-1",
+      "result": "confirmed"
+    },
+    "l3harris2024": {
+      "checked": "2026-12-02",
+      "where": "L3Harris, RS-25 Propulsion System data sheet L26301 (2024): vacuum specific impulse 452.3 s; liquid hydrogen and liquid oxygen; 67 % to 109 % power level; Space Shuttle heritage, SLS core stage engine",
+      "supports": "the RS-25's 452.3 s, propellants, throttle range",
+      "result": "confirmed"
+    },
+    "nasa_sl2024": {
+      "checked": "2026-12-02",
+      "where": "NASA, 2024 Student Launch Handbook and RFP: req. 2.14 (p. 8) minimum static stability margin of 2.0 at rail exit; 2.15 (p. 8) minimum thrust to weight ratio of 5.0:1.0; 2.17 (p. 8) minimum velocity of 52 fps at rail exit; 3.3 (p. 11) maximum kinetic energy of 75 ft-lbf per independent section at landing",
+      "supports": "Student Launch limits: margin 2.0, T/W 5, 52 ft/s rail exit, 75 ft-lbf landing energy",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    {
+      "value": "82 s",
+      "how": "8.8/(0.011 x 9.807) = 81.6 s (propellants.py)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "4 %",
+      "how": "227.1/217.8 = 1.043, about 4 %; average thrust 1 - 162.6/218.3 = 25.5 %, about 26 %",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "227 s",
+      "how": "512.2/(0.230 x 9.807) = 227.1 s; I218 491.2/(0.230 x 9.807) = 217.8 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "187 s",
+      "how": "744.5/(0.405 x 9.807) = 187.5 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "265 s",
+      "how": "from @biggs2009; the other values in this sentence: 452 s from 452.3 s @l3harris2024",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "269 s",
+      "how": "268.6 s @ksc1991, rounded",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1.83 m",
+      "how": "alpha.I218 rail exit 16.47 m/s on 1.83 m, I165 13.84 m/s (needs the 2.44 m rail, 15.98 m/s)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "8.6",
+      "how": "2.0224 + 0.580 = 2.602 kg; 218.3/(2.602 x 9.807) = 8.55; I165 2.616 kg, 162.6/(2.616 x 9.807) = 6.34",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "54 mm",
+      "how": "both reloads are 54 mm, Pro54-1G case (@tc_i218; @tc_i165)",
+      "checked": "2026-12-02"
+    }
+  ],
+  "decisions": []
+}

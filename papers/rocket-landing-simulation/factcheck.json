@@ -1,0 +1,110 @@
+{
+  "_about": "Fact check of revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass 2026-12-02; sources not listed here are not confirmed yet; see docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab four papers.md.",
+  "revision": 1,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "syme2026design": {
+      "checked": "2026-12-02",
+      "where": "This series: papers/<folder>/paper.json, number MSP-003, title 'Model Rocket Design' (title and number only)",
+      "supports": "the earlier paper MSP-003",
+      "result": "confirmed"
+    },
+    "syme2026propellants": {
+      "checked": "2026-12-02",
+      "where": "This series: papers/<folder>/paper.json, number MSP-004, title 'Rocket Propellant Comparison' (title and number only)",
+      "supports": "the earlier paper MSP-004",
+      "result": "confirmed"
+    },
+    "syme2026reusable": {
+      "checked": "2026-12-02",
+      "where": "This series: papers/<folder>/paper.json, number MSP-005, title 'Reusable Rockets' (title and number only)",
+      "supports": "the earlier paper MSP-005",
+      "result": "confirmed"
+    },
+    "blackmore2017": {
+      "checked": "2026-12-02",
+      "where": "Blackmore, Autonomous Precision Landing of Space Rockets, in Frontiers of Engineering 2016 (NAE, 2017): p. 35 'throttling down to a hover is technically challenging and inefficient', 'every second spent hovering is wasted propellant', zero velocity at exactly zero altitude; pp. 35-36 too high, it starts going back up and cutting the engines and falling is the only option; p. 37 boostback burn and landing burn shrink dispersions, entry widens them; 10 m (drone ship) and 30 m (Cape Canaveral); p. 39 high-speed onboard convex optimization",
+      "supports": "the landing problem, the three phases, precision, onboard optimization",
+      "result": "confirmed"
+    },
+    "nasa_numbers2023": {
+      "checked": "2026-12-02",
+      "where": "NASA Student Launch, 'Rocketry by the Numbers' (2023): slide 15, SL requires a static margin of 2.0 or above on the pad, 1.5 to 2.0 generally desirable, 3.0 or greater over-stable; slide 5, teams typically want below 20 ft/s landing velocity",
+      "supports": "stability guidance; landing speed below 20 ft/s (6 m/s)",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    {
+      "value": "4.38 m/s",
+      "how": "landing_sim.py parachute case: v_land 4.385 m/s, t_total 97.42 s, main opens at 42.57 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.5 m/s",
+      "how": "landing_sim.py: best-ignition touchdown 0.28/0.39/0.48 m/s for T/W 1.5/2/3; T/W 2 propellant 29.8 g, lights at 11.09 m, burn 1.368 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.05 s",
+      "how": "landing_sim.py timing errors for T/W 2: -0.05 s 4.14, +0.05 s 4.30, -0.1 s 5.76, +0.1 s 6.14 m/s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "18.0 m/s",
+      "how": "drogue terminal speed 17.9995 m/s at 244 m (landing_sim.py, as MSP-003)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "42.6 s",
+      "how": "landing_sim.py parachute case t_main = 42.574 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1.5, 2 and 3",
+      "how": "the three thrust-to-weight ratios the model was run with",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1 ms",
+      "how": "model time step DT = 0.001 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "9.807",
+      "how": "hand check: a = (2-1) x 9.807; h = 18.0^2/(2 x 9.807) = 16.52 m; t = 18.0/9.807 = 1.835 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "11.1 m",
+      "how": "landing_sim.py T/W 2: h_ign 11.085 m, t_burn 1.368 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "56.9 s",
+      "how": "landing_sim.py T/W 2: t_total 56.94 s vs parachute 97.42 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.9 m",
+      "how": "early ignition by 0.05 s: h_cut 0.899 m; sqrt(2 x 9.807 x 0.9) = 4.20 m/s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "3.1 m/s",
+      "how": "landing_sim.py +0.05 s late: 3.07 (T/W 1.5), 6.06 (T/W 3)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "30 g",
+      "how": "T/W 2 propellant 29.8 g; lights at 11.1 m; burn 1.37 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.1 s",
+      "how": "landing_sim.py T/W 2: 0.1 s early 5.76, late 6.14 m/s, about 6 m/s",
+      "checked": "2026-12-02"
+    }
+  ],
+  "decisions": []
+}

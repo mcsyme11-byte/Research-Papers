@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Rocketry Lab (MSP-003 to MSP-006): first fact check. All four scripts reproduce their results; every
+  calculation and 31 of 38 sources confirmed; the open items are in a hand-off to the Rocketry Lab chat.
 - Publish Greener Aviation (MSP-001, revision 1): fact check complete (40 sources), cleared by Malcolm.
 - Greener Aviation (MSP-001): fact check of revision 1 complete. All 40 sources confirmed, every calculation
   and figure redone, Malcolm's kilograms decision recorded; only small wording corrections were needed.

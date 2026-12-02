@@ -1,0 +1,213 @@
+{
+  "_about": "Fact check of revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass 2026-12-02; sources not listed here are not confirmed yet; see docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab four papers.md.",
+  "revision": 1,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "coesa1976": {
+      "checked": "2026-12-02",
+      "where": "U.S. Standard Atmosphere, 1976 (NOAA-S/T 76-1562), read in the DTIC copy ADA035728 of the same document (the NTRS scan's text is unreadable): Part 1, Sec. 1.2.1 and Tables 2 and 4, P0 = 1.013250e5 N/m^2, T0 = 288.15 K, g0 = 9.80665 m/s^2, R* = 8.31432e3 N m/(kmol K), M0 = 28.9644 (so R = 287.05 J/(kg K)), lapse rate -6.5 K/km to 11 km, gamma = 1.40",
+      "supports": "the standard-atmosphere constants and the troposphere model",
+      "result": "confirmed"
+    },
+    "martin1958": {
+      "checked": "2026-12-02",
+      "where": "Martin, NACA TN 4197, February 1958 (NTRS 19930085030), appendix p. 14, eq. (18): (Vf/a)^2 = GE / [39.3 A^3/((t/c)^3 (A+2)) . (lambda+1)/2 . p/p0], read from the OCR text; symbols: A panel aspect ratio of one exposed panel, lambda taper ratio, p0 sea-level standard, GE effective shear modulus (psi on the Fig. 3 axis), determined from a measured torsional stiffness",
+      "supports": "the flutter boundary, its symbols and GE from measured stiffness",
+      "result": "confirmed"
+    },
+    "niskanen2013": {
+      "checked": "2026-12-02",
+      "where": "Niskanen, OpenRocket Technical Documentation for 13.05 (2013-05-10): p. 12, rule of thumb that the CP should be approximately 1-2 calibers aft of the CG, statically stable when it is; p. 3 and p. 24, methods follow Barrowman with extensions (body lift, fin shapes); eq. 3.19 nose CNalpha = 2 for alpha -> 0; eq. 3.34 (p. 27) trapezoidal fin CP, identical to the paper's form; eq. 3.40 (p. 29) single-fin CNalpha with the square-root term; eq. 3.56 (p. 34) K = 1 + r/(s + r)",
+      "supports": "static-margin rule of thumb; stability; how OpenRocket computes CP",
+      "result": "confirmed"
+    },
+    "openrocket2023": {
+      "checked": "2026-12-02",
+      "where": "GitHub release page 'Release OpenRocket 23.09 (2023-11-16)'",
+      "supports": "the OpenRocket 23.09 software",
+      "result": "confirmed"
+    },
+    "thrustcurve_i218": {
+      "checked": "2026-12-02",
+      "where": "ThrustCurve.org, Cesaroni 491I218-14A: TRA, April 25, 2009; 491.2 Ns; 218.3 N average; 294.2 N maximum; 2.3 s; 580 g loaded; 230 g propellant; 54 x 153 mm; Pro54-1G case; White Thunder; cert RASP file (simfile 5f4294d20002e90000000676) of 19 samples, matching the script's curve (plus its starting point at zero)",
+      "supports": "the I218's certified data and thrust curve",
+      "result": "confirmed"
+    },
+    "nasa_sl2024": {
+      "checked": "2026-12-02",
+      "where": "NASA, 2024 Student Launch Handbook and RFP: req. 2.14 (p. 8) minimum static stability margin of 2.0 at rail exit; 2.15 (p. 8) minimum thrust to weight ratio of 5.0:1.0; 2.17 (p. 8) minimum velocity of 52 fps at rail exit; 3.3 (p. 11) maximum kinetic energy of 75 ft-lbf per independent section at landing",
+      "supports": "Student Launch limits: margin 2.0, T/W 5, 52 ft/s rail exit, 75 ft-lbf landing energy",
+      "result": "confirmed"
+    },
+    "nasa_numbers2023": {
+      "checked": "2026-12-02",
+      "where": "NASA Student Launch, 'Rocketry by the Numbers' (2023): slide 15, SL requires a static margin of 2.0 or above on the pad, 1.5 to 2.0 generally desirable, 3.0 or greater over-stable; slide 5, teams typically want below 20 ft/s landing velocity",
+      "supports": "stability guidance; landing speed below 20 ft/s (6 m/s)",
+      "result": "confirmed"
+    },
+    "nar_hpr2012": {
+      "checked": "2026-12-02",
+      "where": "NAR High Power Rocket Safety Code (August 2012): Size item, liftoff weight no more than one-third of the certified average thrust (so T/W at least 3); Launcher item, rigid guidance until the rocket has attained a speed that ensures a stable flight; Recovery item, a recovery system such as a parachute so that all parts return safely and undamaged",
+      "supports": "NAR minimum T/W of 3; launcher speed rule; recovery requirement",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    {
+      "value": "1.7 %",
+      "how": "alpha_i_model.py: largest |difference| in the comparison table = 1.678 % (static margin)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1.39",
+      "how": "Barrowman CP 1,074.1 mm, CG 964.0 mm: (1074.1-964.0)/79.4 = 1.386 cal",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "19 %",
+      "how": "rocket equation 198.06 m/s vs burnout 161.33 m/s: loss 36.72 m/s = 18.5 %, about 19 %",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.85",
+      "how": "C_D = 2 m g0/(rho A_c v^2) with m 2.372 kg, rho 1.196, A_c 1.267 m^2, v 6 m/s: 0.853",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "3,300 ft",
+      "how": "1,000 m / 0.3048 = 3,281 ft, rounded",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "10 %",
+      "how": "the paper's own checking rule (Section 3), a stated threshold, not a measured value",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "3.126 in",
+      "how": "79.4 mm / 25.4 = 3.126 in; 336.6 mm = 13.25 in; 3.2 mm = 1/8 in (3.175 mm)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "2,625 ft",
+      "how": "800 m / 0.3048 = 2,624.7 ft",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "491.2",
+      "how": "certified total impulse from @thrustcurve_i218; the motor sentence's values all match that page",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.2 %",
+      "how": "curve integral 492.29 N s vs certified 491.2 N s: +0.22 %",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "263.7 N",
+      "how": "highest sample of the cert RASP file: 263.651 N",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "8.6",
+      "how": "218.60 N / 25.52 N = 8.566; peak 263.65/25.52 = 10.33",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "17.5 m/s",
+      "how": "time-stepped flight (dt 0.5 ms): 17.53 m/s at 0.24 s off a 1.83 m rail",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "250 N",
+      "how": "cert curve samples from 0.047 to 0.436 s lie between 208 and 264 N, about 250 N",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "15.8 m/s",
+      "how": "52 ft/s x 0.3048 = 15.85 m/s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "161.3 m/s",
+      "how": "time-stepped burnout speed 161.33 m/s; rocket equation 2,140 x ln(2.602/2.372) = 198.06 m/s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "15.5 kPa",
+      "how": "max dynamic pressure 15,471 Pa = 2.24 psi",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1,028 m",
+      "how": "same time-stepped method with C_D 0.466: apogee 1,028.4 m",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "964.0 mm",
+      "how": "mass table: CG at lift-off 0.9640 m, at burnout 0.9203 m",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1.94",
+      "how": "(1074.1 - 920.3)/79.4 = 1.937 cal",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "194 m",
+      "how": "height of top speed 193.7 m AGL; standard atmosphere there p = 89,827 Pa, a = 327.5 m/s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "244,000 psi",
+      "how": "39.3 A^3/((t/c)^3 (A+2)) x (lambda+1)/2 x p/p0 with A 0.718, t/c 0.0244, lambda 0.5, p/p0 = 89,827/101,325: 244,220 psi",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "162.4 m/s",
+      "how": "top speed of the time-stepped flight: 162.45 m/s; G_E required 244,220 x (162.45/327.5)^2 = 60,088 psi = 0.414 GPa",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "96.0 s",
+      "how": "(1,001.8-243.8)/18.0 = 42.1 s + 243.8/4.52 = 53.9 s = 96.0 s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "102 J",
+      "how": "75 ft lbf x 1.35582 = 101.7 J; landing energy 0.5 x 2.372 x 4.52^2 = 24.3 J",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "75 m/s",
+      "how": "rail acceleration with average thrust: 74.2 m/s^2, about 75 m/s each second; x 0.01 s = 0.75 m/s",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.5 ms",
+      "how": "the hand method's time step (alpha_i_model.py DT = 0.0005 s)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "0.466",
+      "how": "OpenRocket's mean drag coefficient for the airframe (developer's run, see decisions); with it the hand method's apogee is 1,028 m",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "58.5 in",
+      "how": "length tip to aft end 1,486.6 mm / 25.4 = 58.53 in (1.49 m); 79.4 mm = 3.13 in",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "54 mm",
+      "how": "motor diameter 54 mm (54 x 153 mm, @thrustcurve_i218)",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "limit of 5",
+      "how": "the thrust-to-weight limit of 5 from @nasa_sl2024 req. 2.15; ratios 8.6 and 10.3 worked out (see 8.6)",
+      "checked": "2026-12-02"
+    }
+  ],
+  "decisions": []
+}
