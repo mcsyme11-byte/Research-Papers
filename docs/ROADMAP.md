@@ -28,7 +28,8 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of the 23 November version.
 
-- [ ] Decide whether to link the model's CAD files (`related` in `paper.json`); they would need a public home first.
+- [ ] General/Files: say in `LICENSE.md` whether the 1:35 model files (`papers/winglets-induced-drag/model/`, added
+      Dec 1, 2026) are under CC BY-NC 4.0 like the papers (Malcolm to confirm).
 - Revision 2 published Dec 1, 2026 (fact check complete; cleared by Malcolm). Any change now is revision 3 and
   needs a new fact check and clearance.
 

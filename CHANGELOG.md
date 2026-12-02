@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- Winglets and Induced Drag: the 1:35 model's CAD files (STEP and STL, and one zip) added in
+  `papers/winglets-induced-drag/model/`, and linked from the paper's "related" list so the Studies page can show them.
 - Greener Aviation (MSP-001): first fact check of revision 1. 24 of 37 sources and every calculation and figure
   confirmed; eight small wording fixes, two textbooks and one article to settle, and two ICAO documents to re-open
   are listed in a hand-off. Not complete yet.

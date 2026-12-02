@@ -21,6 +21,10 @@
     {
       "label": "Studies page",
       "url": "https://mcsyme11-byte.github.io/studies/"
+    },
+    {
+      "label": "1:35 model CAD files (STEP and STL)",
+      "url": "https://github.com/mcsyme11-byte/Research-Papers/tree/main/papers/winglets-induced-drag/model"
     }
   ]
 }
