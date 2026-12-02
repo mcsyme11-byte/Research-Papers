@@ -1,5 +1,5 @@
 {
-  "_about": "Fact check of MSP-001 Greener Aviation, revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Sources not listed here are not confirmed yet; see the Fact Check hand-offs of 2026-12-01 and 2026-12-02 in docs/handoffs/.",
+  "_about": "Fact check of MSP-001 Greener Aviation, revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Complete Dec 2, 2026: all 40 sources confirmed; Fact Check hand-offs of 2026-12-01 and 2026-12-02 in docs/handoffs/.",
   "revision": 1,
   "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
   "sources": {
@@ -229,6 +229,18 @@
       "checked": "2026-12-02",
       "where": "Jones, Wing Plan Forms for High-Speed Flight, NACA Report 863, 1947 (NTRS 19930091936; the record spells the author 'Robert J. Jones', the report is by Robert T. Jones), abstract: sweepback greater than the Mach angle avoids shock-wave drag; 'This principle may also be applied to wings designed for subsonic speeds near the speed of sound', so thickness-induced velocities do not cause shock waves",
       "supports": "sweep avoids shock waves on wings designed for near-sonic speeds (1947)",
+      "result": "confirmed"
+    },
+    "carcorsia": {
+      "checked": "2026-12-02",
+      "where": "Canadian Aviation Regulations (SOR/96-433), s. 1000.03 (Justice Laws, current to 2026-11-12): CO2 emissions determined by multiplying fuel mass by FCF, 'expressed in kg CO2/kg fuel', equal to '3.16 for Jet-A and Jet-A1 fuels' (3.10 for AvGas and Jet-B); the section refers to the CORSIA Standard",
+      "supports": "the 3.16 kg CO2 per kg Jet-A/Jet-A1 factor, under Canada's rules for determining CO2 emissions under the CORSIA Standard",
+      "result": "confirmed"
+    },
+    "icao2022ltag": {
+      "checked": "2026-12-02",
+      "where": "ICAO CAEP, Report on the Feasibility of a Long-Term Aspirational Goal (LTAG) for International Civil Aviation CO2 Emission Reductions, March 2022 (main report, PDF supplied by Malcolm): Executive Summary p. iv and para. 2.1 c) p. 2, 'Drop-in fuels have the largest impact on residual CO2 emissions driving the overall reductions by 2050'; onboard hydrogen not expected to contribute significantly by 2050, 'with only 1.9% of energy share in 2050'",
+      "supports": "drop-in fuels have the largest effect on residual CO2 by 2050; hydrogen 1.9% of international aviation's energy in 2050",
       "result": "confirmed"
     }
   },
