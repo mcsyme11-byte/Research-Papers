@@ -21,7 +21,29 @@ All 8 small wording fixes are made. Please re-check them:
 
 The calculator's comments say "read as kg" and the new ATR seating wording; its output is unchanged.
 
-Still waiting on Malcolm: `anderson2017`, `raymer2018` and `lee2021`.
+## Malcolm's decisions (Dec 2, 2026): three sources replaced
+
+**Textbooks replaced** (`anderson2017` and `raymer2018` removed). Section 3 is reworded to match these sources:
+
+- `nasadrag`: NASA Glenn, *What is Drag?*. Skin friction between the air and the surface; induced drag, also
+  called "drag due to lift" because it only occurs on lifting wings; wave drag comes with shock waves.
+- `nasainduced`: NASA Glenn, *Induced Drag Coefficient*. Aspect ratio is span squared over wing area; long,
+  slender, high-aspect-ratio wings have lower induced drag.
+- `wells2024`: Wells et al., *NASA Transonic Truss-Braced Wing Studies*, ICAS 2024 (NTRS 20240007120),
+  Section 2.1. The truss "enables increased wing aspect ratio at a lower weight than would be typical for a
+  cantilever wing aircraft of the same span".
+- `nasahisub`: NASA Glenn, *Transonic Aircraft*. The air goes faster than sound at some places on the aircraft,
+  with local shock waves.
+- `jones1947`: R. T. Jones, NACA Report 863 (1947). Sweep can help wings near the speed of sound, where the
+  thickness might otherwise cause shock waves.
+- Dropped as unsourced: "a swept wing is structurally heavier and produces less lift"; "the wing is a large part
+  of an aircraft's drag".
+
+**`lee2021` voided.** Both "two-thirds" sentences (Introduction and Discussion) now follow `easa2025eaer`:
+- non-CO2 effects "accounted for more than half of the aviation net warming effect" (1940 to 2018);
+- the Discussion adds that their uncertainties are "up to 8 times larger than that from CO2".
+
+The paper now has 40 sources.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

@@ -4,7 +4,7 @@
 
 # Introduction
 
-Aviation accounted for approximately 2.5% of global carbon dioxide (CO~2~) emissions in 2023, and its absolute emissions are still growing: 47% of all aviation CO~2~ emitted between 1940 and 2019 was emitted after 2000 [@easa2025eaer]. Before the COVID-19 pandemic, direct CO~2~ emissions from aviation rose by an average of 2.3% per year from 1990 to 2019, passing 1,000 megatonnes (Mt) in 2019 [@iea2023aviation]. CO~2~ is not the whole climate effect. Contrail cirrus and nitrogen oxides (NO~x~) add warming of their own, and in 2018 these non-CO~2~ effects made up about two-thirds of aviation's net effective radiative forcing [@lee2021].
+Aviation accounted for approximately 2.5% of global carbon dioxide (CO~2~) emissions in 2023, and its absolute emissions are still growing: 47% of all aviation CO~2~ emitted between 1940 and 2019 was emitted after 2000 [@easa2025eaer]. Before the COVID-19 pandemic, direct CO~2~ emissions from aviation rose by an average of 2.3% per year from 1990 to 2019, passing 1,000 megatonnes (Mt) in 2019 [@iea2023aviation]. CO~2~ is not the whole climate effect. Non-CO~2~ emissions, including nitrogen oxides (NO~x~), and the contrails that aircraft form add warming of their own; for air traffic from 1940 to 2018, these non-CO~2~ effects accounted for more than half of aviation's net warming effect [@easa2025eaer].
 
 Aircraft also affect the people who live near airports. The International Civil Aviation Organization (ICAO) describes aircraft noise as the most significant cause of adverse community reaction to the operation and expansion of airports [@icaobalanced]. A greener aviation system therefore has to reduce two things at once: the CO~2~ released per trip, and the noise heard on the ground.
 
@@ -74,15 +74,15 @@ A global inventory by the International Council on Clean Transportation (ICCT) g
 
 ## Why the wing matters
 
-Since CO~2~ follows fuel, any reduction in drag that lowers fuel burn lowers CO~2~ by the same percentage. The wing is a large part of an aircraft's drag. Its drag has two main parts: drag due to lift, which is mostly *induced drag*, and skin-friction drag from air rubbing over the surface [@anderson2017]. Induced drag, and the use of winglets to reduce it, is the subject of an earlier paper in this series [@syme2026winglets]. This section looks at four other design choices.
+Since CO~2~ follows fuel, any reduction in drag that lowers fuel burn lowers CO~2~ by the same percentage. Drag has several sources. Two matter most for the wing designs in this section: skin friction between the air and the aircraft's surface, and *induced drag*, also called drag due to lift because it only occurs on lifting wings [@nasadrag]. Induced drag, and the use of winglets to reduce it, is the subject of an earlier paper in this series [@syme2026winglets]. This section looks at four other design choices.
 
 ## Aspect ratio
 
-Aspect ratio is the square of the wingspan divided by the wing area. Induced drag falls as aspect ratio rises, which is why long, slender wings are efficient [@anderson2017]. The cost is weight. A longer wing carries larger bending loads at its root, so it needs a heavier structure, and the designer must balance the drag saved against the weight added [@raymer2018]. A longer span also needs more room at the gate, which leads to the fourth choice below.
+Aspect ratio is the square of the wingspan divided by the wing area, and long, slender, high-aspect-ratio wings have lower induced drag than short, low-aspect-ratio wings [@nasainduced]. The cost is weight. NASA's studies of the transonic truss-braced wing add a brace under the wing because it allows a higher aspect ratio at a lower weight than a normal unbraced (cantilever) wing of the same span [@wells2024]. A longer span also needs more room at the gate, which leads to the fourth choice below.
 
 ## Sweep
 
-Airliners cruise at high subsonic speeds, where air flowing over the wing can locally reach the speed of sound and form shock waves that sharply increase drag. Sweeping the wing back delays this rise in drag to a higher flight Mach number [@anderson2017]. Sweep has costs too: a swept wing is structurally heavier and produces less lift for its size than a straight wing of the same span [@raymer2018]. Sweep also makes laminar flow harder to keep, because it introduces crossflow across the wing that triggers turbulence [@joslin1998].
+Near the speed of sound, an aircraft can fly slower than sound while the air flowing around it exceeds the speed of sound at some points, forming local shock waves [@nasahisub]. Shock waves bring an extra drag of their own, called wave drag [@nasadrag]. Sweeping the wing helps to avoid these shock waves on wings designed for speeds near the speed of sound, a principle set out in a 1947 NACA report by Robert T. Jones [@jones1947]. Sweep has a cost for the next technology, however: it makes laminar flow harder to keep, because it introduces crossflow across the wing that triggers turbulence [@joslin1998].
 
 ## Laminar flow
 
@@ -196,7 +196,7 @@ Some measures improve noise and CO~2~ together. The continuous descent approach 
 
 Other measures trade one goal against another. ICAO's independent experts on noise technology drew attention to the interdependency between noise and fuel burn: an engine or aircraft designed for the lowest fuel burn is not always the quietest [@icao2019env]. For this reason, ICAO's environmental committee began, for the first time, to review the noise and CO~2~ standards for aircraft at the same time [@easastandards]. Calgary shows a smaller trade-off at a single airport: the departure headings that save track distance are switched off from midnight to 06:00 to protect residents' sleep [@navcanada2023].
 
-Finally, CO~2~ is not aviation's only climate effect. Non-CO~2~ effects such as contrail cirrus made up about two-thirds of aviation's net effective radiative forcing in 2018 [@lee2021]. Measures that cut CO~2~ do not necessarily cut these effects, and the reverse is also true.
+Finally, CO~2~ is not aviation's only climate effect. Non-CO~2~ effects such as contrails accounted for more than half of aviation's net warming effect from 1940 to 2018, and their estimates are far less certain, with uncertainties up to eight times larger than for CO~2~ [@easa2025eaer].
 
 # Conclusion
 

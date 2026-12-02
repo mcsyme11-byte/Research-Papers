@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Greener Aviation: the two textbooks replaced by open NASA and NACA sources, and Lee et al. 2021 voided (its
+  claim now follows EASA: non-CO2 effects are "more than half" of aviation's net warming), both by Malcolm's decision.
 - Rocketry Lab: Malcolm approved the four drafts (MSP-003 to MSP-006); all four set to `review` and handed to the
   Fact Check chat (`docs/handoffs/2026-12-02 - Rocketry Lab - four papers ready for fact check.md`).
 

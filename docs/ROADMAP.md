@@ -8,13 +8,12 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-- [ ] Fact check, first pass done Dec 1, 2026; the 8 small wording fixes made Dec 2, 2026 (new source
-      `airbus2025facts` for the A320neo noise claim). Fact Check chat: re-check them
-      (`docs/handoffs/2026-12-02 - Greener Aviation - fact check fixes.md`).
-- [ ] Malcolm: decide on the two textbooks (`anderson2017`, `raymer2018`): photos of the pages, or replacement
-      sources; and send Lee et al. 2021's abstract (behind a robot check) or let the Fact Check chat retry.
+- [ ] Fact Check chat: re-check the 8 small fixes and the six source changes made Dec 2, 2026
+      (`docs/handoffs/2026-12-02 - Greener Aviation - fact check fixes.md`): new `airbus2025facts`; the textbooks
+      `anderson2017` and `raymer2018` replaced by `nasadrag`, `nasainduced`, `nasahisub`, `wells2024` and
+      `jones1947` (Malcolm's decision); `lee2021` voided and its claim moved to `easa2025eaer` ("more than half").
 - [ ] Fact Check chat: confirm `icao2023freighter` (ICAO site down for maintenance) and `icao2022ltag` (PDF wouldn't
-      load) from the documents themselves; re-check the fixes; run `--factcheck greener-aviation` until complete.
+      load) from the documents themselves; run `--factcheck greener-aviation` until complete.
 - [ ] Publish when `--factcheck greener-aviation` says "fact check complete". Malcolm cleared it on Dec 1, 2026 on
       the condition that the fact check passes with only small corrections; anything larger goes back to him first.
 
