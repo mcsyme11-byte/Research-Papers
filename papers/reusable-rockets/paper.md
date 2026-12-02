@@ -90,7 +90,8 @@ level, and restarted [@spacex2025, p. 9], which is what makes a powered landing 
 
 ![The phases of a Falcon 9 first stage's return, as a schematic (not to scale). Source: drawn for this paper from the description in [@blackmore2017] and [@spacex2025].](figures/booster-return.png)
 
-The return has three phases, each a chance to correct the errors left by the one before [@blackmore2017, p. 37]:
+The return has three phases [@blackmore2017, p. 37]; the burns at either end are the chances to correct the errors
+the flight has built up:
 
 1. **Boostback burn.** After stage separation, a burn sends the stage back toward its landing site. It is the first
    chance to reduce the spread of possible landing points left by the winds of the ascent.
@@ -99,7 +100,7 @@ The return has three phases, each a chance to correct the errors left by the one
 3. **Landing burn.** The last chance to correct the stage's path, including a sideways divert, before touchdown.
 
 The landing burn is the hardest part. The stage has to reach zero speed at exactly zero altitude: too fast and it
-crashes, too high and it must shut down and fall [@blackmore2017, p. 35]. It cannot simply slow down and hover above
+crashes, too high and it must shut down and fall [@blackmore2017, pp. 35–36]. It cannot simply slow down and hover above
 the pad, because throttling down to a hover is technically challenging and inefficient, and every second spent
 hovering wastes propellant [@blackmore2017, p. 35]. The stage therefore lights its engines at the last moment that
 still lets it stop, and the guidance computer solves the landing problem on board, in real time, with fast convex

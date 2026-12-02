@@ -46,7 +46,7 @@ thrust $T$, set as a multiple of the rocket's weight (its thrust-to-weight ratio
 $\dot{m} = T/(I_{sp}\,g_0)$ [@sutton2017], with a specific impulse of 218 s, that of the certified CTI I218
 [@syme2026propellants]. The motor lights at a chosen moment and burns until the rocket stops; if it stops above
 the ground, the motor is shut down and the rocket falls the rest of the way under its drogue, as a real booster
-must when it stops too high [@blackmore2017, p. 35].
+must when it stops too high [@blackmore2017, pp. 35–36].
 
 **Rule for the ignition moment:** for each thrust, the model searches for the moment of ignition that brings the
 rocket to rest exactly at the ground, by halving the interval between "too early" (stops above the ground) and "too
@@ -122,7 +122,7 @@ if the motor lights within about 0.1 s of the right moment.
 | Lit 0.05 s late | 3.1 m/s | 4.3 m/s | 6.1 m/s |
 | Lit 0.1 s late | 4.4 m/s | 6.1 m/s | 8.7 m/s |
 | Thrust 5 % low | 4.0 m/s | 4.0 m/s | 4.0 m/s |
-| Thrust 5 % high | 5.2 m/s | 3.8 m/s | 2.7 m/s |
+| Thrust 5 % high | 5.2 m/s | 3.7 m/s | 2.7 m/s |
 
 Table: Touchdown speed when the ignition time or the thrust is wrong. Source: calculated for this paper with the model of section 2.
 

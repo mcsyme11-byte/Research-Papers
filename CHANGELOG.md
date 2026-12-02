@@ -2,6 +2,11 @@
 
 ## 2026-12-02
 
+- Rocketry Lab: the nine fact-check fixes. MSP-003's Barrowman formulas now cited to the OpenRocket technical
+  documentation, with the nose cone's centre of pressure from its volume (156.4 mm; static margin 1.38, agreement
+  within 1.8 %), 19 curve points, the NAR rail wording and a rounding note; MSP-005's three-phase lead-in and
+  locators; MSP-006's 3.7 m/s and locator. Back to the Fact Check chat.
+
 - Rocketry Lab (MSP-003 to MSP-006): first fact check. All four scripts reproduce their results; every
   calculation and 31 of 38 sources confirmed; the open items are in a hand-off to the Rocketry Lab chat.
 - Publish Greener Aviation (MSP-001, revision 1): fact check complete (40 sources), cleared by Malcolm.

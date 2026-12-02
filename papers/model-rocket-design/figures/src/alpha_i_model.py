@@ -8,7 +8,7 @@ Inputs:
 - The CTI 491I218-14A's certified thrust curve (Tripoli Rocketry Association certification, April 25, 2009), as the
   certification simulator file published on thrustcurve.org (read Dec 1, 2026).
 - The launch conditions, mass table and geometry of the Alpha I design (masses are estimates until weighed).
-Methods: U.S. Standard Atmosphere 1976 (troposphere), Barrowman centre of pressure, a 0.5 ms time-stepped vertical
+Methods: U.S. Standard Atmosphere 1976 (troposphere), Barrowman centre of pressure (in the form of Niskanen 2013), a 0.5 ms time-stepped vertical
 flight with a constant drag coefficient, parachute terminal velocity, and NACA TN 4197 eq. 18 for fin flutter.
 
 © 2026 Malcolm Syme · mcsyme11@gmail.com
@@ -112,14 +112,21 @@ def main():
     # Barrowman
     n, cr, ct, s, sw = FIN["n"], FIN["cr"], FIN["ct"], FIN["s"], FIN["sweep"]
     rad = D / 2
-    cna_n, x_n = 2.0, 0.466 * L_NOSE
+    # Nose cone: C_Na = 2 (Niskanen 2013, eq. 3.19), acting at X = (L A_base - V) / A_base (eq. 3.28),
+    # with V the volume of the tangent ogive, integrated numerically
+    R_og = (rad ** 2 + L_NOSE ** 2) / (2 * rad)
+    N = 20000
+    vol = sum(math.pi * (math.sqrt(R_og ** 2 - (L_NOSE - (i + 0.5) * L_NOSE / N) ** 2) + rad - R_og) ** 2
+              * L_NOSE / N for i in range(N))
+    a_base = math.pi * rad ** 2
+    cna_n, x_n = 2.0, (L_NOSE * a_base - vol) / a_base
     lf = math.sqrt(s ** 2 + (sw + ct / 2 - cr / 2) ** 2)
     k = 1 + rad / (s + rad)
     cna_f = k * 4 * n * (s / D) ** 2 / (1 + math.sqrt(1 + (2 * lf / (cr + ct)) ** 2))
     x_f = FIN["x_root"] + sw * (cr + 2 * ct) / (3 * (cr + ct)) + ((cr + ct) - cr * ct / (cr + ct)) / 6
     cna = cna_n + cna_f
     cp = (cna_n * x_n + cna_f * x_f) / cna
-    r["stability"] = dict(x_nose=x_n, lf=lf, k=k, cna_fins=cna_f, x_fins=x_f, cna=cna, cp=cp,
+    r["stability"] = dict(nose_volume=vol, x_nose_over_L=x_n / L_NOSE, x_nose=x_n, lf=lf, k=k, cna_fins=cna_f, x_fins=x_f, cna=cna, cp=cp,
                           sm_liftoff=(cp - cg0) / D, sm_burnout=(cp - cgb) / D)
 
     A = math.pi * D ** 2 / 4

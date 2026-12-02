@@ -41,7 +41,8 @@ Outline approved by Malcolm on Dec 1, 2026; first draft written the same day; ap
 - [ ] For Project Alpha (Malcolm to pass on to its Math/Science/Theory chat; this chat never changes that repo):
       its fin flutter check uses a hobby form of NACA TN 4197 with an extra factor of 2, which makes the flutter
       speed √2 too high (618 m/s; with TN 4197 eq. 18 and its 3.0 GPa it is 437 m/s, still 2.7 times the top speed),
-      and its 3.0 GPa for G10 has no source. Its "within 4 %" agreement is in fact within 1.7 %.
+      and its 3.0 GPa for G10 has no source. Its "within 4 %" agreement is in fact within 1.8 % (MSP-003, with
+      the nose cone's CP from its volume).
 - [ ] Malcolm says "cleared to publish" for revision 1; then `published`, `show: true` and that day's date in
       `cleared`.
 - [ ] Later revision: add Alpha I's flight data (apogee and drag from the altimeter, the parachute drop test).
