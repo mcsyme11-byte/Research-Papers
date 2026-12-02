@@ -4,12 +4,6 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Repository (General/Files chat)
 
-- [ ] Portfolio: its chat makes the Studies page read the published list (hand-off of Dec 1, 2026), and copies the
-      patch from `brand/` from now on.
-- [ ] Winglets paper (MSP-002) is published (Dec 1, 2026): pass the hand-off
-      `docs/handoffs/2026-12-01 - Winglets - published, for the portfolio.md` to the portfolio chat, so the Studies
-      page replaces its own copy (`assets/studies/winglets/`, the 28 October version) with the published list's
-      entry.
 - [ ] Later, if wanted: a Project Record PDF of the whole repository, like MS 3D Printing's.
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
