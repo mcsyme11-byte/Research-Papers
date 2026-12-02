@@ -22,7 +22,7 @@ This paper asks one question: **how can aviation cut its emissions and its noise
 
 ## From fuel to CO~2~
 
-Burning a hydrocarbon fuel turns its carbon into CO~2~. ICAO's Carbon Emissions Calculator methodology converts fuel burned to CO~2~ with a constant of 3.157, the number of tonnes of CO~2~ produced by burning one tonne of aviation fuel [@icao2010icec]. Canada's aviation regulations, which apply ICAO's CORSIA standard for airline CO~2~ reporting, set the fuel conversion factor at 3.16 kg of CO~2~ per kg of Jet-A or Jet-A1 fuel [@carcorsia]. The two agree once rounded to three significant figures, and this paper uses 3.16.
+Burning a hydrocarbon fuel turns its carbon into CO~2~. ICAO's Carbon Emissions Calculator methodology converts fuel burned to CO~2~ with a constant of 3.157, the number of tonnes of CO~2~ produced by burning one tonne of aviation fuel [@icao2010icec]. Canada's aviation regulations, in their rules for determining CO~2~ emissions under the CORSIA Standard, set the fuel conversion factor at 3.16 kg of CO~2~ per kg of Jet-A or Jet-A1 fuel [@carcorsia]. The two agree once rounded to three significant figures, and this paper uses 3.16.
 
 The rule is: **to find the CO~2~ from a flight, find the fuel it burns.**
 
@@ -134,7 +134,7 @@ These three examples show the pattern described above. The certified aircraft is
 
 ## Beyond batteries
 
-For larger aircraft and longer routes, the main alternatives are sustainable aviation fuels (SAF), which can be used in existing aircraft, and hydrogen. ICAO's analysis of long-term goals found that these drop-in fuels have the largest effect on CO~2~ emissions remaining in 2050, and that hydrogen is not expected to contribute significantly by then, supplying only 1.9% of aviation's energy in 2050 [@icao2022ltag]. Both are outside the scope of this paper.
+For larger aircraft and longer routes, the main alternatives are sustainable aviation fuels (SAF), which can be used in existing aircraft, and hydrogen. ICAO's analysis of long-term goals found that these drop-in fuels have the largest effect on CO~2~ emissions remaining in 2050, and that hydrogen is not expected to contribute significantly by then, supplying only 1.9% of international aviation's energy in 2050 [@icao2022ltag]. Both are outside the scope of this paper.
 
 # Airport noise: the example of Calgary
 

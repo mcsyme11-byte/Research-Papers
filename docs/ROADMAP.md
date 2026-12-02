@@ -8,12 +8,10 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-- [ ] Greener Aviation chat: two one-phrase fixes ("international aviation's energy"; the CORSIA wording), in
-      `docs/handoffs/2026-12-02 - Fact Check - Greener Aviation two wording fixes.md`. Then the Fact Check chat
-      confirms `icao2022ltag` and `carcorsia`, and `--factcheck greener-aviation` is complete. (Kilograms decision
-      recorded Dec 2, 2026.)
-- [ ] Publish when `--factcheck greener-aviation` says "fact check complete". Malcolm cleared it on Dec 1, 2026 on
-      the condition that the fact check passes with only small corrections; anything larger goes back to him first.
+- [ ] Fact Check chat: confirm `icao2022ltag` and `carcorsia` after the two wording fixes made Dec 2, 2026, and run
+      `--factcheck greener-aviation` until it says "fact check complete".
+- [ ] Publish when it says "fact check complete". Malcolm cleared it on Dec 1, 2026 on the condition that the fact
+      check passes with only small corrections; anything larger goes back to him first.
 
 ## Winglets and Induced Drag (`papers/winglets-induced-drag/`, MSP-002)
 
