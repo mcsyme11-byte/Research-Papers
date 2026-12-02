@@ -2,6 +2,9 @@
 
 ## 2026-12-02
 
+- Rocketry Lab: Malcolm approved the four drafts (MSP-003 to MSP-006); all four set to `review` and handed to the
+  Fact Check chat (`docs/handoffs/2026-12-02 - Rocketry Lab - four papers ready for fact check.md`).
+
 - Portfolio confirmed (its commit 0cdb3b7): the Studies page reads the published list; the Winglets paper (MSP-002,
   revision 2) is shown from it; `brand/` here is the patch's master copy. The list's format stays as is; any change
   goes to the portfolio chat as a hand-off first.

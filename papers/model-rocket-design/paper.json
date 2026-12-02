@@ -5,7 +5,7 @@
   "subtitle": "From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "draft",
+  "status": "review",
   "show": false,
   "cleared": "",
   "summary": "A high-power rocket designed by hand from first principles and checked against an OpenRocket simulation: the two agree within 1.7 %.",

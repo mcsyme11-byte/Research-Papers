@@ -5,7 +5,7 @@
   "subtitle": "A parachute descent and a propulsive landing compared in one small simulation of the same rocket",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "draft",
+  "status": "review",
   "show": false,
   "cleared": "",
   "summary": "A small Python model lands the same hobby rocket twice, under parachutes and on a landing motor: the motor lands it more softly but must light within a tenth of a second.",
