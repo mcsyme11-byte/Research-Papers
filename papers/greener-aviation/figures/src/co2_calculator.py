@@ -5,7 +5,7 @@ Data:
   - Fuel burned on a 500 nm (926 km) flight: ICAO Carbon Emissions Calculator Methodology, Version 3 (2010),
     Appendix C, rows "320" (Airbus A320) and "AT7" (ATR 72).
   - CO2 factor 3.16: ICAO Carbon Emissions Calculator Methodology, Air Freighter, Version 1 (2023).
-  - Seats: Airbus (A320ceo typical two-class 140-170, maximum 180) and ATR (ATR 72-600 standard 72, maximum 78).
+  - Seats: Airbus (A320ceo typical two-class 140-170, maximum 180) and ATR (ATR 72-600: 72 seats at 29-inch pitch, up to 78 at 28-inch pitch).
 Run from the paper's folder:  python3 figures/src/co2_calculator.py
 (c) 2026 Malcolm Syme · mcsyme11@gmail.com
 """
@@ -15,7 +15,7 @@ NM_TO_KM = 1.852                # exact, by definition
 
 DISTANCE_NM = 500
 AIRCRAFT = [
-    # name, fuel burned on a 500 nm flight (kg), seats (typical layout), seats (maximum)
+    # name, fuel burned on a 500 nm flight (ICAO table, read as kg), seats (typical layout), seats (maximum)
     ("ATR 72", 998.60, 72, 78),
     ("Airbus A320", 3660.61, 150, 180),
 ]

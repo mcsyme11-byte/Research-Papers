@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-02
+
+- Greener Aviation: the 8 small fact-check fixes (ICAO fuel units, ATR seating, Airbus links and a new Airbus
+  source for the A320neo noise claim, BLADE wording, Heart ES-36 "evolves", NEF inputs, NASA cell figures, Clarke).
 ## 2026-12-01
 
 - Winglets and Induced Drag: the 1:35 model's CAD files (STEP and STL, and one zip) added in
