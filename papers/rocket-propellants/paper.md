@@ -2,9 +2,8 @@
 
 Every rocket carries its own propellant: a fuel and an oxidizer that burn together to make hot gas, which leaves
 through a nozzle and pushes the rocket forward. How the two are stored decides the kind of rocket motor. In a solid
-motor they are mixed into one solid grain; in a liquid engine they are stored as liquids in separate tanks and
-pumped or pushed into a combustion chamber; and in a hybrid motor one is solid and the other liquid or gas
-[@sutton2017]. Each arrangement trades performance against simplicity, safety and control.
+motor they are mixed into one solid propellant [@glenn_engine]; in a liquid engine they are stored separately and
+pumped to the engine [@glenn_engine]; and a hybrid motor is part solid and part liquid [@story2006, p. 2]. Each arrangement trades performance against simplicity, safety and control.
 
 This paper asks: **how do solid, hybrid and liquid propellants compare, judged only by certified and published
 performance data?** It answers at two scales. At the hobby scale it uses certified motors, whose performance data are
@@ -42,19 +41,20 @@ which to use when; the method behind them is worked through for one motor in an 
 | How efficiently does it use its propellant? | Specific impulse, $I_{sp}$ (s) | $I_{sp} = I / (m_p\,g_0)$ |
 | How fast does the exhaust leave? | Effective exhaust velocity, $v_e$ (m/s) | $v_e = I / m_p = I_{sp}\,g_0$ |
 
-Table: The measures of a rocket motor's performance and when to use each. Source: definitions from [@sutton2017].
+Table: The measures of a rocket motor's performance and when to use each. Source: definitions from [@glenn_specimp].
 
 Here $m_p$ is the propellant mass and $g_0 = 9.807$ m/s² is standard gravity. Specific impulse is the most useful
 single number for comparing propellants, because it does not depend on the size of the motor: a motor with twice
-the propellant of the same kind gives about twice the impulse but the same specific impulse [@sutton2017]. It is
+the propellant of the same kind gives about twice the impulse but the same specific impulse [@glenn_specimp]. It is
 quoted in seconds because the weight of propellant, $m_p g_0$, is divided into the impulse.
 
 **Rule:** compare propellants by specific impulse; compare motors for a particular rocket by total impulse and
 average thrust, because those decide how high it goes and how fast it leaves the launch rail.
 
-Specific impulse also depends on the conditions. A nozzle gives more thrust in a vacuum than at sea level, where
-the surrounding air pushes back on the exhaust, so the same engine has a higher vacuum specific impulse
-[@sutton2017]. The values below say which condition they belong to wherever their sources do.
+Specific impulse also depends on the conditions. A rocket's thrust includes a pressure term,
+$(p_e - p_0)\,A_e$, the difference between the pressure at the nozzle exit and the outside pressure times the exit
+area [@glenn_specimp]; it grows as the outside pressure falls, so the same engine has a higher specific impulse in a
+vacuum than at sea level. The values below say which condition they belong to wherever their sources do.
 
 # Solid propellants
 
@@ -76,8 +76,9 @@ the lowest of the propellants compared here.
 
 ## Composite propellant: two motors in the same case
 
-Composite propellants combine a crystalline oxidizer, such as ammonium perchlorate, with a rubbery fuel binder, often
-with powdered metal added [@sutton2017]; they are often called APCP (ammonium perchlorate composite propellant). Two certified reloads for the same 54 mm one-grain case show how much two
+Composite propellants combine an oxidizer, ammonium perchlorate, with a powdered-metal fuel held together by a
+polymer binder, as in the Space Shuttle's boosters [@ksc1991]; they are often called APCP (ammonium perchlorate
+composite propellant). Two certified reloads for the same 54 mm one-grain case show how much two
 composite propellants can differ even with the same propellant mass.
 
 | | CTI 491I218-14A | CTI 518I165-17A |
@@ -128,9 +129,10 @@ propellant alone (section 7).
 
 # Hybrid propellants
 
-A hybrid motor keeps its fuel as a solid grain and its oxidizer as a liquid or gas in a separate tank. The oxidizer
-flows over the fuel grain, which burns only while oxidizer reaches it, so stopping the flow stops the motor, and the
-two parts are stored apart until the motor fires [@sutton2017].
+A hybrid motor is part solid and part liquid: in the motors NASA has tested at large scale, a solid fuel burns with
+liquid or gaseous oxygen [@story2006, pp. 2, 4]. Hybrids combine the safety features of a liquid system (throttling,
+shut-down and restart) with the cost and operational benefits of a solid [@story2006, p. 2], and they need only one
+fluid system, which makes them less complex than a liquid engine that feeds two [@story2006, p. 3].
 
 Certified hybrid motors exist for high-power hobby rockets. The Hypertek 440CC125J-J250, certified by the TRA, is
 listed with a total impulse of 744.5 N·s, an average thrust of 250.0 N, a burn of 3.0 s and a propellant mass of
@@ -141,14 +143,14 @@ $$I_{sp} = \dfrac{744.5}{0.405 \times 9.807} = 187\ \text{s}$$
 between black powder and the composite motors. ThrustCurve.org marks some of its listed values for this motor as
 calculated rather than reported in the certification document [@tc_j250], so this figure is less certain than the
 others in this paper. A hybrid also needs more parts than a solid of similar impulse: the J250 is 614 mm long and
-weighs 1,292 g loaded [@tc_j250], against the I218's 153 mm and 580 g [@tc_i218], because it carries a separate
-oxidizer tank.
+weighs 1,292 g loaded [@tc_j250], against the I218's 153 mm and 580 g [@tc_i218].
 
 # Liquid propellants
 
-Liquid engines store fuel and oxidizer in separate tanks and feed them to a combustion chamber, which allows them to
-be throttled and shut down, and some to be restarted, at the cost of tanks, valves and often turbopumps
-[@sutton2017]. Two engines show the range.
+Liquid engines store fuel and oxidizer separately [@glenn_engine]. Their thrust can be stopped by turning off the
+flow of fuel or oxidizer, which a solid motor cannot do [@glenn_engine], and liquid systems can also be throttled and
+restarted [@story2006, p. 2]; but the pumps that move the propellants make them heavier and more complex
+[@glenn_engine]. Two engines show the range.
 
 **Liquid oxygen and kerosene.** The F-1, the first-stage engine of the Saturn V, burned liquid oxygen
 and RP-1, a highly refined kerosene, with a specific impulse of 265 s [@biggs2009, p. 19]. Kerosene is dense and
@@ -168,12 +170,12 @@ propellants compared here, but because both must be kept extremely cold they are
 | | Solid | Hybrid | Liquid |
 |---|---|---|---|
 | Specific impulse in the data compared | 82 s (black powder) to 269 s (Shuttle booster, vacuum) | 187 s (hobby motor) | 265 s (kerosene) to 452 s (hydrogen, vacuum) |
-| Can it be shut down? | No | Yes, by stopping the oxidizer | Yes |
-| Can it be throttled? | No; the thrust curve is set by the grain | By controlling the oxidizer flow | Yes (the RS-25: 67 % to 109 %) |
-| Storage | Stable, easily stored | Fuel and oxidizer stored apart | Kerosene storable; cryogenic propellants hard to store for long |
-| Parts | Case, grain, nozzle | Adds an oxidizer tank and valve | Adds tanks, valves and usually turbopumps |
+| Can it be shut down? | No | Yes | Yes |
+| Can it be throttled? | No; the thrust curve is set by the grain | Yes | Yes (the RS-25: 67 % to 109 %) |
+| Storage | Easy to handle; can sit for years | One fluid system | Kerosene storable; cryogenic propellants hard to store for long |
+| Parts | Case, propellant, nozzle | Adds one fluid system | A fluid system for each propellant, with pumps |
 
-Table: Solid, hybrid and liquid propellants compared on performance, control, storage and complexity. Source: [@ksc1991; @sutton2017; @l3harris2024] and the certified data in section 3 and 4.
+Table: Solid, hybrid and liquid propellants compared on performance, control, storage and complexity. Source: [@ksc1991; @glenn_engine; @story2006; @l3harris2024] and the certified data in sections 3 and 4.
 
 Three rules follow from the comparison:
 
@@ -181,8 +183,8 @@ Three rules follow from the comparison:
    impulse in the data compared.
 2. **For the most simplicity and the readiest storage,** a solid motor, which needs no turbopumps or propellant-feed
    system, but which cannot be stopped once lit.
-3. **For control without the full complexity of a liquid engine,** a hybrid, which can be shut down by its oxidizer
-   valve.
+3. **For control without the full complexity of a liquid engine,** a hybrid, which can be throttled, shut down and
+   restarted with only one fluid system.
 
 # Discussion
 

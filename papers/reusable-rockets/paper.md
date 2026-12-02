@@ -36,12 +36,12 @@ Two rules follow for choosing a method:
    with the wind and lands at the parachute's terminal speed. Use it when mass matters more than where and how
    gently the stage lands.
 2. **Thrust (propulsive landing)** removes energy by burning propellant, so every metre per second of speed removed
-   costs propellant, by the rocket equation [@sutton2017], but the stage can be steered to a point and brought to
+   costs propellant, by the rocket equation [@glenn_rocketeq], but the stage can be steered to a point and brought to
    rest. Use it when precision and a gentle touchdown matter, and the vehicle can afford the propellant.
 
 The rocket equation, $\Delta v = v_e \ln(m_0/m_1)$, shows why the second method is costly: the mass a stage must
 carry grows exponentially with the speed it must remove, at a rate set by its exhaust velocity $v_e$
-[@sutton2017]. Its use in design is worked through in an earlier paper of this series [@syme2026design], and how
+[@glenn_rocketeq]. Its use in design is worked through in an earlier paper of this series [@syme2026design], and how
 exhaust velocity depends on the propellant in another [@syme2026propellants].
 
 # Parachute recovery

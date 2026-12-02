@@ -59,14 +59,14 @@ uses each of them in turn.
 | Question | Formula to use | When and why |
 |---|---|---|
 | What are the air's temperature, pressure, density and speed of sound? | Standard atmosphere: $T = T_s - L\,(h - h_s)$, $p = p_s (T/T_s)^{g_0/(R L)}$, $\rho = p/(R T)$, $a = \sqrt{\gamma R T}$ | At the launch site and at every height in flight; cold air is denser, so drag is higher [@coesa1976] |
-| How much push does the motor give, and how efficiently? | Total impulse $I = \int F\,dt$; average thrust $I / t_b$; specific impulse $I_{sp} = I/(m_p g_0)$ | From the certified thrust curve only, never an estimate [@thrustcurve_i218; @sutton2017] |
+| How much push does the motor give, and how efficiently? | Total impulse $I = \int F\,dt$; average thrust $I / t_b$; specific impulse $I_{sp} = I/(m_p g_0)$ | From the certified thrust curve only, never an estimate [@thrustcurve_i218; @glenn_specimp] |
 | Will it leave the pad briskly? | Thrust-to-weight $F/(m g_0)$ | Average thrust against lift-off weight |
 | Will the fins work as it leaves the rail? | Quick check $v = \sqrt{2 a L_r}$; exact answer by time steps | The quick check uses average thrust; the time-stepped answer uses the real curve |
-| What is the best speed with no losses? | Rocket equation $\Delta v = v_e \ln(m_0/m_1)$ | An upper bound only; it ignores gravity and drag [@sutton2017] |
+| What is the best speed with no losses? | Rocket equation $\Delta v = v_e \ln(m_0/m_1)$ | An upper bound only; it ignores gravity and drag [@glenn_rocketeq] |
 | How high and how fast will it really go? | Time-stepped flight: $m\,dv/dt = F - m g_0 - \frac{1}{2}\rho v^2 C_D A$ | The method for apogee, top speed and peak dynamic pressure |
 | Will it fly straight? | Barrowman centre of pressure; static margin $(X_{CP}-X_{CG})/d$ | Subsonic flight at small angles of attack [@barrowman1967] |
 | Can the fins flutter? | NACA TN 4197, equation 18 | At the height of top speed [@martin1958] |
-| How fast will it come down? | Terminal velocity $v = \sqrt{2 m g_0 / (\rho C_D A)}$ | Each parachute, at the height where it is used [@anderson2017] |
+| How fast will it come down? | Terminal velocity $v = \sqrt{2 m g_0 / (\rho C_D A)}$ | Each parachute, at the height where it is used [@glenn_termvel] |
 
 Table: The design method as a set of rules: each question, its formula, and when to use it. Source: the methods cited in each row.
 
@@ -140,7 +140,7 @@ $$I = \sum \dfrac{1}{2}\,(F_k + F_{k+1})\,(t_{k+1} - t_k) = 492.3\ \text{N·s}$$
 
 within 0.2 % of the certified 491.2 N·s. Over the curve's burn time of $t_b = 2.252$ s the average thrust is
 $I/t_b = 218.6$ N. The specific impulse (the impulse per unit weight of propellant) and the effective exhaust
-velocity follow from the propellant mass $m_p$ [@sutton2017]:
+velocity follow from the propellant mass $m_p$ [@glenn_specimp]:
 
 $$I_{sp} = \dfrac{I}{m_p\,g_0} = \dfrac{492.3}{0.230 \times 9.807} = 218\ \text{s}, \qquad v_e = \dfrac{I}{m_p} = \dfrac{492.3}{0.230} = 2\,140\ \text{m/s}$$
 
@@ -163,7 +163,7 @@ first half-second, about 250 N, is above its average. Both pass the limit of 15.
 
 ## The rocket equation against a time-stepped flight
 
-The rocket equation gives the speed change a rocket would reach with no gravity and no air [@sutton2017]:
+The rocket equation gives the speed change a rocket would reach with no gravity and no air [@glenn_rocketeq]:
 
 $$\Delta v = v_e \ln\dfrac{m_0}{m_1} = 2\,140 \times \ln\dfrac{2.602}{2.372} = 198.1\ \text{m/s}$$
 
@@ -257,7 +257,7 @@ assuming a handbook value.
 ## Recovery
 
 After burnout the rocket descends with the empty motor case, at $m = 2.372$ kg. Under a parachute at its steady
-(terminal) speed, drag equals weight, $\frac{1}{2} \rho v^2 C_D A_c = m g_0$ [@anderson2017], so
+(terminal) speed, drag equals weight, $\frac{1}{2} \rho v^2 C_D A_c = m g_0$ [@glenn_termvel], so
 
 $$v = \sqrt{\dfrac{2\,m\,g_0}{\rho\,C_D\,A_c}}$$
 
@@ -278,7 +278,7 @@ rocket, under the 102 J allowed for each section.
 The landing speed depends strongly on the main parachute's drag coefficient. Setting $v = 6$ m/s and solving for
 $C_D$ gives the smallest value that meets the limit: $C_D = 2 m g_0/(\rho A_c v^2) = 0.85$.
 
-![Landing speed against the main parachute's drag coefficient. The limit of 6 m/s is met for any drag coefficient above 0.85; the design value of 1.5 lands at 4.52 m/s. Source: drawn for this paper from the terminal-velocity equation [@anderson2017].](figures/landing-speed.png)
+![Landing speed against the main parachute's drag coefficient. The limit of 6 m/s is met for any drag coefficient above 0.85; the design value of 1.5 lands at 4.52 m/s. Source: drawn for this paper from the terminal-velocity equation [@glenn_termvel].](figures/landing-speed.png)
 
 # Simulation
 

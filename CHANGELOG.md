@@ -2,8 +2,14 @@
 
 ## 2026-12-02
 
+- Rocketry Lab: the two textbooks replaced with NASA sources Malcolm chose (four NASA Glenn Beginner's Guide pages
+  and a NASA MSFC report on hybrid motors); MSP-004's hybrid and liquid sections and comparison table rewritten
+  from them. Malcolm's decisions recorded for the Fact Check chat: MSP-003 keeps its OpenRocket results as its own
+  and its estimated mass table.
+
 - Rocketry Lab: fact-check re-check. All nine fixes confirmed (MSP-003's new nose-cone CP 156.4 mm, margin
   1.38, agreement within 1.8 %); only the textbooks and Malcolm's MSP-003 decisions are left.
+
 - Rocketry Lab: the nine fact-check fixes. MSP-003's Barrowman formulas now cited to the OpenRocket technical
   documentation, with the nose cone's centre of pressure from its volume (156.4 mm; static margin 1.38, agreement
   within 1.8 %), 19 curve points, the NAR rail wording and a rounding note; MSP-005's three-phase lead-in and

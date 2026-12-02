@@ -34,7 +34,7 @@ $$m\,\dfrac{dv}{dt} = T - m\,g_0 + D, \qquad D = \dfrac{1}{2}\,\rho(h)\,v^2 \sum
 
 where $v$ is the vertical speed (positive upward), $T$ the landing motor's thrust (zero when it is not firing), $g_0$
 standard gravity, $D$ the drag of every parachute that is open, acting upward on a falling rocket, $\rho(h)$ the air
-density at height $h$, and $C_D A$ each parachute's drag coefficient times its area [@anderson2017]. The speed and
+density at height $h$, and $C_D A$ each parachute's drag coefficient times its area [@glenn_termvel]. The speed and
 height are updated as $v \leftarrow v + a\,\Delta t$ and $h \leftarrow h + v\,\Delta t$.
 
 The inputs are those of the Alpha I design [@syme2026design]: a descent mass of 2.372 kg, a field 800 m above sea
@@ -43,7 +43,7 @@ opens at apogee, and a 1.27 m (50 in) main parachute with $C_D = 1.5$ that opens
 
 For the powered case, the landing motor is an assumption of the model, not a real product. It gives a constant
 thrust $T$, set as a multiple of the rocket's weight (its thrust-to-weight ratio), and uses propellant at the rate
-$\dot{m} = T/(I_{sp}\,g_0)$ [@sutton2017], with a specific impulse of 218 s, that of the certified CTI I218
+$\dot{m} = T/(I_{sp}\,g_0)$ [@glenn_specimp], with a specific impulse of 218 s, that of the certified CTI I218
 [@syme2026propellants]. The motor lights at a chosen moment and burns until the rocket stops; if it stops above
 the ground, the motor is shut down and the rocket falls the rest of the way under its drogue, as a real booster
 must when it stops too high [@blackmore2017, pp. 35–36].
