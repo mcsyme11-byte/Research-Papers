@@ -2,6 +2,7 @@
 
 ## 2026-12-02
 
+- Publish Greener Aviation (MSP-001, revision 1): fact check complete (40 sources), cleared by Malcolm.
 - Greener Aviation (MSP-001): fact check of revision 1 complete. All 40 sources confirmed, every calculation
   and figure redone, Malcolm's kilograms decision recorded; only small wording corrections were needed.
 - Greener Aviation: two last fact-check wording fixes (LTAG "international aviation", CORSIA clause).

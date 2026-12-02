@@ -8,8 +8,7 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-- [ ] Publish: `--factcheck greener-aviation` says "fact check complete" (Dec 2, 2026; all 40 sources confirmed). Malcolm cleared it on Dec 1, 2026 on the condition that the fact
-      check passes with only small corrections; anything larger goes back to him first.
+Published December 2, 2026 (revision 1). Nothing pending.
 
 ## Winglets and Induced Drag (`papers/winglets-induced-drag/`, MSP-002)
 

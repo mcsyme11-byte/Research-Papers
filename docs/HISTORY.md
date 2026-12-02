@@ -16,5 +16,14 @@ MSP-002, revision 2. It was rewritten to the series format with original sources
 the new Fact Check chat, corrected in eleven places, and cleared by Malcolm the same day. It became the first paper in
 the published list that the portfolio's Studies page reads.
 
+## December 2, 2026: Greener Aviation is published
+
+Greener Aviation, MSP-001 and the first paper written for the series, was outlined and drafted on December 1. It
+answers how aviation can cut its emissions and noise, with worked CO2 calculations, wing design, electric and
+hybrid aircraft, and airport noise at Calgary. The Fact Check chat checked all 40 sources; two textbooks were
+replaced with open NASA and NACA sources, one study that couldn't be opened was dropped, and reading ICAO's fuel
+table as kilograms was recorded as Malcolm's decision. Malcolm cleared it on December 2, and it became the second
+paper in the published list.
+
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com
