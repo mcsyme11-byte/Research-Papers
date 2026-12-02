@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Rocketry Lab: fact-check re-check. All nine fixes confirmed (MSP-003's new nose-cone CP 156.4 mm, margin
+  1.38, agreement within 1.8 %); only the textbooks and Malcolm's MSP-003 decisions are left.
 - Rocketry Lab: the nine fact-check fixes. MSP-003's Barrowman formulas now cited to the OpenRocket technical
   documentation, with the nose cone's centre of pressure from its volume (156.4 mm; static margin 1.38, agreement
   within 1.8 %), 19 curve points, the NAR rail wording and a rounding note; MSP-005's three-phase lead-in and

@@ -17,7 +17,7 @@
     },
     "niskanen2013": {
       "checked": "2026-12-02",
-      "where": "Niskanen, OpenRocket Technical Documentation for 13.05 (2013-05-10): p. 12, rule of thumb that the CP should be approximately 1-2 calibers aft of the CG, statically stable when it is; p. 3 and p. 24, methods follow Barrowman with extensions (body lift, fin shapes); eq. 3.19 nose CNalpha = 2 for alpha -> 0; eq. 3.34 (p. 27) trapezoidal fin CP, identical to the paper's form; eq. 3.40 (p. 29) single-fin CNalpha with the square-root term; eq. 3.56 (p. 34) K = 1 + r/(s + r)",
+      "where": "Niskanen, OpenRocket Technical Documentation for 13.05 (2013-05-10): p. 12, rule of thumb that the CP should be approximately 1-2 calibers aft of the CG, statically stable when it is; p. 3 and p. 24, methods follow Barrowman with extensions (body lift, fin shapes); eq. 3.19 nose CNalpha = 2 for alpha -> 0; eq. 3.34 (p. 27) trapezoidal fin CP, identical to the paper's form; eq. 3.40 (p. 29) single-fin CNalpha with the square-root term; eq. 3.56 (p. 34) K = 1 + r/(s + r); eq. 3.28 (p. 24), body CP X = (l A(l) - V)/(A(l) - A(0))",
       "supports": "static-margin rule of thumb; stability; how OpenRocket computes CP",
       "result": "confirmed"
     },
@@ -50,17 +50,48 @@
       "where": "NAR High Power Rocket Safety Code (August 2012): Size item, liftoff weight no more than one-third of the certified average thrust (so T/W at least 3); Launcher item, rigid guidance until the rocket has attained a speed that ensures a stable flight; Recovery item, a recovery system such as a parachute so that all parts return safely and undamaged",
       "supports": "NAR minimum T/W of 3; launcher speed rule; recovery requirement",
       "result": "confirmed"
+    },
+    "barrowman1967": {
+      "checked": "2026-12-02",
+      "where": "Barrowman, The Practical Calculation of the Aerodynamic Characteristics of Slender Finned Vehicles, M.S. thesis, Catholic University of America, March 1967 (NTRS 20010047838): Sec. 3.40, the overall CP is the solution of the moment sum of the components' normal forces; Sec. 2.40 and synopsis, angle of attack very near zero, transonic not analyzed. The simplified formulas themselves are now cited to @niskanen2013",
+      "supports": "the origin of the method (adding each part's normal-force slope and where it acts); small angles of attack",
+      "result": "confirmed"
     }
   },
   "calculations": [
     {
-      "value": "1.7 %",
-      "how": "alpha_i_model.py: largest |difference| in the comparison table = 1.678 % (static margin)",
+      "value": "1.8 %",
+      "how": "alpha_i_model.py (re-run Dec 2, 2026): largest |difference| in the comparison table = 1.791 % (static margin 1.385 vs 1.41); CP -0.18 %",
       "checked": "2026-12-02"
     },
     {
-      "value": "1.39",
-      "how": "Barrowman CP 1,074.1 mm, CG 964.0 mm: (1074.1-964.0)/79.4 = 1.386 cal",
+      "value": "1.38",
+      "how": "CP 1,073.98 mm, CG 964.03 mm: (1073.98-964.03)/79.4 = 1.3847 cal, 1.38; rounded inputs (1,074.0-964.0)/79.4 = 1.385",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "156.4 mm",
+      "how": "tangent ogive L 336.6 mm, base radius 39.7 mm, volume integrated numerically 892.4 cm^3; X = (L A_b - V)/A_b = 156.37 mm = 0.4646 L (niskanen2013 eq. 3.28); checked independently with a separate integration",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1,074.0 mm",
+      "how": "(2 x 156.37 + 5.6934 x 1,396.32)/7.6934 = 1,073.98 mm",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1.94",
+      "how": "(1,073.98 - 920.3)/79.4 = 1.9355 cal",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "1.9 mm",
+      "how": "OpenRocket CP 1,075.9 mm - hand 1,073.98 mm = 1.92 mm = 0.024 cal",
+      "checked": "2026-12-02"
+    },
+    {
+      "value": "19 time",
+      "how": "the cert RASP file (simfile 5f4294d20002e90000000676) has 19 samples",
       "checked": "2026-12-02"
     },
     {
@@ -146,11 +177,6 @@
     {
       "value": "964.0 mm",
       "how": "mass table: CG at lift-off 0.9640 m, at burnout 0.9203 m",
-      "checked": "2026-12-02"
-    },
-    {
-      "value": "1.94",
-      "how": "(1074.1 - 920.3)/79.4 = 1.937 cal",
       "checked": "2026-12-02"
     },
     {
