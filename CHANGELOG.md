@@ -2,6 +2,8 @@
 
 ## 2026-12-02
 
+- Greener Aviation (MSP-001): the LTAG report and the Canadian Aviation Regulations checked; Malcolm's
+  kilograms decision recorded. Two one-phrase fixes left before the fact check is complete.
 - Greener Aviation: the 3.16 factor now cites the Canadian Aviation Regulations (ICAO's applications site is
   down), and reading ICAO's fuel table as kilograms is marked as the paper's own assumption (Malcolm's decision).
 - Greener Aviation (MSP-001): fact-check re-check. The 8 fixes, the new Airbus source and the five NASA/NACA
