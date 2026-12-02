@@ -9,8 +9,6 @@
   revision 2) is shown from it; `brand/` here is the patch's master copy. The list's format stays as is; any change
   goes to the portfolio chat as a hand-off first.
 
-## 2026-12-02
-
 - Greener Aviation: the 8 small fact-check fixes (ICAO fuel units, ATR seating, Airbus links and a new Airbus
   source for the A320neo noise claim, BLADE wording, Heart ES-36 "evolves", NEF inputs, NASA cell figures, Clarke).
 ## 2026-12-01
