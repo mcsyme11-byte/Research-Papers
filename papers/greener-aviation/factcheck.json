@@ -324,5 +324,13 @@
       "checked": "2026-12-01"
     }
   ],
-  "decisions": []
+  "decisions": [
+    {
+      "value": "kilograms of fuel",
+      "claim": "ICAO's 2010 fuel table (Appendix C) is read as kilograms of fuel",
+      "how": "Appendix C states no unit, and no reachable source states it; the paper reads the values as kg (Malcolm's decision)",
+      "marked": "Section 2.3: 'This paper assumes the values are kilograms of fuel; this is the paper's own reading, not a unit stated by ICAO, and the results below depend on it.'",
+      "decided": "2026-12-02"
+    }
+  ]
 }
