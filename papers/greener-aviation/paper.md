@@ -11,7 +11,7 @@ Aircraft also affect the people who live near airports. The International Civil 
 This paper asks one question: **how can aviation cut its emissions and its noise?** It examines four approaches. Section 2 shows how the CO~2~ from a flight is calculated, so that every saving in later sections can be expressed in kilograms of CO~2~. Section 3 looks at wing design. Section 4 examines electric and hybrid-electric aircraft and the limits set by batteries. Section 5 explains how airport noise is measured and reduced, using Calgary International Airport (CYYC) as the example. Section 6 compares the approaches, and Section 7 answers the question.
 
 ::: key-findings
-- Every kilogram of jet fuel burned releases 3.16 kg of CO~2~, so cutting fuel burn is the most direct way to cut aviation's CO~2~ [@icao2023freighter].
+- Every kilogram of jet fuel burned releases 3.16 kg of CO~2~, so cutting fuel burn is the most direct way to cut aviation's CO~2~ [@carcorsia].
 - On a 926 km (500 nm) flight, ICAO fuel data give about 44–47 g of CO~2~ per seat-kilometre for an ATR 72 turboprop and 69–83 g for an Airbus A320, depending on the number of seats [@icao2010icec; @airbusa320ceo; @atr72].
 - Wing technologies each save a few percent of fuel. Laminar-flow wings aim for up to 5%, and new aircraft generations that combine better wings and engines claim about 20% less fuel per seat [@airbus2017blade; @airbusa320neo; @boeing777x].
 - Today's batteries store about one-fiftieth of the energy of jet fuel per kilogram, so all-electric aircraft are limited to small aircraft on short routes. Hybrids extend range but still burn fuel.
@@ -22,7 +22,7 @@ This paper asks one question: **how can aviation cut its emissions and its noise
 
 ## From fuel to CO~2~
 
-Burning a hydrocarbon fuel turns its carbon into CO~2~. ICAO's Carbon Emissions Calculator, the reference method for estimating the CO~2~ from air travel, converts fuel burned to CO~2~ by multiplying by a factor of 3.16, the number of tonnes of CO~2~ produced by burning one tonne of aviation fuel [@icao2023freighter]. An earlier version of the same methodology gave the factor as 3.157 [@icao2010icec]. The two agree once rounded to three significant figures, and this paper uses 3.16.
+Burning a hydrocarbon fuel turns its carbon into CO~2~. ICAO's Carbon Emissions Calculator methodology converts fuel burned to CO~2~ with a constant of 3.157, the number of tonnes of CO~2~ produced by burning one tonne of aviation fuel [@icao2010icec]. Canada's aviation regulations, which apply ICAO's CORSIA standard for airline CO~2~ reporting, set the fuel conversion factor at 3.16 kg of CO~2~ per kg of Jet-A or Jet-A1 fuel [@carcorsia]. The two agree once rounded to three significant figures, and this paper uses 3.16.
 
 The rule is: **to find the CO~2~ from a flight, find the fuel it burns.**
 
@@ -45,7 +45,7 @@ The rules for choosing between them are:
 
 ## Worked example
 
-ICAO's methodology publishes the fuel burned by common aircraft types over standard distances [@icao2010icec]. For a 926 km (500 nm) flight, its table gives 3,661 for the Airbus A320, listed under the type code "320" [@icao2010icec]. The table states no unit; this paper reads the value as kilograms, the unit ICAO's calculator uses for fuel burn [@icao2023freighter]. The CO~2~ released is:
+ICAO's methodology publishes the fuel burned by common aircraft types over standard distances [@icao2010icec]. For a 926 km (500 nm) flight, its table gives 3,661 for the Airbus A320, listed under the type code "320" [@icao2010icec]. The table states no unit. This paper assumes the values are kilograms of fuel; this is the paper's own reading, not a unit stated by ICAO, and the results below depend on it. The CO~2~ released is:
 
 $$m_{\mathrm{CO_2}} = 3.16 \times 3{,}661\ \mathrm{kg} \approx 11{,}570\ \mathrm{kg}$$
 
@@ -60,7 +60,7 @@ The same calculation for the ATR 72 turboprop, which ICAO lists under the type c
 | ATR 72 | 999 | 3.16 | 72–78 | 44–47 |
 | Airbus A320 | 3,661 | 11.57 | 150–180 | 69–83 |
 
-Table: CO~2~ for a 926 km (500 nm) flight, calculated with the method above. The lower CO~2~ per seat-km is for the larger seat count. Source: calculated for this paper from fuel data in [@icao2010icec], the factor in [@icao2023freighter] and seat counts in [@airbusa320ceo; @atr72].
+Table: CO~2~ for a 926 km (500 nm) flight, calculated with the method above. The lower CO~2~ per seat-km is for the larger seat count. Source: calculated for this paper from fuel data in [@icao2010icec], the factor in [@carcorsia] and seat counts in [@airbusa320ceo; @atr72].
 
 Two cautions apply. First, ICAO's fuel table dates from 2010 and describes older versions of these aircraft, so newer models burn less [@icao2010icec]. Second, the table gives fuel for a set distance, so it does not show how the aircraft compare on other route lengths.
 
@@ -200,4 +200,4 @@ Finally, CO~2~ is not aviation's only climate effect. Non-CO~2~ effects such as 
 
 # Conclusion
 
-Aviation can cut its emissions and noise, but no single measure is enough. For CO~2~, the rule is simple: every kilogram of jet fuel burned produces 3.16 kg of CO~2~, so every fuel saving is an equal CO~2~ saving [@icao2023freighter]. Better wings, through higher aspect ratio, laminar flow and folding wingtips, each save a few percent, and new aircraft generations that combine wing and engine improvements claim about 20% less fuel per seat [@airbusa320neo; @boeing777x]. All-electric aircraft remove CO~2~ in flight but are limited by battery specific energy, about one-fiftieth of jet fuel's, to small aircraft on short routes; hybrid-electric designs stretch this to regional routes. For noise, airports such as Calgary combine quieter certified aircraft, quieter procedures, carefully chosen routes and land-use rules based on noise contours. The greatest gains come where a measure reduces both fuel and noise, as continuous descent approaches do; where the two conflict, the choice has to be made deliberately, airport by airport.
+Aviation can cut its emissions and noise, but no single measure is enough. For CO~2~, the rule is simple: every kilogram of jet fuel burned produces 3.16 kg of CO~2~, so every fuel saving is an equal CO~2~ saving [@carcorsia]. Better wings, through higher aspect ratio, laminar flow and folding wingtips, each save a few percent, and new aircraft generations that combine wing and engine improvements claim about 20% less fuel per seat [@airbusa320neo; @boeing777x]. All-electric aircraft remove CO~2~ in flight but are limited by battery specific energy, about one-fiftieth of jet fuel's, to small aircraft on short routes; hybrid-electric designs stretch this to regional routes. For noise, airports such as Calgary combine quieter certified aircraft, quieter procedures, carefully chosen routes and land-use rules based on noise contours. The greatest gains come where a measure reduces both fuel and noise, as continuous descent approaches do; where the two conflict, the choice has to be made deliberately, airport by airport.

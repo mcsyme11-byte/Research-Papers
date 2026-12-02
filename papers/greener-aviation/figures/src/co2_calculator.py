@@ -1,10 +1,11 @@
 """CO2 per flight and per seat-kilometre, for the worked example and table in Section 2 of Greener Aviation.
 
-Method (ICAO Carbon Emissions Calculator):  CO2 = 3.16 x fuel burned.  Per seat-km = CO2 / (seats x distance).
+Method:  CO2 = 3.16 x fuel burned.  Per seat-km = CO2 / (seats x distance).
 Data:
   - Fuel burned on a 500 nm (926 km) flight: ICAO Carbon Emissions Calculator Methodology, Version 3 (2010),
     Appendix C, rows "320" (Airbus A320) and "AT7" (ATR 72).
-  - CO2 factor 3.16: ICAO Carbon Emissions Calculator Methodology, Air Freighter, Version 1 (2023).
+  - CO2 factor 3.16: Canadian Aviation Regulations, s. 1000.03 (Jet-A/Jet-A1); ICAO's 2010 methodology gives 3.157.
+  - ICAO's table states no unit; it is read as kg of fuel (the paper's own assumption, Malcolm's decision).
   - Seats: Airbus (A320ceo typical two-class 140-170, maximum 180) and ATR (ATR 72-600: 72 seats at 29-inch pitch, up to 78 at 28-inch pitch).
 Run from the paper's folder:  python3 figures/src/co2_calculator.py
 (c) 2026 Malcolm Syme · mcsyme11@gmail.com

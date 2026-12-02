@@ -8,9 +8,9 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-- [ ] Fact Check chat: re-check done Dec 2, 2026; 38 of 40 sources confirmed, nothing to change in the paper. Still
-      to confirm from the documents: `icao2023freighter` (ICAO site down for maintenance) and `icao2022ltag` (PDF
-      refuses automated downloads). Malcolm: attach the two ICAO PDFs, or the Fact Check chat retries later.
+- [ ] Fact Check chat: check `carcorsia` (replaces `icao2023freighter`, ICAO site down), record Malcolm's
+      "read as kilograms" decision, and confirm `icao2022ltag` from the main report PDF Malcolm attaches
+      (`docs/handoffs/2026-12-02 - Greener Aviation - last two sources.md`).
 - [ ] Publish when `--factcheck greener-aviation` says "fact check complete". Malcolm cleared it on Dec 1, 2026 on
       the condition that the fact check passes with only small corrections; anything larger goes back to him first.
 
