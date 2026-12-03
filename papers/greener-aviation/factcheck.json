@@ -1,6 +1,6 @@
 {
-  "_about": "Fact check of MSP-001 Greener Aviation, revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Complete Dec 2, 2026: all 40 sources confirmed; Fact Check hand-offs of 2026-12-01 and 2026-12-02 in docs/handoffs/.",
-  "revision": 1,
+  "_about": "Fact check of MSP-001 Greener Aviation, revision 2 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Revision 2 (Dec 3, 2026) changes only paper.json: 'CO2' written as 'CO₂' in the summary and the Studies link pointed at the paper's own page; paper.md, figures and references.bib are identical to revision 1 (git diff), so the 40 sources, calculations and decision checked for revision 1 (complete Dec 2, 2026) carry over unchanged.",
+  "revision": 2,
   "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
   "sources": {
     "easa2025eaer": {
