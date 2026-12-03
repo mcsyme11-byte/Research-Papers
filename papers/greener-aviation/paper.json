@@ -2,12 +2,11 @@
   "number": "MSP-001",
   "title": "Greener Aviation",
   "subtitle": "How aviation can cut its emissions and noise",
-  "date": "2026-12-01",
-  "revision": 1,
-  "status": "published",
-  "show": true,
-  "cleared": "2026-12-02",
-  "summary": "How aviation can cut its CO2 and noise: fuel-to-CO2 maths, wing design, the limits of battery-electric aircraft, and how Calgary manages airport noise.",
+  "date": "2026-12-02",
+  "revision": 2,
+  "status": "review",
+  "show": false,
+  "summary": "How aviation can cut its CO₂ and noise: fuel-to-CO₂ maths, wing design, the limits of battery-electric aircraft, and how Calgary manages airport noise.",
   "abstract": "Aviation produces about 2.5% of global carbon dioxide emissions and its noise is the most significant cause of community opposition to airports. This paper asks how aviation can cut both. It combines published data from ICAO, Transport Canada, the FAA, NASA, peer-reviewed studies and aircraft manufacturers with worked calculations.\n\nBecause every kilogram of jet fuel burned releases 3.16 kg of carbon dioxide, any fuel saving is an equal emissions saving. Using ICAO fuel data, a 926 km flight emits about 44 to 47 g of carbon dioxide per seat-kilometre in an ATR 72 turboprop and 69 to 83 g in an Airbus A320. Wing technologies such as higher aspect ratio, laminar flow and folding wingtips each save a few percent, and new aircraft generations that combine better wings and engines claim about 20% less fuel per seat. Battery-electric aircraft remove in-flight emissions, but today's batteries store about one-fiftieth of the energy of jet fuel per kilogram, which limits them to small aircraft on short routes; hybrid designs extend this to regional flights. Around airports, noise is reduced by quieter certified aircraft, quieter procedures such as continuous descent approaches, and land-use rules based on noise contours, shown here for Calgary International Airport. The paper concludes that no single measure is enough, and that the greatest gains come from measures that reduce fuel burn and noise together.",
   "keywords": [
     "aviation emissions",
@@ -20,7 +19,7 @@
   "related": [
     {
       "label": "Studies page",
-      "url": "https://mcsyme11-byte.github.io/studies/"
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=greener-aviation"
     }
   ]
 }
