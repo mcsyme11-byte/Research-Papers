@@ -1,6 +1,6 @@
 {
-  "_about": "Fact check of MSP-002, revision 2 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass and re-check on Dec 1, 2026; hand-offs: '2026-12-01 - Fact Check - winglets revision 2' and '2026-12-01 - Fact Check - winglets re-check complete'.",
-  "revision": 2,
+  "_about": "Fact check of MSP-002, revision 3 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Revision 3 (Dec 3, 2026) changes only paper.json (date, and the Studies link now points at the paper's own page, which opens the Winglets page); paper.md, references.bib and the figures are identical to revision 2 (git diff), so the sources, calculations and decision checked for revision 2 (complete Dec 1, 2026) carry over unchanged.",
+  "revision": 3,
   "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
   "sources": {
     "nasa_induced": {
