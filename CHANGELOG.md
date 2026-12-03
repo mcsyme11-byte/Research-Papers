@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Rocketry Lab: fact check complete for all four papers (MSP-003 to MSP-006); MSP-004's three wording fixes
+  confirmed. Ready for Malcolm's review.
 - **Winglets and Induced Drag (MSP-002), revision 3, published:** the Studies link in "related" now points at the
   paper's own portfolio page; text unchanged. Fact check complete (on the branch `winglets-rev3`), cleared by Malcolm
   on Dec 3, 2026.

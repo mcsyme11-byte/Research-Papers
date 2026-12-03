@@ -25,10 +25,8 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check of all four at the end (with the new
 fact-check system he is setting up), then publish all four together once he clears each one.
 
-- [ ] Fact check: complete for MSP-003, MSP-005 and MSP-006 (Dec 2, 2026; Malcolm's MSP-003 decisions recorded).
-      MSP-004: the three wording fixes are done (Dec 3, 2026; `docs/handoffs/2026-12-03 - Rocketry Lab - MSP-004
-      three fixes.md`); the Fact Check chat re-checks. Then Malcolm reads each paper and says "cleared to publish"; all four go
-      up together.
+- [ ] Fact check complete for all four (Dec 3, 2026). Next: Malcolm reads each paper and says "cleared to publish";
+      all four go up together.
 - [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
 
 ### Model Rocket Design (`papers/model-rocket-design/`, MSP-003)

@@ -1,5 +1,5 @@
 {
-  "_about": "Fact check of revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). First pass 2026-12-02; sources not listed here are not confirmed yet; see docs/handoffs/2026-12-02 - Fact Check - Rocketry Lab four papers.md.",
+  "_about": "Fact check of revision 1 (rules in docs/PROJECT-NOTES.md, 'Fact check'). Complete Dec 3, 2026: all sources confirmed; Fact Check hand-offs of 2026-12-02 and 2026-12-03 in docs/handoffs/.",
   "revision": 1,
   "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
   "sources": {
@@ -41,7 +41,7 @@
     },
     "ksc1991": {
       "checked": "2026-12-02",
-      "where": "NASA KSC, Countdown! NASA Launch Vehicles and Facilities, PMS 018-B, October 1991, Section 2 Propellants (UNT web archive, Aug 25, 2009 capture): solids stable and easily storable, no turbopumps or complex propellant-feed systems, a solid-propellant motor cannot be shut down; Shuttle SRB 242 s sea level and 268.6 s vacuum; RP-1 specific impulse considerably less than cryogenic fuels; cryogenics difficult to store for long periods",
+      "where": "NASA KSC, Countdown! NASA Launch Vehicles and Facilities, PMS 018-B, October 1991, Section 2 Propellants (UNT web archive, Aug 25, 2009 capture): solids stable and easily storable, no turbopumps or complex propellant-feed systems, a solid-propellant motor cannot be shut down; Shuttle SRB 242 s sea level and 268.6 s vacuum; RP-1 specific impulse considerably less than cryogenic fuels; cryogenics difficult to store for long periods; Shuttle SRB propellant: ammonium perchlorate oxidizer, powdered aluminum fuel, polybutadiene acrylic acid acrylonitrile binder",
       "supports": "solid propellant properties; SRB specific impulse; kerosene vs cryogenics",
       "result": "confirmed"
     },
@@ -67,6 +67,18 @@
       "checked": "2026-12-02",
       "where": "NASA Glenn, 'Model Solid Rocket Engine' (last updated July 7, 2025): liquid rockets store fuel and oxidizer separately and pump them to the combustion chamber, thrust stopped by shutting off the flow, pumps make them heavier and more complex; solid rockets combine fuel and oxidizer in one propellant, burn until consumed, only stopped by destroying the casing, easier to handle and can be stored for years",
       "supports": "solid vs liquid: mixed vs separate propellants, shutting down, pumps, handling and storage",
+      "result": "confirmed"
+    },
+    "glenn_specimp": {
+      "checked": "2026-12-03",
+      "where": "NASA Glenn, Beginner's Guide, 'Specific Impulse' (last updated June 24, 2024): total impulse = average thrust x firing time; Isp = Veq/g0 = F/(mdot g0), thrust per unit weight flow of propellant; thrust F = mdot Ve + Ae(pe - p0); the engine with the higher specific impulse is more efficient; units of seconds",
+      "supports": "the measures of performance; Isp as thrust per unit weight flow, so it does not depend on motor size; the pressure term",
+      "result": "confirmed"
+    },
+    "story2006": {
+      "checked": "2026-12-03",
+      "where": "Story, Large-Scale Hybrid Motor Testing, Chapter 10, NASA MSFC (NTRS 20060047689): p. 2 'part solid and part liquid propulsion system', 'inherently combine the safety features of a liquid propulsion system (throttle, shut-down, restart)' with solid cost and operational benefits; p. 3 HTPB-LOX, throttled by the oxidizer valve, 'use only one fluid system'; p. 14 hybrid tests with GOX and LOX",
+      "supports": "hybrids: part solid part liquid, solid fuel with LOX or GOX (pp. 3, 14), throttle/shut-down/restart, one fluid system",
       "result": "confirmed"
     }
   },
