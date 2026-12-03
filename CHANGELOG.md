@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-03
+
+- Rocket Propellant Comparison (MSP-004): the three fact-check wording fixes (specific impulse as thrust per unit
+  weight flow; Story locator pp. 3, 14; the composite-propellant sentence now about the Shuttle's boosters). Back to
+  the Fact Check chat.
+
 ## 2026-12-02
 
 - Rocketry Lab: fact check complete for MSP-003, MSP-005 and MSP-006 (NASA Glenn sources confirmed; Malcolm's

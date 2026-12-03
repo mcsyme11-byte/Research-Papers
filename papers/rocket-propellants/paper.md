@@ -44,8 +44,9 @@ which to use when; the method behind them is worked through for one motor in an 
 Table: The measures of a rocket motor's performance and when to use each. Source: definitions from [@glenn_specimp].
 
 Here $m_p$ is the propellant mass and $g_0 = 9.807$ m/s² is standard gravity. Specific impulse is the most useful
-single number for comparing propellants, because it does not depend on the size of the motor: a motor with twice
-the propellant of the same kind gives about twice the impulse but the same specific impulse [@glenn_specimp]. It is
+single number for comparing propellants: because it is the thrust per unit weight flow of propellant
+[@glenn_specimp], it does not depend on the size of the motor, and a motor with twice the propellant of the same
+kind gives about twice the impulse but the same specific impulse. It is
 quoted in seconds because the weight of propellant, $m_p g_0$, is divided into the impulse.
 
 **Rule:** compare propellants by specific impulse; compare motors for a particular rocket by total impulse and
@@ -76,9 +77,9 @@ the lowest of the propellants compared here.
 
 ## Composite propellant: two motors in the same case
 
-Composite propellants combine an oxidizer, ammonium perchlorate, with a powdered-metal fuel held together by a
-polymer binder, as in the Space Shuttle's boosters [@ksc1991]; they are often called APCP (ammonium perchlorate
-composite propellant). Two certified reloads for the same 54 mm one-grain case show how much two
+Composite propellants are often called APCP (ammonium perchlorate composite propellant). The Space Shuttle's
+boosters used a composite propellant: an ammonium perchlorate oxidizer and a powdered-metal fuel, held together by a
+polymer binder [@ksc1991]. Two certified reloads for the same 54 mm one-grain case show how much two
 composite propellants can differ even with the same propellant mass.
 
 | | CTI 491I218-14A | CTI 518I165-17A |
@@ -122,15 +123,15 @@ between the two motors holds.
 
 ## Solid propellant at launch-vehicle scale
 
-The Space Shuttle's solid rocket boosters also used an ammonium perchlorate composite propellant, with a specific
-impulse of 242 s at sea level and 268.6 s in a vacuum [@ksc1991]. These are higher than the hobby composites above,
+The Space Shuttle's solid rocket boosters, whose composite propellant is described above, had a specific impulse of
+242 s at sea level and 268.6 s in a vacuum [@ksc1991]. These are higher than the hobby composites above,
 but the two were measured with very different motors and nozzles, so the difference is not a property of the
 propellant alone (section 7).
 
 # Hybrid propellants
 
 A hybrid motor is part solid and part liquid: in the motors NASA has tested at large scale, a solid fuel burns with
-liquid or gaseous oxygen [@story2006, pp. 2, 4]. Hybrids combine the safety features of a liquid system (throttling,
+liquid or gaseous oxygen [@story2006, pp. 3, 14]. Hybrids combine the safety features of a liquid system (throttling,
 shut-down and restart) with the cost and operational benefits of a solid [@story2006, p. 2], and they need only one
 fluid system, which makes them less complex than a liquid engine that feeds two [@story2006, p. 3].
 
