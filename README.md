@@ -25,7 +25,7 @@ published automatically.
 | No. | Paper | Topic | Status |
 |---|---|---|---|
 | MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | Published · rev. 1 |
-| MSP‑002 | **Winglets and Induced Drag** | How wingtip devices make airliners more efficient | Published · rev. 2 |
+| MSP‑002 | **Winglets and Induced Drag** | How wingtip devices make airliners more efficient | In review |
 | MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | In review |
 | MSP‑004 | **Rocket Propellant Comparison** | Solid, hybrid and liquid propellants compared from certified and published performance data | In review |
 | MSP‑005 | **Reusable Rockets** | How Falcon 9-style propulsive booster recovery works, and how it compares with parachute recovery | In review |

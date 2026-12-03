@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-03
+
+- Winglets and Induced Drag (MSP-002), revision 3 started on the branch `winglets-rev3`: the Studies link in
+  "related" now points at the paper's own portfolio page. The text is unchanged. Revision 2 stays live on main
+  until revision 3 is fact-checked and cleared.
+
 ## 2026-12-02
 
 - Rocketry Lab: fact check complete for MSP-003, MSP-005 and MSP-006 (NASA Glenn sources confirmed; Malcolm's
