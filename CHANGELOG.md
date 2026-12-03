@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Publish Greener Aviation revision 2: link to its own Studies page and CO₂ in the summary; fact check complete,
+  cleared by Malcolm.
 - Rocket Propellant Comparison (MSP-004): the three fact-check wording fixes (specific impulse as thrust per unit
   weight flow; Story locator pp. 3, 14; the composite-propellant sentence now about the Shuttle's boosters). Back to
   the Fact Check chat.
