@@ -8,7 +8,10 @@ Every pending to-do, per part of the project. Remove an item when it's done (it 
 
 ## Greener Aviation (`papers/greener-aviation/`, MSP-001)
 
-Published December 2, 2026 (revision 1). Nothing pending.
+Published December 2, 2026 (revision 1).
+
+- [ ] Revision 2 on branch `greener-aviation-rev2` (paper page link, CO₂ in the summary): Fact Check chat checks it,
+      then Malcolm clears it and the Greener Aviation chat merges it into `main`.
 
 ## Winglets and Induced Drag (`papers/winglets-induced-drag/`, MSP-002)
 
