@@ -5,9 +5,9 @@
   "subtitle": "From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "review",
-  "show": false,
-  "cleared": "",
+  "status": "published",
+  "show": true,
+  "cleared": "2026-12-03",
   "summary": "A high-power rocket designed by hand from first principles and checked against an OpenRocket simulation: the two agree within 1.8 %.",
   "abstract": "Simulation software can predict a rocket's flight in detail, but only from the model it is given. This paper asks whether hand calculations from first principles can predict a high-power rocket's flight closely enough to check such a simulation. It works through one design, Alpha I: a single-stage rocket 79.4 mm in diameter with dual-deploy parachute recovery, flown on a certified 54 mm I-class solid motor. The method is set out as a set of rules saying which formula answers which question: the standard atmosphere for the air, the certified thrust curve for the motor, the rocket equation and a time-stepped flight for speed and height, the Barrowman method for stability, NACA Technical Note 4197 for fin flutter, and terminal velocity for recovery.\n\nThe hand results agree with an OpenRocket simulation of the same design within 1.8 % on all eight results compared, including an apogee of 1,002 m against 1,013 m and a static margin of 1.38 against 1.41 calibres. The design meets every safety limit set for it. The comparison also shows what neither method can confirm: both share the same estimated masses and drag, and the landing limit depends on a main-parachute drag coefficient that no maker publishes and that must be measured before flight.",
   "keywords": [
@@ -22,7 +22,7 @@
   "related": [
     {
       "label": "Studies page",
-      "url": "https://mcsyme11-byte.github.io/studies/"
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=model-rocket-design"
     }
   ]
 }

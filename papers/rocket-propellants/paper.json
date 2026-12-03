@@ -5,9 +5,9 @@
   "subtitle": "Solid, hybrid and liquid propellants compared from certified and published performance data",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "review",
-  "show": false,
-  "cleared": "",
+  "status": "published",
+  "show": true,
+  "cleared": "2026-12-03",
   "summary": "Solid, hybrid and liquid rocket propellants compared from certified motor data and published engine data: efficiency against simplicity and control.",
   "abstract": "A rocket's propellant decides how efficiently it uses its mass, how hard it can push, and whether it can be controlled once lit. This paper compares solid, hybrid and liquid propellants using only certified and published performance data. At the hobby scale it uses certified motors: a black-powder model rocket motor, two composite reloads that fit the same 54 mm case (the CTI I218 and I165), and a certified hybrid. At the launch-vehicle scale it uses the Space Shuttle's solid boosters, the kerosene-burning F-1 and the hydrogen-burning RS-25. Performance is compared by specific impulse, worked out from certified total impulse and propellant mass where the source does not state it.\n\nSpecific impulse ranges from 82 s for black powder to 452 s for hydrogen and oxygen in a vacuum. Liquid engines give the highest efficiency and can be throttled and shut down, but need tanks, valves and pumps; solid motors are the simplest and most storable but cannot be stopped; hybrids sit between them. The two composite reloads show that specific impulse is not the whole story: with the same propellant mass, the I165 gives 4 % more impulse than the I218 but 26 % less average thrust, enough to change the launch rail a rocket needs. The right propellant depends on whether a vehicle needs efficiency, simplicity or control.",
   "keywords": [
@@ -21,7 +21,7 @@
   "related": [
     {
       "label": "Studies page",
-      "url": "https://mcsyme11-byte.github.io/studies/"
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=rocket-propellants"
     }
   ]
 }

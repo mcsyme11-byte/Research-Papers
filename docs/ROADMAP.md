@@ -22,16 +22,14 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 
 ## Rocketry Lab (one chat, four papers, one at a time)
 
-Malcolm's plan (Dec 1, 2026): write all four drafts, then one large fact check of all four at the end (with the new
-fact-check system he is setting up), then publish all four together once he clears each one.
+All four published together on Dec 3, 2026 (revision 1, cleared by Malcolm). Any change from here is a new
+revision and needs a new fact check and a new clearance.
 
-- [ ] Fact check complete for all four (Dec 3, 2026). Next: Malcolm reads each paper and says "cleared to publish";
-      all four go up together.
 - [ ] Later options: fin flutter, weathercocking in a crosswind, cold-weather motor performance.
 
 ### Model Rocket Design (`papers/model-rocket-design/`, MSP-003)
 
-Outline approved by Malcolm on Dec 1, 2026; first draft written the same day; approved by Malcolm on Dec 2, 2026 (status `review`, not public).
+Outline approved by Malcolm on Dec 1, 2026; drafted Dec 1, fact-checked Dec 2–3, published Dec 3, 2026 (revision 1).
 
 - [ ] Fin flutter: no published shear modulus for G10 laminate was found, so the paper gives the smallest modulus
       that keeps the fins below the NACA TN 4197 boundary (0.41 GPa; 1.66 GPa for a factor of two on speed).
@@ -41,35 +39,30 @@ Outline approved by Malcolm on Dec 1, 2026; first draft written the same day; ap
       speed √2 too high (618 m/s; with TN 4197 eq. 18 and its 3.0 GPa it is 437 m/s, still 2.7 times the top speed),
       and its 3.0 GPa for G10 has no source. Its "within 4 %" agreement is in fact within 1.8 % (MSP-003, with
       the nose cone's CP from its volume).
-- [ ] Malcolm says "cleared to publish" for revision 1; then `published`, `show: true` and that day's date in
-      `cleared`.
 - [ ] Later revision: add Alpha I's flight data (apogee and drag from the altimeter, the parachute drop test).
 
 ### Rocket Propellant Comparison (`papers/rocket-propellants/`, MSP-004)
 
-Outline approved by Malcolm on Dec 1, 2026; first draft written the same day; approved by Malcolm on Dec 2, 2026 (status `review`, not public).
+Outline approved by Malcolm on Dec 1, 2026; drafted Dec 1, fact-checked Dec 2–3, published Dec 3, 2026 (revision 1).
 
 - [ ] The Hypertek J250's specific impulse rests on ThrustCurve.org values that the site marks partly as calculated;
       look for the TRA certification document itself.
 - [ ] The F-1's 265 s has no stated condition (sea level or vacuum) in its source; look for a NASA source that
       states it.
-- [ ] Malcolm says "cleared to publish" for revision 1.
 
 ### Reusable Rockets (`papers/reusable-rockets/`, MSP-005)
 
-Outline approved by Malcolm on Dec 1, 2026; first draft written the same day; approved by Malcolm on Dec 2, 2026 (status `review`, not public).
+Outline approved by Malcolm on Dec 1, 2026; drafted Dec 1, fact-checked Dec 2–3, published Dec 3, 2026 (revision 1).
 
 - [ ] No published touchdown speed was found for Electron's first stage, and no official Falcon 9 stage-separation
       speed or altitude; the paper leaves both out. Add them if an original source turns up.
-- [ ] Malcolm says "cleared to publish" for revision 1.
 
 ### Rocket Landing Simulation (`papers/rocket-landing-simulation/`, MSP-006)
 
-Outline approved by Malcolm on Dec 1, 2026; first draft written the same day; approved by Malcolm on Dec 2, 2026 (status `review`, not public).
+Outline approved by Malcolm on Dec 1, 2026; drafted Dec 1, fact-checked Dec 2–3, published Dec 3, 2026 (revision 1).
 
-- [ ] The landing motor is an idealized model input (constant thrust, specific impulse of the I218), as the paper
-      says; the model's own numbers go in `"calculations"` at the fact check (run `figures/src/landing_sim.py`).
-- [ ] Malcolm says "cleared to publish" for revision 1.
+- [ ] Ideas for a revision 2: wind and tilt (a two-dimensional model), a parachute that takes time to open, and a
+      landing motor whose thrust builds up.
 
 ## Ideas for later papers
 

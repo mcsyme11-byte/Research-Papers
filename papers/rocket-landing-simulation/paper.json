@@ -5,9 +5,9 @@
   "subtitle": "A parachute descent and a propulsive landing compared in one small simulation of the same rocket",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "review",
-  "show": false,
-  "cleared": "",
+  "status": "published",
+  "show": true,
+  "cleared": "2026-12-03",
   "summary": "A small Python model lands the same hobby rocket twice, under parachutes and on a landing motor: the motor lands it more softly but must light within a tenth of a second.",
   "abstract": "A falling rocket can be slowed by the drag of a parachute or by the thrust of a motor. This paper asks how the two compare when both are modelled in one small simulation of the same rocket. The model follows the Alpha I design of an earlier paper straight down from its apogee of 1,002 m, stepping its speed and height every millisecond under gravity, parachute drag and the constant thrust of an idealized landing motor with the specific impulse of a certified composite motor. In the first case the rocket descends under its drogue and main parachutes; in the second it keeps its drogue and lights a landing motor near the ground, at the moment found by the model to bring it to rest exactly at touchdown.\n\nUnder parachutes the rocket lands at 4.38 m/s, 97.4 s after apogee,. A landing motor with twice the rocket's weight in thrust lands it at under 0.5 m/s, lighting 11 m above the ground and using about 30 g of propellant; weaker motors use more. The powered landing, though, is very sensitive to timing: lighting 0.1 s early or late brings the touchdown speed to about 6 m/s, the landing limit, and lighting early is as harmful as lighting late, because the rocket stops in the air and falls. Without guidance that measures and adjusts the burn, the parachute is the more reliable method for a small rocket.",
   "keywords": [
@@ -21,7 +21,7 @@
   "related": [
     {
       "label": "Studies page",
-      "url": "https://mcsyme11-byte.github.io/studies/"
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=rocket-landing-simulation"
     }
   ]
 }

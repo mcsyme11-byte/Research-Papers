@@ -2,6 +2,9 @@
 
 ## 2026-12-03
 
+- Publish the four Rocketry Lab papers together (revision 1, fact check complete, cleared by Malcolm): MSP-003 Model
+  Rocket Design, MSP-004 Rocket Propellant Comparison, MSP-005 Reusable Rockets and MSP-006 Rocket Landing
+  Simulation. Each links to its own Studies page.
 - Rocketry Lab: fact check complete for all four papers (MSP-003 to MSP-006); MSP-004's three wording fixes
   confirmed. Ready for Malcolm's review.
 - **Winglets and Induced Drag (MSP-002), revision 3, published:** the Studies link in "related" now points at the

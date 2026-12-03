@@ -26,10 +26,10 @@ published automatically.
 |---|---|---|---|
 | MSP‑001 | **Greener Aviation** | How aviation can cut its emissions and noise | Published · rev. 2 |
 | MSP‑002 | **Winglets and Induced Drag** | How wingtip devices make airliners more efficient | Published · rev. 3 |
-| MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | In review |
-| MSP‑004 | **Rocket Propellant Comparison** | Solid, hybrid and liquid propellants compared from certified and published performance data | In review |
-| MSP‑005 | **Reusable Rockets** | How Falcon 9-style propulsive booster recovery works, and how it compares with parachute recovery | In review |
-| MSP‑006 | **Rocket Landing Simulation** | A parachute descent and a propulsive landing compared in one small simulation of the same rocket | In review |
+| MSP‑003 | **Model Rocket Design** | From requirements to simulation: a high-power rocket worked through by hand and checked in OpenRocket | Published · rev. 1 |
+| MSP‑004 | **Rocket Propellant Comparison** | Solid, hybrid and liquid propellants compared from certified and published performance data | Published · rev. 1 |
+| MSP‑005 | **Reusable Rockets** | How Falcon 9-style propulsive booster recovery works, and how it compares with parachute recovery | Published · rev. 1 |
+| MSP‑006 | **Rocket Landing Simulation** | A parachute descent and a propulsive landing compared in one small simulation of the same rocket | Published · rev. 1 |
 <!-- papers:end -->
 
 <sub>This table is written automatically from the papers themselves (`dev/update_readme.py`).</sub>

@@ -25,5 +25,16 @@ replaced with open NASA and NACA sources, one study that couldn't be opened was 
 table as kilograms was recorded as Malcolm's decision. Malcolm cleared it on December 2, and it became the second
 paper in the published list.
 
+## December 3, 2026: the four Rocketry Lab papers are published
+
+The Rocketry Lab series moved into the project on December 1 as four standalone papers: Model Rocket Design
+(MSP-003), which works the Alpha I design by hand and checks it against OpenRocket; Rocket Propellant Comparison
+(MSP-004); Reusable Rockets (MSP-005); and Rocket Landing Simulation (MSP-006), a small Python model of a parachute
+descent against a powered landing. All four were outlined and drafted on December 1 and approved by Malcolm on
+December 2. The Fact Check chat then checked every source and calculation: the nose cone's centre of pressure was
+recomputed from its volume (moving Alpha I's margin from 1.39 to 1.38 calibres), two textbooks were replaced with
+NASA sources, and Malcolm decided to keep MSP-003's OpenRocket results and estimated mass table as the paper's own.
+He cleared all four on December 3, and they were published together.
+
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

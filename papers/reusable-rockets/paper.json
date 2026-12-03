@@ -5,9 +5,9 @@
   "subtitle": "How Falcon 9-style propulsive booster recovery works, and how it compares with parachute recovery",
   "date": "2026-12-01",
   "revision": 1,
-  "status": "review",
-  "show": false,
-  "cleared": "",
+  "status": "published",
+  "show": true,
+  "cleared": "2026-12-03",
   "summary": "How a Falcon 9 booster flies itself back to a landing, and how that compares with the parachutes used by hobby rockets and the Space Shuttle's boosters.",
   "abstract": "Recovering a rocket stage so that it can fly again means removing nearly all of its energy and bringing it to a survivable touchdown without adding so much mass that it can no longer carry its payload. This paper asks how Falcon 9-style propulsive booster recovery works and how it compares with parachute recovery. It sets out the two forces available, air drag and engine thrust, as rules for choosing a method, then follows parachute recovery from a hobby rocket to the Space Shuttle's solid rocket boosters, a Falcon 9 first stage through its boostback burn, controlled entry and landing burn, and Rocket Lab's Electron, whose first stage returns under a parachute and has been caught in mid-air by a helicopter. All values come from NASA, SpaceX, Rocket Lab and a peer-reviewed account by SpaceX's landing lead.\n\nParachutes remove a stage's energy without carrying propellant, so they cost little mass, but the stage drifts with the wind and lands at the parachute's speed: the Shuttle's boosters struck the ocean at about 23 m/s. Propulsive landing spends propellant to bring the stage to zero speed at exactly zero height, within 10 to 30 m of its target, and has made routine reuse possible, with Falcon first stages re-flown more than 384 times by February 2025. Each method fits a different vehicle: parachutes where mass is scarce and a slow descent is enough, engines where precision and a dry, upright touchdown are worth the propellant.",
   "keywords": [
@@ -21,7 +21,7 @@
   "related": [
     {
       "label": "Studies page",
-      "url": "https://mcsyme11-byte.github.io/studies/"
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=reusable-rockets"
     }
   ]
 }
