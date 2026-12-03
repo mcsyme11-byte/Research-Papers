@@ -2,6 +2,9 @@
 
 ## 2026-12-03
 
+- **Winglets and Induced Drag (MSP-002), revision 3, published:** the Studies link in "related" now points at the
+  paper's own portfolio page; text unchanged. Fact check complete (on the branch `winglets-rev3`), cleared by Malcolm
+  on Dec 3, 2026.
 - Publish Greener Aviation revision 2: link to its own Studies page and CO₂ in the summary; fact check complete,
   cleared by Malcolm.
 - Rocket Propellant Comparison (MSP-004): the three fact-check wording fixes (specific impulse as thrust per unit

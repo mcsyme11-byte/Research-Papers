@@ -16,9 +16,8 @@ Moved into this repository on Dec 1, 2026 (Malcolm's decision), as revision 2 of
 
 - [ ] General/Files: say in `LICENSE.md` whether the 1:35 model files (`papers/winglets-induced-drag/model/`, added
       Dec 1, 2026) are under CC BY-NC 4.0 like the papers (Malcolm to confirm).
-- [ ] Revision 3 (branch `winglets-rev3`: Studies link points at the paper's own page): Fact Check chat, then
-      Malcolm's "cleared to publish", then merge into main.
-- Revision 2 published Dec 1, 2026 (fact check complete; cleared by Malcolm). Any change now is revision 3 and
+- Revision 3 published Dec 3, 2026 (Studies link to the paper's own page; cleared by Malcolm). Revision 2 was
+  published Dec 1, 2026 (fact check complete; cleared by Malcolm). Any change now is revision 4 and
   needs a new fact check and clearance.
 
 ## Rocketry Lab (one chat, four papers, one at a time)
