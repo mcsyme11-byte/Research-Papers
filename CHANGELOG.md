@@ -2,6 +2,9 @@
 
 ## 2026-12-04
 
+- Living in Space (MSP-007): fact check of revision 1 recorded in `factcheck.json` (43 of 49 sources and all 18
+  calculations confirmed); six small fixes handed to the Living in Space chat
+  (`docs/handoffs/2026-12-04 - Fact Check - Living in Space revision 1.md`).
 - Living in Space (MSP-007): draft approved by Malcolm; status `review`; hand-off to the Fact Check chat
   (`docs/handoffs/2026-12-04 - Living in Space - ready for fact check.md`).
 - **Living in Space (MSP-007) started:** question and outline approved by Malcolm (Dec 4, 2026); revision 1 drafted

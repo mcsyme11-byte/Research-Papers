@@ -1,0 +1,358 @@
+{
+  "_about": "The fact-check record (rules in docs/PROJECT-NOTES.md, 'Fact check'). Filled in by a fresh check that didn't write the paper, reading every source itself.",
+  "revision": 1,
+  "checked_by": "Independent check: the Fact Check chat, a fresh chat that did not write the paper",
+  "sources": {
+    "nasa_microgravity": {
+      "checked": "2026-12-04",
+      "where": "NASA 'What Is Microgravity?' page (read in full)",
+      "supports": "Microgravity as continuous free fall, not absence of gravity; ISS about 250 miles (400 km) up where gravity is about 88.8 % of the surface value; ISS travels about five miles per second",
+      "result": "confirmed"
+    },
+    "nssdc_earth": {
+      "checked": "2026-12-04",
+      "where": "NSSDC Earth Fact Sheet, bulk parameters table",
+      "supports": "Earth's mean radius 6,371 km and GM 0.39860 × 10^6 km³/s², used in the paper's orbit and gravity calculations",
+      "result": "confirmed"
+    },
+    "nasa_issfacts": {
+      "checked": "2026-12-04",
+      "where": "NASA 'Space Station Facts and Figures' page",
+      "supports": "ISS orbits Earth about every 90 minutes, about 16 orbits a day; altitude about 250 miles",
+      "result": "confirmed"
+    },
+    "glenn_zgrf": {
+      "checked": "2026-12-04",
+      "where": "NASA Glenn Zero Gravity Research Facility page",
+      "supports": "132 m (432 ft) free-fall drop in a vacuum chamber, 5.18 s of free fall, less than 0.00001 g, deceleration up to about 35 g, one drop per day",
+      "result": "confirmed"
+    },
+    "glenn_22tower": {
+      "checked": "2026-12-04",
+      "where": "NASA Glenn 2.2 Second Drop Tower page",
+      "supports": "2.2 s of free fall in a 24 m (79 ft) drop, less than 0.001 g, up to twelve drops a day",
+      "result": "confirmed"
+    },
+    "esa_a310": {
+      "checked": "2026-12-04",
+      "where": "ESA Airbus A310 Zero-G page",
+      "supports": "Parabolic flight: pull-up at about 50°, about 1.8 g, about 20 s of weightlessness per parabola, 31 parabolas per flight; Moon (0.16 g, 23 s) and Mars (0.38 g, 30 s) parabolas",
+      "result": "confirmed"
+    },
+    "esa_texus2023": {
+      "checked": "2026-12-04",
+      "where": "ESA image page 'Texus-58 sounding rocket' (April 2023)",
+      "supports": "Texus rockets reach up to about 270 km and give about six minutes of weightlessness",
+      "result": "confirmed"
+    },
+    "esa_sounding": {
+      "checked": "2026-12-04",
+      "where": "ESA 'Sounding rockets' page",
+      "supports": "Sounding rockets as a microgravity platform; MAXUS-class payload figures (about 100 kg, 750 km, 13 minutes)",
+      "result": "confirmed"
+    },
+    "esa_moonflight": {
+      "checked": "2026-12-04",
+      "where": "ESA 'Flying for the Moon' media page (2025)",
+      "supports": "Partial-gravity (Moon) parabolic flights on the A310",
+      "result": "confirmed"
+    },
+    "herranz2013": {
+      "checked": "2026-12-04",
+      "where": "Herranz et al. 2013, Astrobiology review (PMC3549630), sections on clinostats",
+      "supports": "One-axis clinostat turning at 1 to 10 rpm about a horizontal axis; gravity direction averaged; Sachs introduced the classical clinostat in 1879; centrifugal forces away from the axis; 'simulated microgravity' and space experiments as the final test",
+      "result": "confirmed"
+    },
+    "nasa_bonerisk": {
+      "checked": "2026-12-04",
+      "where": "NASA HRP 'Risk of Spaceflight-Induced Bone Changes' page",
+      "supports": "Bone loss of about 1 to 1.5 % per month in weight-bearing bones on 4- to 6-month missions; fracture and premature osteoporosis risk; more research needed for longer missions; bisphosphonates may help",
+      "result": "confirmed"
+    },
+    "smith2012": {
+      "checked": "2026-12-04",
+      "where": "Smith et al. 2012, JBMR 27(9):1896-906, doi 10.1002/jbmr.1647, abstract (PubMed 22549960)",
+      "supports": "13 crew members on ISS missions 2006-2009, 8 with iRED and 5 with ARED; resistance exercise with adequate energy intake and vitamin D can maintain bone in most regions during 4- to 6-month missions",
+      "result": "confirmed"
+    },
+    "nasa_release2012": {
+      "checked": "2026-12-04",
+      "where": "NASA news release 12-291, August 24, 2012 (read in full)",
+      "supports": "ARED a 2008 addition to the ISS producing up to 600 pounds of resistance; interim device about half the resistance; Smith's 'after 51 years of human spaceflight … first significant progress' quote",
+      "result": "confirmed"
+    },
+    "strock2024": {
+      "checked": "2026-12-04",
+      "where": "NTRS 20230013277, HRP Investigators' Workshop abstract (authors with initials as on NTRS)",
+      "supports": "Aerobic capacity, lower-body muscle cross-sectional area and strength fall about 10 to 15 % after long ISS missions despite exercise; exploration missions up to 3 years",
+      "result": "confirmed"
+    },
+    "nasa_exercise": {
+      "checked": "2026-12-04",
+      "where": "NASA 'Astronaut Exercise' page",
+      "supports": "Crews now average two hours of exercise a day; ARED, T2 treadmill and CEVIS and what each is for; CEVIS installed 2001 and upgraded 2023; T2 harness load",
+      "result": "confirmed"
+    },
+    "csa_exercise": {
+      "checked": "2026-12-04",
+      "where": "CSA 'Physical activity in space' page",
+      "supports": "Bone loss about 1 % per month in space against about 1 % per year for an elderly person on Earth; T2 harness load 60 % rising to 85 %; bike needs no seat; Orion 30-minute flywheel device up to 180 kg, 14 kg against over 1,800 kg for the ISS machines",
+      "result": "confirmed"
+    },
+    "lamoreaux2006": {
+      "checked": "2026-12-04",
+      "where": "Lamoreaux & Landeck 2006 ARED paper (NTRS 20060028227), p. 318",
+      "supports": "Two 8-in (20.3 cm) vacuum cylinders give a nearly constant load, vacuum on one side and atmosphere on the other; flywheel imitates inertia; load up to 600 lbf",
+      "result": "confirmed"
+    },
+    "nasa_cvhealth": {
+      "checked": "2026-12-04",
+      "where": "NASA 'Cardiovascular Health in Microgravity' page (2020)",
+      "supports": "Heart becomes more spherical in orbit (oval to round)",
+      "result": "confirmed"
+    },
+    "nasa_sansrisk": {
+      "checked": "2026-12-04",
+      "where": "NASA HRP 'Risk of SANS' page",
+      "supports": "Changes to the eye (optic disc swelling, globe flattening, choroidal folds) in about 70 % of long-duration crew; fundoscope caption",
+      "result": "confirmed"
+    },
+    "csa_vascular": {
+      "checked": "2026-12-04",
+      "where": "CSA 'Vascular' experiment series page",
+      "supports": "Arterial stiffening in orbit comparable to 10 to 20 years of ageing; series went on to study arterial stiffness",
+      "result": "confirmed"
+    },
+    "garrett2019": {
+      "checked": "2026-12-04",
+      "where": "Garrett-Bakelman et al. 2019, NASA Twins Study (PMC7580864): Results, Introduction and Discussion",
+      "supports": "340-day mission; most changes returned near preflight within six months; some (short telomeres, some gene expression, cognitive measures) persisted; single-subject caveat",
+      "result": "confirmed"
+    },
+    "nasa_healthfaq": {
+      "checked": "2026-12-04",
+      "where": "NASA 'FAQ: the real story about astronaut health care in space' page",
+      "supports": "Crew medical officers; ground flight surgeons guide care such as ultrasound in real time; communication delay context",
+      "result": "confirmed"
+    },
+    "csa_biomonitor": {
+      "checked": "2026-12-04",
+      "where": "CSA 'Bio-Monitor' page",
+      "supports": "Smart-shirt monitoring of crew vital signs",
+      "result": "confirmed"
+    },
+    "nasa_distance": {
+      "checked": "2026-12-04",
+      "where": "NASA HRP 'Hazard: Distance from Earth' page (2023)",
+      "supports": "Mars about 140 million miles away; communication delay up to about 20 minutes each way; a Mars mission roughly three years",
+      "result": "confirmed"
+    },
+    "nasa_foodsys": {
+      "checked": "2026-12-04",
+      "where": "NASA ISS 'Space Food Systems' page",
+      "supports": "Food must be nutritious, appetising, safe and meet storage and preparation limits; Space Food Systems Laboratory at JSC freeze-dries and packages commercial items (cookies, candy); College Station facility makes heat-stabilised pouches; sensory evaluation; personal favourites; drinks with a one-way valve",
+      "result": "confirmed"
+    },
+    "wu2025": {
+      "checked": "2026-12-04",
+      "where": "Wu 2025, 'Space Food System Overview' (NTRS 20250004456), slides read in the PDF text: standard-menu slide, food-types slide (7), future slide (14)",
+      "supports": "About 200 items on the standard menu, pre-packaged shelf-stable with a 3-year shelf life; food types (rehydratable, thermostabilised, intermediate moisture, natural forms, fresh produce); future = combination of pre-packaged food, bioregenerative fresh produce and potentially other technologies",
+      "result": "confirmed"
+    },
+    "nasa_foodrisk2025": {
+      "checked": "2026-12-04",
+      "where": "NASA Food and Nutrition Risk record Rev. D (HSRB approved 9 June 2025): p. 5, p. 7, p. 8, p. 9, p. 14, p. 38",
+      "supports": "Red risk for Mars (p. 5); nutrients degrade with storage (p. 7); salad crops critical for acceptability (p. 8); five-year shelf life a capability gap (p. 9); 25 % of crew 2000-2024 lost more than 5 % of body mass (p. 14); crews tire of variety over six months and fresh produce arrives on visiting vehicles (p. 38)",
+      "result": "confirmed"
+    },
+    "perchonok2009": {
+      "checked": "2026-12-04",
+      "where": "Perchonok & Catauro, 'Thermostabilized Shelf Life Study' (NTRS 20090006887, 2009)",
+      "supports": "Mars missions could be as long as 2.5 years with food positioned before crew arrival; foods will need a five-year shelf life",
+      "result": "confirmed"
+    },
+    "cooper2018": {
+      "checked": "2026-12-04",
+      "where": "Cooper et al. 2018, 'Extension of Space Food Shelf Life Through Hurdle Approach' (NTRS 20170009936, JSC-CN-40588)",
+      "supports": "Space food quality and nutrition degrade to unacceptable levels in two to three years with current stabilisation technologies",
+      "result": "confirmed"
+    },
+    "perchonok2010": {
+      "checked": "2026-12-04",
+      "where": "Perchonok 2010, 'Feeding the Astronauts During Long Duration Missions' (NTRS 20100026032), pp. 10 and 13",
+      "supports": "NASA has special FDA dispensation to irradiate food; irradiated meat items (p. 10); intermediate moisture such as brownies and dried fruit; natural form foods (p. 13)",
+      "result": "confirmed"
+    },
+    "nasa_haccp": {
+      "checked": "2026-12-04",
+      "where": "NASA Spinoff article, June 10, 2024 (updated June 22, 2026)",
+      "supports": "Gemini batch testing; Apollo approach of identifying hazard points, control procedures and monitoring became the foundation of HACCP; HACCP-like measures required of FDA-regulated food producers",
+      "result": "confirmed"
+    },
+    "paul2012": {
+      "checked": "2026-12-04",
+      "where": "Paul, Amalfitano & Ferl 2012, BMC Plant Biology 12:232 (PMC3556330), Results and Discussion",
+      "supports": "Roots on orbit grew away from the overhead light, opposite to shoots; skewing and waving, thought gravity dependent, occur in spaceflight; flight plants uniformly smaller than ground controls",
+      "result": "confirmed"
+    },
+    "massa2016": {
+      "checked": "2026-12-04",
+      "where": "Massa 2016, 'Veggie: Space Vegetables for the ISS and Beyond' (NTRS 20160004060, KSC-E-DAA-TN30342)",
+      "supports": "Veggie reached the ISS in 2014; compact, low-mass, low-power; LED cap with red, blue, green; expandable clear bellows; root mat reservoir baseplate; plant pillows; VEG-01 'Outredgeous' lettuce grown 33 days and returned frozen; second crop half eaten; zinnias",
+      "result": "confirmed"
+    },
+    "veggie_fs": {
+      "checked": "2026-12-04",
+      "where": "NASA fact sheet FS-2020-01-007-KSC",
+      "supports": "Passive wicking; about 70 W for lights, fans and electronics; two or three seeds per pillow; fluids and lack of convection complicate growth; VEG-01B half the leaves eaten; 15 plant types, eight leafy greens eaten; one set of six pillows; anecdotal psychological benefits; ground controls and food-safety analysis",
+      "result": "confirmed"
+    },
+    "khodadad2020": {
+      "checked": "2026-12-04",
+      "where": "Khodadad et al. 2020, Frontiers in Plant Science 11:199, Methods and Results",
+      "supports": "VEG-01A, VEG-01B, VEG-03A with ground controls 24 h to 72 h behind; bacteria 2.14-4.86 and fungi 2.3-4.3 log10 CFU/g; no E. coli, Salmonella or S. aureus; safe to eat; no elemental difference within each experiment; anthocyanins did not differ",
+      "result": "confirmed"
+    },
+    "nasa_aph": {
+      "checked": "2026-12-04",
+      "where": "NASA Science 'Advanced Plant Habitat' page",
+      "supports": "Launched April 18, 2017; largest fully automated plant growth research facility on the ISS; experiments up to 135 days; porous clay substrate with controlled-release fertiliser; radishes (PH-02) and Hatch green chile (PH-04)",
+      "result": "confirmed"
+    },
+    "aph_fs": {
+      "checked": "2026-12-04",
+      "where": "NASA fact sheet FS-2017-02-132-KSC",
+      "supports": "Fully enclosed, closed-loop system; red, blue, green and broad-spectrum white LEDs; more than 180 sensors sending temperature, oxygen and moisture data to the Kennedy team",
+      "result": "confirmed"
+    },
+    "monje2019": {
+      "checked": "2026-12-04",
+      "where": "Monje et al. 2019, 'New Frontiers in Food Production Beyond LEO', ICES-2019 (NTRS 20190027339), p. 2",
+      "supports": "About 40-50 m² and about 90 kg of fertiliser to grow one person's dietary calories from plants for one year (citing Wheeler 2017 and 2010); near-term need for 'Pick-and-Eat' systems supplementing diets with fresh leafy greens",
+      "result": "confirmed"
+    },
+    "nasa_growingplants": {
+      "checked": "2026-12-04",
+      "where": "NASA 'Growing Plants in Space' page",
+      "supports": "Pillows keep water, nutrients and air balanced; without them roots would drown or be surrounded by air as fluids form bubbles; magenta-pink light; three lettuces, Chinese cabbage, mizuna mustard, red Russian kale",
+      "result": "confirmed"
+    },
+    "nasa_suitbasics": {
+      "checked": "2026-12-04",
+      "where": "NASA JSC 'Spacewalk Spacesuit Basics' page (Oct 4, 2019, updated Aug 30, 2023)",
+      "supports": "Suit as a miniature spaceship shaped like a human body giving pressure, oxygen, water and protection (incl. dust); about -250 °F to 250 °F; cooling garment with about 300 ft of water tubes; heated gloves; up to 16 layers; backpack oxygen, fan removing CO2, power, radio, chiller; helmet pressure bubble and visors",
+      "result": "confirmed"
+    },
+    "gernhardt_eva": {
+      "checked": "2026-12-04",
+      "where": "Gernhardt et al., chapter 5.4 'Extravehicular Activities' (NASA-hosted PDF): p. 1, p. 2, pp. 10-11",
+      "supports": "Apollo suits at 25.8 kPa (3.75 psia) for mobility and dexterity (p. 1); 4.3 psi about a basketball's inflation pressure and the stiffness it causes (p. 2); hard upper torso restricts shoulder-blade motion (p. 10); 14 of 22 surveyed EVA astronauts reported shoulder injury and fingernail loss from glove moisture (p. 11). The PDF names no book, editor or year, so the entry as written (n.d., chapter hosted by NASA) is accurate",
+      "result": "confirmed"
+    },
+    "nasa_axemu2023": {
+      "checked": "2026-12-04",
+      "where": "NASA 'Spacesuit for NASA's Artemis III Moon Surface Mission Debuts' (March 15, 2023)",
+      "supports": "Axiom Space selected; AxEMU prototype shown March 15, 2023; builds on xEMU data; range of motion to explore more of the lunar surface; fits at least 90 % of the US male and female population",
+      "result": "confirmed"
+    },
+    "nasa_artemis2026": {
+      "checked": "2026-12-04",
+      "where": "NASA 'NASA Shares Plans to Accelerate Artemis Return to Moon' (update Oct 23, 2026; page Nov 4, 2026)",
+      "supports": "Artemis III a 14-day crewed Earth-orbit test in 2027; Artemis IV first landing in 2028; lighter Axiom 'Sortie' suit about half the weight for the earliest moonwalks; larger suit kept for longer missions",
+      "result": "confirmed"
+    }
+  },
+  "calculations": [
+    {
+      "value": "0.885",
+      "how": "(6,371 / (6,371 + 402.3))² = 0.8847, re-run in living.py (gravity_ratio 0.88473)",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "402 km",
+      "how": "250 miles × 1.609344 = 402.3 km",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "7.67 km/s",
+      "how": "v = √(GM/(R+h)) = √(398,600 / 6,773.3) = 7.671 km/s",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "92.5 minutes",
+      "how": "T = 2π(R+h)/v = 92.46 min",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "5.19 s",
+      "how": "t = √(2h/g) = √(2 × 132 / 9.80665) = 5.189 s",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "2.21 s",
+      "how": "t = √(2 × 24 / 9.80665) = 2.212 s",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "51 m/s",
+      "how": "v = g t = 9.80665 × 5.1885 = 50.88 m/s = 183.2 km/h",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "620 s",
+      "how": "31 parabolas × about 20 s = 620 s = 10.3 minutes",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "three million",
+      "how": "six months (15,776,640 s) / 5.18 s = 3.05 million",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "6 to 9 %",
+      "how": "1 to 1.5 % per month × 6 months",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "0.5 %",
+      "how": "1 % per year × half a year",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "2.7 kN",
+      "how": "600 lbf × 4.44822 N = 2.669 kN",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "40 minutes",
+      "how": "2 × 20 minutes one-way delay",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "−157 °C",
+      "how": "(−250 − 32) × 5/9 = −156.7 °C; (250 − 32) × 5/9 = 121.1 °C",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "91 m",
+      "how": "300 ft × 0.3048 = 91.44 m",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "101 kPa",
+      "how": "14.7 psi × 6.89476 = 101.35 kPa",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "70.3 kPa",
+      "how": "10.2 psi × 6.89476 = 70.33 kPa",
+      "checked": "2026-12-04"
+    },
+    {
+      "value": "less than a third",
+      "how": "4.3 / 14.7 = 0.29",
+      "checked": "2026-12-04"
+    }
+  ],
+  "decisions": []
+}
