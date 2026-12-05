@@ -70,9 +70,8 @@ Idea group 4 of Malcolm's project ideas (zero gravity, plant growth, space food,
 done as a paper. Question and outline approved by Malcolm on Dec 4, 2026, with his request for a longer, more
 detailed paper; revision 1 drafted Dec 4, 2026 and approved by Malcolm the same day; now in `review`.
 
-- [ ] Fact Check chat: re-check the six fixed sources and the new `su2020` (hand-off `docs/handoffs/2026-12-04 -
-      Living in Space - six fact-check fixes.md`) and finish the record; 43 sources and all calculations already
-      confirmed. Then Malcolm's own review and "cleared to publish".
+- [ ] Malcolm: review revision 1 himself (fact check complete Dec 4, 2026) and, if happy, say "cleared to
+      publish" in the Living in Space chat.
 - [ ] Optional, only with Malcolm's go: a revision 2 with a 3D-printed clinostat growing seeds beside a normal pot,
       recorded as the paper's own data (printed parts in the MS 3D Printing repository).
 - [ ] Look for a NASA photo licence-safe to add (Veggie lettuce, an EMU spacewalk) if the figures should include

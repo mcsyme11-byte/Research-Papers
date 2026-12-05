@@ -2,6 +2,8 @@
 
 ## 2026-12-04
 
+- Living in Space (MSP-007): fact check complete for revision 1 (50 sources, including the new `su2020`; all six
+  fixes confirmed). Ready for Malcolm's review.
 - Living in Space (MSP-007): the Fact Check chat's six fixes (43 of 49 sources and all calculations confirmed):
   fluid-loading gloss removed, AxEMU tests reworded as planned, root-cap claim now cited to a new open source (Su et al.
   2020), mobility sentence also cited to Gernhardt, dates added for OCHMO-TB-037 and the ESA ultrasound page. Back to
