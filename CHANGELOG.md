@@ -2,6 +2,8 @@
 
 ## 2026-12-04
 
+- **Living in Space (MSP-007), revision 1, published:** fact check complete (50 sources, 18 calculations), cleared
+  by Malcolm on Dec 4, 2026. Links to its own Studies page.
 - Living in Space (MSP-007): fact check complete for revision 1 (50 sources, including the new `su2020`; all six
   fixes confirmed). Ready for Malcolm's review.
 - Living in Space (MSP-007): the Fact Check chat's six fixes (43 of 49 sources and all calculations confirmed):

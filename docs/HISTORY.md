@@ -42,7 +42,10 @@ Malcolm chose to write his "Living in Space" idea group (zero gravity, plant gro
 astronaut health monitoring and spacesuit design) as a paper rather than as experiments. It became MSP-007, with
 one question covering all five: what microgravity does to the people, plants and equipment of a long mission, and how
 current systems keep a crew healthy, fed and able to work outside. He approved the outline on December 4 and asked
-for a longer and more detailed paper than the earlier ones, and the first draft was written the same day.
+for a longer and more detailed paper than the earlier ones, and the first draft was written the same day. The Fact
+Check chat read all 50 sources and asked for six small fixes (a gloss not in its source, a test described as done
+that was only planned, a root-cap claim that needed an open source, one citation and two dates). Malcolm cleared it
+the same evening, and it became the seventh published paper and the longest in the series, at 28 pages.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com
