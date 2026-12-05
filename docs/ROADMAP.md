@@ -68,10 +68,10 @@ Outline approved by Malcolm on Dec 1, 2026; drafted Dec 1, fact-checked Dec 2–
 
 Idea group 4 of Malcolm's project ideas (zero gravity, plant growth, space food, health monitoring, spacesuits),
 done as a paper. Question and outline approved by Malcolm on Dec 4, 2026, with his request for a longer, more
-detailed paper; revision 1 drafted Dec 4, 2026 (status `draft`).
+detailed paper; revision 1 drafted Dec 4, 2026 and approved by Malcolm the same day; now in `review`.
 
-- [ ] Malcolm reads the draft; then status `review` and a hand-off to the Fact Check chat (the paper's own numbers
-      are in `figures/src/living.py` → `results.json`).
+- [ ] Fact Check chat: full check of revision 1 (hand-off `docs/handoffs/2026-12-04 - Living in Space - ready for
+      fact check.md`); then any fixes here, then Malcolm's own review and "cleared to publish".
 - [ ] Optional, only with Malcolm's go: a revision 2 with a 3D-printed clinostat growing seeds beside a normal pot,
       recorded as the paper's own data (printed parts in the MS 3D Printing repository).
 - [ ] Look for a NASA photo licence-safe to add (Veggie lettuce, an EMU spacewalk) if the figures should include

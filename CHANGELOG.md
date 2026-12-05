@@ -2,6 +2,8 @@
 
 ## 2026-12-04
 
+- Living in Space (MSP-007): draft approved by Malcolm; status `review`; hand-off to the Fact Check chat
+  (`docs/handoffs/2026-12-04 - Living in Space - ready for fact check.md`).
 - **Living in Space (MSP-007) started:** question and outline approved by Malcolm (Dec 4, 2026); revision 1 drafted
   in `papers/living-in-space/` (status `draft`): weightlessness and the ways of making it, the body in microgravity,
   health monitoring, food, plants and spacesuits, with 49 NASA, CSA, ESA, Axiom Space and peer-reviewed sources,
