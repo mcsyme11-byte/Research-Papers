@@ -233,8 +233,7 @@ In weightlessness the heart changes shape from an oval to a rounder form [@nasa_
 the loss of blood volume together with some atrophy of the heart and blood vessels can leave a returning astronaut
 light-headed or unable to stand, a condition called orthostatic intolerance [@nasa_cvhealth]. More than 60 % of
 astronauts can be affected by it if no countermeasures are used, and women are more susceptible than men
-[@nasa_cvl]. Graded compression garments and fluid-loading protocols, in which crew members drink extra fluid, are
-among the countermeasures NASA has developed [@nasa_cvl].
+[@nasa_cvl]. Graded compression garments and fluid-loading protocols are among the countermeasures NASA has developed [@nasa_cvl].
 
 Canadian research has added a second concern. The Canadian Space Agency's Vascular series of experiments found that
 during a six-month mission an astronaut's cardiovascular system can age by up to 10 or 20 years, and the series has
@@ -404,10 +403,11 @@ missions with no resupply of fresh food [@nasa_foodrisk2025]. That leads to plan
 
 ## How plants sense gravity
 
-On Earth, roots grow down and shoots grow up. This response, gravitropism, depends on gravity-sensing cells. In a
-root these are in the root cap, where dense, starch-filled plastids called statoliths (amyloplasts) settle to the
-lowest side of each cell; the classic starch-statolith hypothesis holds that their movement along the direction of
-gravity triggers the signal that makes the root bend [@morita2010]. In microgravity the statoliths have no lowest
+On Earth, roots grow down and shoots grow up. This response, gravitropism, depends on gravity-sensing cells, in
+which dense, starch-filled plastids called statoliths (amyloplasts) settle to the lowest side of each cell; the
+classic starch-statolith hypothesis holds that their movement along the direction of gravity triggers the signal
+that makes the organ bend [@morita2010]. In a root, gravity is sensed mainly in the root cap, where the statoliths
+settle within its columella cells [@su2020]. In microgravity the statoliths have no lowest
 side to settle on, so the plant loses this cue.
 
 Plants in orbit are not lost, however. Arabidopsis grown on the ISS with a light source grew its roots away from the
@@ -562,7 +562,7 @@ before every spacewalk. NASA is studying other cabin atmospheres that would shor
 
 ![Pressures in the cabin, in the airlock during a 'campout' and in two spacesuits. A lower suit pressure makes a suit easier to move in but needs a longer oxygen prebreathe beforehand. Source: drawn for this paper from data in [@ochmo_dcs; @nasa_emu_fs; @gernhardt_eva].](figures/suit-pressures.png)
 
-Mobility still has limits at the EMU's 29.6 kPa [@nasa_emu_fs]. In a survey of 22 spacewalking astronauts at NASA's
+Mobility still has limits at the EMU's 29.6 kPa [@nasa_emu_fs; @gernhardt_eva]. In a survey of 22 spacewalking astronauts at NASA's
 Johnson Space Center, 14 reported a shoulder injury related to spacewalks, and hand problems, chiefly loss of
 fingernails, have been linked to moisture in the gloves [@gernhardt_eva]. The suit's rigid upper torso limits the
 movement of the shoulder blade, which can pinch the shoulder's tendons in some arm positions [@gernhardt_eva].
@@ -575,8 +575,9 @@ mass. NASA chose Axiom Space to provide the suits for its first Artemis landing,
 was shown in March 2023 [@nasa_axemu2023]. It builds on the data from NASA's own Exploration EMU (xEMU) design,
 gives the range of motion needed to explore more of the lunar surface, and is to fit at least 90 % of the U.S. male
 and female population [@nasa_axemu2023]. Axiom Space states that it is designed to withstand the full range of
-temperatures at the lunar south pole, including at least two hours in the coldest permanently shadowed regions, and
-that it has been tested at NASA's Neutral Buoyancy Laboratory and in thermal vacuum chambers [@axiom2024].
+temperatures at the lunar south pole, including at least two hours in the coldest permanently shadowed regions, and,
+in January 2024, that it was to be tested at NASA's Neutral Buoyancy Laboratory and in thermal vacuum chambers in
+2024 and 2025 [@axiom2024].
 
 NASA's plans have since changed in a way that shows the trade-offs at work. In October 2026 NASA set Artemis III as
 a 14-day crewed test flight in Earth orbit in 2027 and Artemis IV as the first Moon landing, in 2028
