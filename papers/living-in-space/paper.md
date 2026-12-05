@@ -458,8 +458,8 @@ red Russian kale [@nasa_growingplants].
 
 A detailed analysis of three Veggie lettuce crops (VEG-01A, VEG-01B and VEG-03A) compared them with ground controls
 grown under the same conditions, started one to three days after each flight crop [@khodadad2020]. The space-grown
-lettuce had bacterial counts of 2.14 to 4.86 log₁₀ colony-forming units per gram and fungal counts of 2.3 to 4.3
-log₁₀ colony-forming units per gram, no harmful bacteria (*E. coli*, *Salmonella* or *Staphylococcus aureus*) were
+lettuce had bacterial counts of 2.14 to 4.86 log~10~ colony-forming units per gram and fungal counts of 2.3 to 4.3
+log~10~ colony-forming units per gram, no harmful bacteria (*E. coli*, *Salmonella* or *Staphylococcus aureus*) were
 found on the leaves, and the authors concluded that it was safe to eat [@khodadad2020]. Its elemental composition
 did not differ significantly from the ground controls within each experiment, and its anthocyanins showed no
 difference between the experiments [@khodadad2020]. Lettuce grown in orbit, then, was safe to eat and, in the
