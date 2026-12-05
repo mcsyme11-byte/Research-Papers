@@ -260,6 +260,48 @@
       "where": "NASA 'NASA Shares Plans to Accelerate Artemis Return to Moon' (update Oct 23, 2026; page Nov 4, 2026)",
       "supports": "Artemis III a 14-day crewed Earth-orbit test in 2027; Artemis IV first landing in 2028; lighter Axiom 'Sortie' suit about half the weight for the earliest moonwalks; larger suit kept for longer missions",
       "result": "confirmed"
+    },
+    "nasa_cvl": {
+      "checked": "2026-12-04",
+      "where": "NASA HHP 'Cardiovascular and Vision' page (2023)",
+      "supports": "About 2 litres of fluid shift; more than 60 % orthostatic intolerance without countermeasures; women more susceptible; lower body negative pressure and thigh cuffs; gradient compression garments and fluid-loading protocols as countermeasures; clot found in one crew member. Corrected: the unsupported gloss on fluid loading was removed",
+      "result": "corrected"
+    },
+    "axiom2024": {
+      "checked": "2026-12-04",
+      "where": "Axiom Space news 'AxEMU spacesuit testing' (January 9, 2024)",
+      "supports": "Designed for the full range of lunar south pole temperatures, at least two hours in permanently shadowed regions; to be tested at NASA's Neutral Buoyancy Laboratory and in thermal vacuum chambers in 2024 and 2025. Corrected: 'has been tested' changed to 'was to be tested … in 2024 and 2025'",
+      "result": "corrected"
+    },
+    "morita2010": {
+      "checked": "2026-12-04",
+      "where": "Morita 2010, Annu. Rev. Plant Biol. 61:705-720, abstract (full text paywalled)",
+      "supports": "Gravity sensing by statocytes in which starch-accumulating amyloplasts sediment along gravity (starch-statolith hypothesis), triggering the signal for organ bending. Corrected: the root-cap location moved to su2020",
+      "result": "corrected"
+    },
+    "su2020": {
+      "checked": "2026-12-04",
+      "where": "Su, Keith & Masson 2020, Plants 9(10):1290, doi 10.3390/plants9101290 (PMC7601833): abstract and section 2.1",
+      "supports": "Gravity sensing in roots occurs primarily in the cap and involves sedimentation of statoliths within the columella cells of the root cap",
+      "result": "confirmed"
+    },
+    "nasa_emu_fs": {
+      "checked": "2026-12-04",
+      "where": "NASA Facts FS-2019-07-JSC-EA010",
+      "supports": "EMU at 4.3 psia (29.6 kPa); ISS EMU about 319 lb (145 kg) on Earth; hard parts in three sizes fitting a 5th-percentile female to a 95th-percentile male; in-suit drink bag; two-way radio; battery power. Corrected: the mobility-limits sentence now also cites gernhardt_eva (p. 2)",
+      "result": "corrected"
+    },
+    "ochmo_dcs": {
+      "checked": "2026-12-04",
+      "where": "OCHMO-TB-037 Rev. D, footer dated 5-Oct-26: p. 2, p. 3, p. 12, p. 14",
+      "supports": "'The bends' (p. 2); historical 14.7 psia cabin, Henry's law, nitrogen bubbles at 4.3 psia suit pressure (p. 3); 4-hour in-suit prebreathe, campout at 10.2 psia with 26.5 % O2, ISLE, no type II event in spaceflight (p. 12); alternative atmospheres studied (p. 14). Corrected: date n.d. changed to October 5, 2026",
+      "result": "corrected"
+    },
+    "esa_adum": {
+      "checked": "2026-12-04",
+      "where": "ESA 'Advanced Ultrasound for the Space Program and on Earth' page (March 1, 2012), byline Dulchavsky et al.",
+      "supports": "ADUM adapts ultrasound for spaceflight; non-medical crew obtain good-quality images with remote expert guidance; methods extended to remote places on Earth (Everest, Arctic). Corrected: date n.d. changed to March 1, 2012",
+      "result": "corrected"
     }
   },
   "calculations": [
