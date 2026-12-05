@@ -1,0 +1,29 @@
+{
+  "number": "MSP-007",
+  "title": "Living in Space",
+  "short": "Living in Space",
+  "subtitle": "What microgravity does to the crew, plants and equipment of a long mission, and how current systems keep a crew healthy, fed and able to work outside",
+  "date": "2026-12-04",
+  "revision": 1,
+  "status": "draft",
+  "show": false,
+  "cleared": "",
+  "summary": "How weightlessness affects astronauts' bodies, food, crops and spacesuits, and what the space station's systems do to keep a crew healthy, fed and able to work outside.",
+  "abstract": "A crew in orbit is in continuous free fall, so the weight that loads bones, holds body fluids down, guides plant roots and sets the pressure inside a suit is missing. This paper asks what microgravity does to the people, plants and equipment of a long mission, and how current systems keep a crew healthy, fed and able to work outside. It explains weightlessness as free fall, compares the ways of producing it, and reviews published evidence from NASA, the Canadian Space Agency, ESA and peer-reviewed studies, with the main choices set out as rules.\n\nBones lose on average 1 to 1.5 % of their density per month, muscle strength and aerobic capacity fall by about 10 to 15 % over a long mission, about 2 litres of fluid move towards the head, and about 70 % of station crew members show swelling at the back of the eye. Daily exercise on purpose-built machines, adequate food and vitamin D, and close monitoring protect bone and limit other losses on six-month missions, though changes to the eye and arteries are not yet prevented. Station food keeps for three years; a Mars mission needs five. Lettuce grown on the station is safe to eat, but crops can so far only supplement a diet. A spacesuit is a small spacecraft whose low pressure buys mobility at the cost of hours of oxygen prebreathing. For Mars, each of these systems must become lighter, longer-lasting and more independent of Earth.",
+  "keywords": [
+    "microgravity",
+    "human spaceflight",
+    "bone loss",
+    "astronaut health monitoring",
+    "space food",
+    "plant growth in space",
+    "spacesuits",
+    "International Space Station"
+  ],
+  "related": [
+    {
+      "label": "This paper on the portfolio",
+      "url": "https://mcsyme11-byte.github.io/studies/paper/?paper=living-in-space"
+    }
+  ]
+}

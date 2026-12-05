@@ -1,5 +1,13 @@
 # Change log
 
+## 2026-12-04
+
+- **Living in Space (MSP-007) started:** question and outline approved by Malcolm (Dec 4, 2026); revision 1 drafted
+  in `papers/living-in-space/` (status `draft`): weightlessness and the ways of making it, the body in microgravity,
+  health monitoring, food, plants and spacesuits, with 49 NASA, CSA, ESA, Axiom Space and peer-reviewed sources,
+  six tables, four figures drawn for the paper (`figures/src/living.py`) and a rule set in each section. Malcolm
+  asked for a longer, more detailed paper than the others (about 7,800 words, 28 pages).
+
 ## 2026-12-03
 
 - Publish the four Rocketry Lab papers together (revision 1, fact check complete, cleared by Malcolm): MSP-003 Model

@@ -64,9 +64,22 @@ Outline approved by Malcolm on Dec 1, 2026; drafted Dec 1, fact-checked Dec 2–
 - [ ] Ideas for a revision 2: wind and tilt (a two-dimensional model), a parachute that takes time to open, and a
       landing motor whose thrust builds up.
 
+## Living in Space (`papers/living-in-space/`, MSP-007)
+
+Idea group 4 of Malcolm's project ideas (zero gravity, plant growth, space food, health monitoring, spacesuits),
+done as a paper. Question and outline approved by Malcolm on Dec 4, 2026, with his request for a longer, more
+detailed paper; revision 1 drafted Dec 4, 2026 (status `draft`).
+
+- [ ] Malcolm reads the draft; then status `review` and a hand-off to the Fact Check chat (the paper's own numbers
+      are in `figures/src/living.py` → `results.json`).
+- [ ] Optional, only with Malcolm's go: a revision 2 with a 3D-printed clinostat growing seeds beside a normal pot,
+      recorded as the paper's own data (printed parts in the MS 3D Printing repository).
+- [ ] Look for a NASA photo licence-safe to add (Veggie lettuce, an EMU spacewalk) if the figures should include
+      photographs; the four figures now are all drawn for the paper.
+
 ## Ideas for later papers
 
-- Living in Space (likely next).
+- Off-World Base (radiation shielding and the rest of idea group 5); MSP-007 points to it in one sentence.
 
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com

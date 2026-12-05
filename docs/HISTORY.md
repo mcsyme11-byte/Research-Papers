@@ -36,5 +36,13 @@ recomputed from its volume (moving Alpha I's margin from 1.39 to 1.38 calibres),
 NASA sources, and Malcolm decided to keep MSP-003's OpenRocket results and estimated mass table as the paper's own.
 He cleared all four on December 3, and they were published together.
 
+## December 4, 2026: Living in Space begins
+
+Malcolm chose to write his "Living in Space" idea group (zero gravity, plant growth in microgravity, space food,
+astronaut health monitoring and spacesuit design) as a paper rather than as experiments. It became MSP-007, with
+one question covering all five: what microgravity does to the people, plants and equipment of a long mission, and how
+current systems keep a crew healthy, fed and able to work outside. He approved the outline on December 4 and asked
+for a longer and more detailed paper than the earlier ones, and the first draft was written the same day.
+
 ---
 © 2026 Malcolm Syme · mcsyme11@gmail.com
